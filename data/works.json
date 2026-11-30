@@ -1,0 +1,2155 @@
+{
+  "meta": {
+    "competition": "声映红途，财启新程 · 红色与金融主题配音大赛",
+    "generatedAt": "2026-11-30T04:25:51.559Z",
+    "tracks": {
+      "G": "革命主题赛道",
+      "X": "新时代主题赛道",
+      "J": "金融主题赛道"
+    },
+    "discrepancies": [
+      "Xx01 提交人姓名疑似不一致：目录「徐正洋」/ 报名表「徐正扬」→ 采用目录名",
+      "Xx04 队伍名称三处不一致：报名表单元格「凌云志远队」/ 报名表文件名「凌云壮志队」/ 视频文件名「凌云志远队」→ 采用报名表单元格「凌云志远队」，建议 Lead 人工确认",
+      "J1 报名表队伍名称列为空，队名取自视频文件名「声映红信队」",
+      "J4 队伍名称不一致：报名表「薪火金声」/ 目录「薪火金声队」→ 采用报名表「薪火金声」",
+      "J4 作品名称不一致：报名表「从瑞金走来—中国人民银行和红色国库事业发展时间轴」/ 目录「从瑞金走来」→ 采用报名表",
+      "J7 成员「李嘉颖」学号「2025000620146」不是 12 位数字，请核对",
+      "J8 队伍名称不一致：报名表「破晓之声」/ 目录「破晓之声队」→ 采用报名表「破晓之声」",
+      "J9 作品名称不一致：报名表「扁担载信 金融为民」/ 目录「扁担载信，金融为民」→ 采用报名表",
+      "J13 队伍名称不一致：报名表「疯狂星期四」/ 目录「疯狂星期四队」→ 采用报名表「疯狂星期四」"
+    ],
+    "sources": {
+      "Xx01": "Xx新时代方向汇总\\Xx01\\Xx01+声生不息队+《非凡中国，不朽十年》+徐正洋.mp4",
+      "Xx02": "Xx新时代方向汇总\\Xx02\\Xx02+青禾颂+《万山红遍，芳华有声》+蒙雨.mp4",
+      "Xx03": "Xx新时代方向汇总\\Xx03\\Xx03+FORTUNE队+《山花烂漫时·谷雨逢春》+徐艺菲.mp4",
+      "Xx04": "Xx新时代方向汇总\\Xx04\\Xx04+凌云志远队+《菌菇生梦，共筑小康》+苏昌硕.mp4",
+      "Xx05": "Xx新时代方向汇总\\Xx05\\Xx05+灯塔队+《支教日记 —— 海上读书声》+李子萌.mp4",
+      "J1": "配音大赛金融赛道\\J1+声映红信队+《算盘虽停，账本鲜红》+潘蕊玲\\11月29日(2)_20261130_01032180.mp4",
+      "J2": "配音大赛金融赛道\\J2+声映初心队+信用与民心+周梓彦\\金融主题赛道+周梓彦+声映初心队+信用与民心.mp4",
+      "J3": "配音大赛金融赛道\\J3+红途新程队+中华苏维埃纸币+殷家浩\\中华苏维埃纸币.mp4",
+      "J4": "配音大赛金融赛道\\J4+薪火金声队+从瑞金走来+何林孟昊\\从瑞金走来.mp4",
+      "J5": "配音大赛金融赛道\\J5+海底小纵队+红色金融+李伊璐\\金融主题赛道-李伊璐-海底小纵队-红色金融.mp4",
+      "J6": "配音大赛金融赛道\\J6+银元回声+风起沪上·三人对峙+韩宇\\韩宇+银元回声+风起沪上·三人对峙.mp4",
+      "J7": "配音大赛金融赛道\\J7+赤心融行队+《辣妹子辣（选段）》+朱蕊\\金融主题赛道朱蕊赤心融行队《辣妹子辣（选段）》.mp4",
+      "J8": "配音大赛金融赛道\\J8+破晓之声队+《破晓东方，银元之战——1949上海金融第一仗》+王谊婷\\王谊婷破晓之声《破晓东方，银元之战—1949上海金融第一仗》.mp4",
+      "J9": "配音大赛金融赛道\\J9+TFgirls+扁担载信，金融为民+宋佳宁\\扁担载信 金融向民.mp4",
+      "J10": "配音大赛金融赛道\\J10+赤心经世队+金融为民，追风前行+周香序\\周香序_赤心经世队_《金融为民，追风前行》参赛视频.mp4",
+      "J11": "配音大赛金融赛道\\J11+潮起黄浦江队+《大浦东》配音+杨祖宇\\大浦东配音.mp4",
+      "J12": "配音大赛金融赛道\\J12+薪火金声队+百年金融三部曲+郝美倩\\1129_1.mp4",
+      "J13": "配音大赛金融赛道\\J13+疯狂星期四队+《追风者》：声映红途，财启新程+卢宇霏\\卢宇霏 疯狂星期四队 《追风者》：声映红途，财启新程.mp4",
+      "J14": "配音大赛金融赛道\\J14+觉醒特工队+觉醒年代+陆霆桓\\11月24日(1).mp4"
+    },
+    "stats": {
+      "total": 50,
+      "byTrack": {
+        "G": 31,
+        "X": 5,
+        "J": 14
+      },
+      "memberCountDistribution": {
+        "3": 6,
+        "4": 5,
+        "5": 2,
+        "6": 6
+      },
+      "durationAvailable": 19,
+      "totalDurationSec": 6481.8
+    },
+    "durationSource": "ffprobe -show_entries format=duration -of json（源视频，非转码文件）",
+    "durationNote": "durationSec 取自 作品原始 下的源 mp4，保留 1 位小数。",
+    "deployedAt": "2026-11-30T11:43:41.363Z",
+    "releaseUrl": "https://github.com/caohua13/peiyin-scoring/releases/tag/v1.0",
+    "hosting": "github-pages",
+    "gReady": 31
+  },
+  "works": [
+    {
+      "id": "G1",
+      "code": "G1",
+      "track": "G",
+      "team": "红音拾光队",
+      "work": "《隐于岁月 向阳而行》",
+      "submitter": "梁思齐",
+      "members": [],
+      "durationSec": 335.4,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G1.mp4",
+        "poster": "assets/video/G1.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G2",
+      "code": "G2",
+      "track": "G",
+      "team": "无敌要令叁",
+      "work": "罢工前夕",
+      "submitter": "陈思言",
+      "members": [],
+      "durationSec": 250.9,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media-2/assets/video/G2.mp4",
+        "poster": "assets/video/G2.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G3",
+      "code": "G3",
+      "track": "G",
+      "team": "进击的409",
+      "work": "建国大业",
+      "submitter": "张清珏",
+      "members": [
+        {
+          "name": "张清珏",
+          "sid": "202600620151",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "方怡然",
+          "sid": "202600620115",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "杨涵",
+          "sid": "202600620067",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "邹汶轩",
+          "sid": "202600620132",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "范嘉馨",
+          "sid": "202600620020",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "朱予舒",
+          "sid": "202600620043",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 187.9,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G3.mp4",
+        "poster": "assets/video/G3.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G4",
+      "code": "G4",
+      "track": "G",
+      "team": "观影溯时",
+      "work": "半条被子",
+      "submitter": "李沛霖",
+      "members": [
+        {
+          "name": "李沛霖",
+          "sid": "202500620151",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "于宁宁",
+          "sid": "202500620390",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "张馨予",
+          "sid": "202500620421",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "臧钧友",
+          "sid": "202600720306",
+          "college": "怀卡托国际商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 406,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media-3/assets/video/G4.mp4",
+        "poster": "assets/video/G4.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G5",
+      "code": "G5",
+      "track": "G",
+      "team": "配音之王",
+      "work": "黄金年代",
+      "submitter": "曹思雨",
+      "members": [
+        {
+          "name": "曹思雨",
+          "sid": "202638352",
+          "college": "数学与统计学院",
+          "leader": true
+        },
+        {
+          "name": "王禹璇",
+          "sid": "202618404",
+          "college": "数学与统计学院",
+          "leader": false
+        },
+        {
+          "name": "朱镕利",
+          "sid": "202618397",
+          "college": "数学与统计学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 345.8,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G5.mp4",
+        "poster": "assets/video/G5.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G6",
+      "code": "G6",
+      "track": "G",
+      "team": "所向无敌",
+      "work": "永远的红色电波",
+      "submitter": "陈宣而",
+      "members": [
+        {
+          "name": "陈宣而",
+          "sid": "20230630173",
+          "college": "低空学院",
+          "leader": true
+        },
+        {
+          "name": "李丽媗",
+          "sid": "202300630027",
+          "college": "低空学院",
+          "leader": false
+        },
+        {
+          "name": "周文晶",
+          "sid": "202300630107",
+          "college": "低空学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 328.2,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media-2/assets/video/G6.mp4",
+        "poster": "assets/video/G6.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G7",
+      "code": "G7",
+      "track": "G",
+      "team": "入釉寻踪团队",
+      "work": "《半条被子》",
+      "submitter": "郝英辰",
+      "members": [
+        {
+          "name": "郝英辰",
+          "sid": "202500650049",
+          "college": "艺术学院",
+          "leader": true
+        },
+        {
+          "name": "宫畅",
+          "sid": "202500650047",
+          "college": "艺术学院",
+          "leader": false
+        },
+        {
+          "name": "姜佳璐",
+          "sid": "202500650050",
+          "college": "艺术学院",
+          "leader": false
+        },
+        {
+          "name": "李欣怡",
+          "sid": "202500650052",
+          "college": "艺术学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 357.5,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media-2/assets/video/G7.mp4",
+        "poster": "assets/video/G7.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G8",
+      "code": "G8",
+      "track": "G",
+      "team": "乘风逐浪队",
+      "work": "《建国大业》",
+      "submitter": "姜瑞能",
+      "members": [
+        {
+          "name": "姜瑞能",
+          "sid": "2026 00720222",
+          "college": "怀卡托国际商学院",
+          "leader": true
+        },
+        {
+          "name": "王彦涵",
+          "sid": "2026 00720218",
+          "college": "怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "刘思伽",
+          "sid": "2026 00720179",
+          "college": "怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "曾子晗",
+          "sid": "2026 00720178",
+          "college": "怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "杨程译",
+          "sid": "2026 00720217",
+          "college": "怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "邓子恬",
+          "sid": "2026 00720216",
+          "college": "怀卡托国际商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 368,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media-3/assets/video/G8.mp4",
+        "poster": "assets/video/G8.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G9",
+      "code": "G9",
+      "track": "G",
+      "team": "追风小队",
+      "work": "追风者",
+      "submitter": "井致",
+      "members": [
+        {
+          "name": "井致",
+          "sid": "202500620134",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "黄泷锐",
+          "sid": "202500620112",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "马艺宁",
+          "sid": "202500620241",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "李婷婷",
+          "sid": "202500620159",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "张琪",
+          "sid": "202600620107",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "仲建宇",
+          "sid": "202500640171",
+          "college": "纪检监察学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 267.5,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G9.mp4",
+        "poster": "assets/video/G9.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G10",
+      "code": "G10",
+      "track": "G",
+      "team": "声栖四叶",
+      "work": "《“她”力量》",
+      "submitter": "敬雯琰",
+      "members": [],
+      "durationSec": 391.5,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media-3/assets/video/G10.mp4",
+        "poster": "assets/video/G10.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G11",
+      "code": "G11",
+      "track": "G",
+      "team": "星火序言",
+      "work": "百合花新编",
+      "submitter": "李湘",
+      "members": [],
+      "durationSec": 403.2,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G11.mp4",
+        "poster": "assets/video/G11.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G12",
+      "code": "G12",
+      "track": "G",
+      "team": "琼崖回声队",
+      "work": "电影《红色娘子军》选段",
+      "submitter": "李宇欣",
+      "members": [
+        {
+          "name": "李宇欣",
+          "sid": "202600610109",
+          "college": "文化传播学院",
+          "leader": true
+        },
+        {
+          "name": "朱鑫意",
+          "sid": "202300630252",
+          "college": "翻译学院",
+          "leader": false
+        },
+        {
+          "name": "委思羽",
+          "sid": "202400620158",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "童心悦",
+          "sid": "202400620072",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "杨睿昳",
+          "sid": "202400620064",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "刘镒昌",
+          "sid": "202500600015",
+          "college": "东北亚学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 313.3,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G12.mp4",
+        "poster": "assets/video/G12.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G13",
+      "code": "G13",
+      "track": "G",
+      "team": "汀兰音社",
+      "work": "她的星火",
+      "submitter": "梁师瑾",
+      "members": [
+        {
+          "name": "梁师瑾",
+          "sid": "202600720295",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": true
+        },
+        {
+          "name": "单艺嘉",
+          "sid": "202400620268",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "罗一",
+          "sid": "202600620046",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "赵林霞",
+          "sid": "202600620015",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "李奕萱",
+          "sid": "202600620106",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "王晓翊",
+          "sid": "202400620090",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 363.3,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media-2/assets/video/G13.mp4",
+        "poster": "assets/video/G13.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G14",
+      "code": "G14",
+      "track": "G",
+      "team": "声财有道队",
+      "work": "建国大业",
+      "submitter": "廖妤婕",
+      "members": [
+        {
+          "name": "廖妤婕",
+          "sid": "202500620179",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "向雨轩",
+          "sid": "202500620348",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "袁欣玥",
+          "sid": "202500620397",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "先泽亮",
+          "sid": "202500620345",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "张佳慧",
+          "sid": "202500620345",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "扈新好",
+          "sid": "202500620345",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 302.4,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media-2/assets/video/G14.mp4",
+        "poster": "assets/video/G14.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G15",
+      "code": "G15",
+      "track": "G",
+      "team": "逐光小队",
+      "work": "建党伟业",
+      "submitter": "刘梓煊",
+      "members": [
+        {
+          "name": "刘梓煊",
+          "sid": "202400610039",
+          "college": "文化传播学院",
+          "leader": true
+        },
+        {
+          "name": "王天瑞",
+          "sid": "202400610060",
+          "college": "文化传播学院",
+          "leader": false
+        },
+        {
+          "name": "于路",
+          "sid": "202400610165",
+          "college": "文化传播学院",
+          "leader": false
+        },
+        {
+          "name": "杨晶予",
+          "sid": "202400620161",
+          "college": "文化传播学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 246.6,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media-2/assets/video/G15.mp4",
+        "poster": "assets/video/G15.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G16",
+      "code": "G16",
+      "track": "G",
+      "team": "草原小分队",
+      "work": "燎原星火",
+      "submitter": "贾玉荣",
+      "members": [
+        {
+          "name": "贾玉荣",
+          "sid": "202600640094",
+          "college": "纪检监察学院",
+          "leader": false
+        },
+        {
+          "name": "李伊",
+          "sid": "202600640140",
+          "college": "纪检监察学院",
+          "leader": false
+        },
+        {
+          "name": "叶建睿",
+          "sid": "202600640116",
+          "college": "纪检监察学院",
+          "leader": true
+        }
+      ],
+      "durationSec": 286.4,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media-2/assets/video/G16.mp4",
+        "poster": "assets/video/G16.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G17",
+      "code": "G17",
+      "track": "G",
+      "team": "关东组",
+      "work": "她",
+      "submitter": "郇静怡",
+      "members": [
+        {
+          "name": "郇静怡",
+          "sid": "202500620365",
+          "college": "翻译学院",
+          "leader": true
+        },
+        {
+          "name": "杨艺虹",
+          "sid": "202500630132",
+          "college": "翻译学院",
+          "leader": false
+        },
+        {
+          "name": "卞井雅",
+          "sid": "202500630001",
+          "college": "翻译学院",
+          "leader": false
+        },
+        {
+          "name": "刘美琪",
+          "sid": "202500620199",
+          "college": "翻译学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 222.4,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media-2/assets/video/G17.mp4",
+        "poster": "assets/video/G17.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G18",
+      "code": "G18",
+      "track": "G",
+      "team": "琼崖回声队",
+      "work": "娘子军·声起琼崖",
+      "submitter": "庞梓彤",
+      "members": [
+        {
+          "name": "庞梓彤",
+          "sid": "202500830113",
+          "college": "空间科学与技术学院",
+          "leader": true
+        },
+        {
+          "name": "李曼可",
+          "sid": "202600720342",
+          "college": "怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "宋晗畅",
+          "sid": "202500800421",
+          "college": "低空科学与工程学院",
+          "leader": false
+        },
+        {
+          "name": "朱禹臣",
+          "sid": "202600720107",
+          "college": "怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "周慧婷",
+          "sid": "202600830184",
+          "college": "空间科学与技术学院",
+          "leader": false
+        },
+        {
+          "name": "吴佳芯",
+          "sid": "202500640121",
+          "college": "纪检监察学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 203,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G18.mp4",
+        "poster": "assets/video/G18.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G19",
+      "code": "G19",
+      "track": "G",
+      "team": "冀南薪火队",
+      "work": "《冀南银行》",
+      "submitter": "邵雨辰",
+      "members": [
+        {
+          "name": "邵雨辰",
+          "sid": "202600620128",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "陈龙",
+          "sid": "202500630004",
+          "college": "翻译学院",
+          "leader": false
+        },
+        {
+          "name": "骆义姗",
+          "sid": "202600620169",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "席雨馨",
+          "sid": "202600630031",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 294.7,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G19.mp4",
+        "poster": "assets/video/G19.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G20",
+      "code": "G20",
+      "track": "G",
+      "team": "从容应队",
+      "work": "追风者",
+      "submitter": "王灵慧",
+      "members": [
+        {
+          "name": "王灵慧",
+          "sid": "202500630095",
+          "college": "文化传播学院",
+          "leader": true
+        },
+        {
+          "name": "曹源",
+          "sid": "202500610004",
+          "college": "文化传播学院",
+          "leader": false
+        },
+        {
+          "name": "庞惠珂",
+          "sid": "202400810095",
+          "college": "文化传播学院",
+          "leader": false
+        },
+        {
+          "name": "王骄阳",
+          "sid": "202400600025",
+          "college": "文化传播学院",
+          "leader": false
+        },
+        {
+          "name": "杨展妍",
+          "sid": "202500800616",
+          "college": "低空科学与工程学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 272,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G20.mp4",
+        "poster": "assets/video/G20.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G21",
+      "code": "G21",
+      "track": "G",
+      "team": "声叙万象队",
+      "work": "《105年，初心滚烫！》",
+      "submitter": "王妍文序",
+      "members": [
+        {
+          "name": "王妍文序",
+          "sid": "202400620020",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "逯濮硕",
+          "sid": "202400620111",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "薛翔翰",
+          "sid": "202400620139",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "江恺琦",
+          "sid": "202400620132",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "刘钊辰",
+          "sid": "202400620338",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "朱梦芸",
+          "sid": "202500620459",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 398.9,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G21.mp4",
+        "poster": "assets/video/G21.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G22",
+      "code": "G22",
+      "track": "G",
+      "team": "启明声队",
+      "work": "百年新声，启明华夏",
+      "submitter": "姚慕瑶",
+      "members": [
+        {
+          "name": "姚慕瑶",
+          "sid": "202400620067",
+          "college": "空间科学与技术学院",
+          "leader": true
+        },
+        {
+          "name": "左静怡",
+          "sid": "202400620187",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "周子豪",
+          "sid": "202400830034",
+          "college": "空间科学与技术学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 299.1,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media-4/assets/video/G22.mp4",
+        "poster": "assets/video/G22.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G23",
+      "code": "G23",
+      "track": "G",
+      "team": "请输入文本队",
+      "work": "人物故事——许涤新",
+      "submitter": "孙澳",
+      "members": [
+        {
+          "name": "孙澳",
+          "sid": "202500800434",
+          "college": "低空科学与工程学院",
+          "leader": true
+        },
+        {
+          "name": "李润田",
+          "sid": "202500800223",
+          "college": "低空科学与工程学院",
+          "leader": false
+        },
+        {
+          "name": "吴瑾",
+          "sid": "202500800551",
+          "college": "低空科学与工程学院",
+          "leader": false
+        },
+        {
+          "name": "李星",
+          "sid": "202500800236",
+          "college": "低空科学与工程学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 320.1,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G23.mp4",
+        "poster": "assets/video/G23.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G24",
+      "code": "G24",
+      "track": "G",
+      "team": "星火叙声队",
+      "work": "百年回响",
+      "submitter": "陈一葶",
+      "members": [
+        {
+          "name": "陈一葶",
+          "sid": "202300630116",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "于新娟",
+          "sid": "202400620277",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "于泽泽",
+          "sid": "202500620393",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "尚英杰",
+          "sid": "202500620267",
+          "college": "低空科学与工程学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 237.7,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G24.mp4",
+        "poster": "assets/video/G24.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G25",
+      "code": "G25",
+      "track": "G",
+      "team": "怀瑾斩棘队",
+      "work": "《荆棘生花，巾帼赴山河》",
+      "submitter": "陈子贺",
+      "members": [
+        {
+          "name": "陈子贺",
+          "sid": "202500620032",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "胡楷敏",
+          "sid": "202500620103",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "熊颖",
+          "sid": "202500620354",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "蒋雪莲",
+          "sid": "202500800178",
+          "college": "低空科学与技术学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 189.2,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media-2/assets/video/G25.mp4",
+        "poster": "assets/video/G25.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G26",
+      "code": "G26",
+      "track": "G",
+      "team": "抗联队",
+      "work": "归队",
+      "submitter": "王福文",
+      "members": [
+        {
+          "name": "王福文",
+          "sid": "202400620101",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "尹千雨",
+          "sid": "202400620244",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "李东儒",
+          "sid": "202600640057",
+          "college": "纪检监察学院",
+          "leader": false
+        },
+        {
+          "name": "刘城郡",
+          "sid": "202500620185",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "滕云飞",
+          "sid": "202500620290",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "吕城周",
+          "sid": "202600640075",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 392.5,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G26.mp4",
+        "poster": "assets/video/G26.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G27",
+      "code": "G27",
+      "track": "G",
+      "team": "一炬三声",
+      "work": "黎明前的呐喊",
+      "submitter": "金一冉",
+      "members": [
+        {
+          "name": "金一冉",
+          "sid": "202600720008",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": true
+        },
+        {
+          "name": "陈禹含",
+          "sid": "202600720054",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "苗钧童",
+          "sid": "202600720037",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 235.7,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G27.mp4",
+        "poster": "assets/video/G27.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G28",
+      "code": "G28",
+      "track": "G",
+      "team": "声承薪火队",
+      "work": "彼时巾帼，亦怀星火",
+      "submitter": "王书涵",
+      "members": [
+        {
+          "name": "王书涵",
+          "sid": "202400800380",
+          "college": "低空科学与工程学院",
+          "leader": true
+        },
+        {
+          "name": "郝冰娜",
+          "sid": "202400800420",
+          "college": "低空科学与工程学院",
+          "leader": false
+        },
+        {
+          "name": "郑雪儿",
+          "sid": "202400800423",
+          "college": "低空科学与工程学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 222.8,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G28.mp4",
+        "poster": "assets/video/G28.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G29",
+      "code": "G29",
+      "track": "G",
+      "team": "赴约1949",
+      "work": "建国大业",
+      "submitter": "王越",
+      "members": [
+        {
+          "name": "王越",
+          "sid": "202500600073",
+          "college": "东北亚学院",
+          "leader": false
+        },
+        {
+          "name": "鲍士慧",
+          "sid": "202500600038",
+          "college": "纪检监察学院",
+          "leader": false
+        },
+        {
+          "name": "胡炳祺",
+          "sid": "202500630040",
+          "college": "翻译学院",
+          "leader": false
+        },
+        {
+          "name": "史志诚",
+          "sid": "202500800419",
+          "college": "低空科学与工程学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 335.4,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G29.mp4",
+        "poster": "assets/video/G29.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G30",
+      "code": "G30",
+      "track": "G",
+      "team": "天启",
+      "work": "《半条被子》",
+      "submitter": "蒋玥",
+      "members": [
+        {
+          "name": "蒋玥",
+          "sid": "202600720252",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": true
+        },
+        {
+          "name": "冯瑾瑜",
+          "sid": "202600720253",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "肖宇涵",
+          "sid": "202600720249",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "侯思颖",
+          "sid": "202600720278",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 353.3,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G30.mp4",
+        "poster": "assets/video/G30.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "G31",
+      "code": "G31",
+      "track": "G",
+      "team": "青声不息队",
+      "work": "《巾帼音，振山河》",
+      "submitter": "陈佳",
+      "members": [
+        {
+          "name": "陈佳",
+          "sid": "202400620062",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "刘心睿",
+          "sid": "202400820039",
+          "college": "数学与统计学院",
+          "leader": false
+        },
+        {
+          "name": "杨佳慧",
+          "sid": "202400620021",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "翟若冰",
+          "sid": "202400620148",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "王贺诚",
+          "sid": "202600820206",
+          "college": "数学与统计学院",
+          "leader": false
+        },
+        {
+          "name": "俞浩然",
+          "sid": "202500600085",
+          "college": "东北亚学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 222.9,
+      "video": {
+        "type": "mp4",
+        "src": "https://caohua13.github.io/peiyin-g-media/assets/video/G31.mp4",
+        "poster": "assets/video/G31.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "Xx01",
+      "code": "Xx01",
+      "track": "X",
+      "team": "声生不息队",
+      "work": "《非凡中国，不朽十年》",
+      "submitter": "徐正洋",
+      "members": [
+        {
+          "name": "徐正扬",
+          "sid": "202500610128",
+          "college": "文化传播学院",
+          "leader": true
+        },
+        {
+          "name": "王英宁",
+          "sid": "202500610117",
+          "college": "文化传播学院",
+          "leader": false
+        },
+        {
+          "name": "白梓硕",
+          "sid": "202600610089",
+          "college": "文化传播学院",
+          "leader": false
+        },
+        {
+          "name": "王研",
+          "sid": "202500610115",
+          "college": "文化传播学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 269.1,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/Xx01.mp4",
+        "poster": "assets/video/Xx01.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "Xx02",
+      "code": "Xx02",
+      "track": "X",
+      "team": "青禾颂",
+      "work": "《万山红遍，芳华有声》",
+      "submitter": "蒙雨",
+      "members": [
+        {
+          "name": "蒙雨",
+          "sid": "202500620249",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "李雨梦",
+          "sid": "202500620170",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "甄文昕",
+          "sid": "202500620441",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "张夏恩",
+          "sid": "202500620418",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 368.4,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/Xx02.mp4",
+        "poster": "assets/video/Xx02.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "Xx03",
+      "code": "Xx03",
+      "track": "X",
+      "team": "FORTUNE队",
+      "work": "山花烂漫时·谷雨逢春",
+      "submitter": "徐艺菲",
+      "members": [
+        {
+          "name": "徐艺菲",
+          "sid": "202400620502",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "孙雯",
+          "sid": "202400620518",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "张毓洋",
+          "sid": "202400620407",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 461.6,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/Xx03.mp4",
+        "poster": "assets/video/Xx03.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "Xx04",
+      "code": "Xx04",
+      "track": "X",
+      "team": "凌云志远队",
+      "work": "菌菇生梦，共筑小康",
+      "submitter": "苏昌硕",
+      "members": [
+        {
+          "name": "苏昌硕",
+          "sid": "202500640094",
+          "college": "纪检监察学院",
+          "leader": true
+        },
+        {
+          "name": "陈宥臻",
+          "sid": "202500640008",
+          "college": "纪检监察学院",
+          "leader": false
+        },
+        {
+          "name": "陈奕昂",
+          "sid": "202500640007",
+          "college": "纪检监察学院",
+          "leader": false
+        },
+        {
+          "name": "杜欣彤",
+          "sid": "202500640026",
+          "college": "纪检监察学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 221,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/Xx04.mp4",
+        "poster": "assets/video/Xx04.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "Xx05",
+      "code": "Xx05",
+      "track": "X",
+      "team": "灯塔队",
+      "work": "《支教日记 —— 海上读书声》",
+      "submitter": "李子萌",
+      "members": [
+        {
+          "name": "李子萌",
+          "sid": "202400640091",
+          "college": "纪检监察学院",
+          "leader": true
+        },
+        {
+          "name": "柴梦可",
+          "sid": "202400640177",
+          "college": "纪检监察学院",
+          "leader": false
+        },
+        {
+          "name": "庞博",
+          "sid": "202300630084",
+          "college": "纪检监察学院",
+          "leader": false
+        },
+        {
+          "name": "陈惠子",
+          "sid": "202400640211",
+          "college": "纪检监察学院",
+          "leader": false
+        },
+        {
+          "name": "高婧雯",
+          "sid": "202400640041",
+          "college": "纪检监察学院",
+          "leader": false
+        },
+        {
+          "name": "邓茜文",
+          "sid": "202400640033",
+          "college": "纪检监察学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 426.4,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/Xx05.mp4",
+        "poster": "assets/video/Xx05.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J1",
+      "code": "J1",
+      "track": "J",
+      "team": "声映红信队",
+      "work": "《算盘虽停，账本鲜红》",
+      "submitter": "潘蕊玲",
+      "members": [
+        {
+          "name": "潘蕊玲",
+          "sid": "202500620255",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "张翰钦",
+          "sid": "202500620405",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "张航",
+          "sid": "202500620406",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "严培玉",
+          "sid": "202600620119",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "牛雨涵",
+          "sid": "202600630009",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 475.6,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J1.mp4",
+        "poster": "assets/video/J1.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J2",
+      "code": "J2",
+      "track": "J",
+      "team": "声映初心队",
+      "work": "信用与民心",
+      "submitter": "周梓彦",
+      "members": [
+        {
+          "name": "周梓彦",
+          "sid": "202500830211",
+          "college": "空间科学与技术学院",
+          "leader": true
+        },
+        {
+          "name": "张诚远",
+          "sid": "202500830181",
+          "college": "空间科学与技术学院",
+          "leader": false
+        },
+        {
+          "name": "许汪晗",
+          "sid": "202500830158",
+          "college": "空间科学与技术学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 314.1,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J2.mp4",
+        "poster": "assets/video/J2.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J3",
+      "code": "J3",
+      "track": "J",
+      "team": "红途新程队",
+      "work": "中华苏维埃纸币",
+      "submitter": "殷家浩",
+      "members": [
+        {
+          "name": "殷家浩",
+          "sid": "202500800624",
+          "college": "低空科学与工程学院",
+          "leader": true
+        },
+        {
+          "name": "王晓雨",
+          "sid": "202500800512",
+          "college": "低空科学与工程学院",
+          "leader": false
+        },
+        {
+          "name": "王旭",
+          "sid": "202500820183",
+          "college": "数学与统计学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 425.7,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J3.mp4",
+        "poster": "assets/video/J3.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J4",
+      "code": "J4",
+      "track": "J",
+      "team": "薪火金声",
+      "work": "从瑞金走来—中国人民银行和红色国库事业发展时间轴",
+      "submitter": "何林孟昊",
+      "members": [
+        {
+          "name": "何林孟昊",
+          "sid": "202500620095",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "胡明杰",
+          "sid": "202500620104",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "郝美倩",
+          "sid": "202400620017",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "丁力丰",
+          "sid": "202500620053",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "丁俊杰",
+          "sid": "202500620052",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 255,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J4.mp4",
+        "poster": "assets/video/J4.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J5",
+      "code": "J5",
+      "track": "J",
+      "team": "海底小纵队",
+      "work": "红色金融",
+      "submitter": "李伊璐",
+      "members": [
+        {
+          "name": "李伊璐",
+          "sid": "202600720144",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": true
+        },
+        {
+          "name": "李楚涵",
+          "sid": "202600720140",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "于知言",
+          "sid": "202600720132",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "虞曼妮",
+          "sid": "202600720142",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 188.2,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J5.mp4",
+        "poster": "assets/video/J5.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J6",
+      "code": "J6",
+      "track": "J",
+      "team": "银元回声",
+      "work": "风起沪上·三人对峙",
+      "submitter": "韩宇",
+      "members": [
+        {
+          "name": "韩宇",
+          "sid": "202500800125",
+          "college": "低空科学与工程学院",
+          "leader": true
+        },
+        {
+          "name": "满佳蕊",
+          "sid": "202500620244",
+          "college": "低空科学与工程学院",
+          "leader": false
+        },
+        {
+          "name": "李旭东",
+          "sid": "202500800238",
+          "college": "低空科学与工程学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 300.3,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J6.mp4",
+        "poster": "assets/video/J6.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J7",
+      "code": "J7",
+      "track": "J",
+      "team": "赤心融行队",
+      "work": "《辣妹子辣（选段）》",
+      "submitter": "朱蕊",
+      "members": [
+        {
+          "name": "朱蕊",
+          "sid": "202500620460",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "李嘉颖",
+          "sid": "2025000620146",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "李恬贝",
+          "sid": "202500620157",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 184.3,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J7.mp4",
+        "poster": "assets/video/J7.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J8",
+      "code": "J8",
+      "track": "J",
+      "team": "破晓之声",
+      "work": "《破晓东方，银元之战—1949上海金融第一仗》",
+      "submitter": "王谊婷",
+      "members": [
+        {
+          "name": "王谊婷",
+          "sid": "202400620320",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "夏侯璐",
+          "sid": "202400630237",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "梁子阳",
+          "sid": "202400630142",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "蒋诗艺",
+          "sid": "202400630230",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "陈慧",
+          "sid": "202400630233",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "余晴",
+          "sid": "202400620412",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 479.7,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J8.mp4",
+        "poster": "assets/video/J8.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J9",
+      "code": "J9",
+      "track": "J",
+      "team": "TFgirls",
+      "work": "扁担载信 金融为民",
+      "submitter": "宋佳宁",
+      "members": [
+        {
+          "name": "宋佳宁",
+          "sid": "202600720026",
+          "college": "怀卡托国际商学院",
+          "leader": true
+        },
+        {
+          "name": "王佳妮",
+          "sid": "202600720023",
+          "college": "怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "于若涵",
+          "sid": "202600720105",
+          "college": "怀卡托国际商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 383.5,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J9.mp4",
+        "poster": "assets/video/J9.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J10",
+      "code": "J10",
+      "track": "J",
+      "team": "赤心经世队",
+      "work": "《金融为民，追风前行》",
+      "submitter": "周香序",
+      "members": [
+        {
+          "name": "周香序",
+          "sid": "202500620455",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "倪畅",
+          "sid": "202500620251",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "康津玮",
+          "sid": "202500620136",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "陈佳怡",
+          "sid": "202500620016",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "杨家羽",
+          "sid": "202500620370",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "任宇晴",
+          "sid": "202600720110",
+          "college": "怀卡托国际商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 476.6,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J10.mp4",
+        "poster": "assets/video/J10.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J11",
+      "code": "J11",
+      "track": "J",
+      "team": "潮起黄浦江队",
+      "work": "《大浦东》配音",
+      "submitter": "杨祖宇",
+      "members": [
+        {
+          "name": "杨祖宇",
+          "sid": "202600720193",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": true
+        },
+        {
+          "name": "解岳鹏",
+          "sid": "202600720239",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "徐振楠",
+          "sid": "202600720230",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "张珈赫",
+          "sid": "202600720198",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "王智鑫",
+          "sid": "202600720214",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "刘骞澳",
+          "sid": "202600720213",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 168.7,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J11.mp4",
+        "poster": "assets/video/J11.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J12",
+      "code": "J12",
+      "track": "J",
+      "team": "薪火金声队",
+      "work": "《百年金融三部曲》",
+      "submitter": "郝美倩",
+      "members": [
+        {
+          "name": "郝美倩",
+          "sid": "202400620017",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "郑雯慧",
+          "sid": "202500620443",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "李依林",
+          "sid": "202400800207",
+          "college": "低空科学与工程学院",
+          "leader": false
+        },
+        {
+          "name": "李婷婷",
+          "sid": "202500620159",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "仲建宇",
+          "sid": "202500640171",
+          "college": "纪检监察学院",
+          "leader": false
+        },
+        {
+          "name": "赵紫欣",
+          "sid": "202400620136",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 285.5,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J12.mp4",
+        "poster": "assets/video/J12.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J13",
+      "code": "J13",
+      "track": "J",
+      "team": "疯狂星期四",
+      "work": "《追风者：声映红途，财启新程》",
+      "submitter": "卢宇霏",
+      "members": [
+        {
+          "name": "卢宇霏",
+          "sid": "202600720002",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": true
+        },
+        {
+          "name": "谢睿",
+          "sid": "202600720099",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "邱昱霖",
+          "sid": "202600720327",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        },
+        {
+          "name": "王瀚民",
+          "sid": "202600720063",
+          "college": "山东大学怀卡托国际商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 479,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J13.mp4",
+        "poster": "assets/video/J13.jpg"
+      },
+      "missing": false
+    },
+    {
+      "id": "J14",
+      "code": "J14",
+      "track": "J",
+      "team": "觉醒特工队",
+      "work": "觉醒年代",
+      "submitter": "陆霆桓",
+      "members": [
+        {
+          "name": "陆霆桓",
+          "sid": "202500620228",
+          "college": "商学院",
+          "leader": true
+        },
+        {
+          "name": "李诗祺",
+          "sid": "202400620465",
+          "college": "商学院",
+          "leader": false
+        },
+        {
+          "name": "高宪彬",
+          "sid": "202400640101",
+          "college": "翻译学院",
+          "leader": false
+        },
+        {
+          "name": "原佳杰",
+          "sid": "202500630138",
+          "college": "翻译学院",
+          "leader": false
+        },
+        {
+          "name": "马欣芮",
+          "sid": "202500630066",
+          "college": "翻译学院",
+          "leader": false
+        },
+        {
+          "name": "林艺",
+          "sid": "202400620056",
+          "college": "商学院",
+          "leader": false
+        }
+      ],
+      "durationSec": 319.1,
+      "video": {
+        "type": "mp4",
+        "src": "assets/video/J14.mp4",
+        "poster": "assets/video/J14.jpg"
+      },
+      "missing": false
+    }
+  ]
+}
