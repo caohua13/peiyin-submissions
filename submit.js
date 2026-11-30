@@ -78,8 +78,6 @@ function fmtDur(sec) { const m = Math.floor(sec / 60), s = Math.round(sec % 60);
 /* ---------- 初始化 ---------- */
 async function init() {
   try {
-    const cfgRes = await fetch('../scoring-site/data/config.js').catch(() => null);
-    // 同域下 config 在 data/config.js
     const res = await fetch('data/config.js');
     if (!res.ok) throw new Error('找不到配置');
     // 执行 config.js
@@ -253,7 +251,7 @@ function validateForm() {
   if (!d.audioRecording) errs.push('请选择音频录制方式');
   if (d.audioRecording === 'ai' && !d.audioAiTool) errs.push('请填写 AI 语音工具名称');
   if (!d.music) errs.push('请选择配乐/音效情况');
-  if (d.music !== 'none' && !d.musicSource) errs.push('请填写配乐/音效来源');
+  if (d.music && d.music !== 'none' && !d.musicSource) errs.push('请填写配乐/音效来源');
   if (!d.commitment) errs.push('请勾选素材授权承诺');
   return { errors: errs, data: d };
 }
