@@ -168,26 +168,16 @@
 
   function showGate(preselect) {
     const sel = $('#gate-team-select');
-    const groups = [
-      ['G', '革命主题赛道'],
-      ['X', '新时代主题赛道'],
-      ['J', '金融主题赛道'],
-    ];
+    const list = (teamsDoc.teams || []).slice().sort((a, b) => a.finalCode.localeCompare(b.finalCode));
     sel.innerHTML = '<option value="">— 请选择队伍 —</option>';
-    groups.forEach(([code, label]) => {
-      const list = (teamsDoc.teams || []).filter(t => t.track === code);
-      if (!list.length) return;
-      const og = document.createElement('optgroup');
-      og.label = label;
-      list.forEach(t => {
-        const o = document.createElement('option');
-        o.value = t.finalCode;
-        o.textContent = t.finalCode + ' · ' + t.team + '（初赛 ' + t.prelimId + '）';
-        og.appendChild(o);
-      });
-      sel.appendChild(og);
+    list.forEach(t => {
+      const leader = (t.members || []).find(m => m.leader);
+      const o = document.createElement('option');
+      o.value = t.finalCode;
+      o.textContent = t.finalCode + ' · ' + t.team + (leader ? ' · 队长 ' + leader.name : '');
+      sel.appendChild(o);
     });
-    if (preselect && (teamsDoc.teams || []).some(t => t.finalCode === preselect)) sel.value = preselect;
+    if (preselect && list.some(t => t.finalCode === preselect)) sel.value = preselect;
 
     $('#gate').style.display = 'block';
     $('#gate-btn').addEventListener('click', tryUnlock);
@@ -236,7 +226,10 @@
     // 口令属于另一支队伍？给出明确提示，避免近名队伍选错
     const owner = (teamsDoc.teams || []).find(x => x.keyHash === h);
     if (owner && picked) {
-      msg.innerHTML = '<span style="color:#b91c1c">该口令属于 ' + owner.finalCode + '「' + esc(owner.team) + '」，<br>你选的是 ' + picked.finalCode + '「' + esc(picked.team) + '」，请重新选择</span>';
+      const lead = (owner.members || []).find(m => m.leader);
+      msg.innerHTML = '<span style="color:#b91c1c">该口令属于 ' + owner.finalCode + '「' + esc(owner.team) + '」' +
+        (lead ? '（队长 ' + esc(lead.name) + '）' : '') +
+        '，<br>你选的是 ' + picked.finalCode + '「' + esc(picked.team) + '」，请重新选择</span>';
       shake();
       inp.value = '';
       return;
