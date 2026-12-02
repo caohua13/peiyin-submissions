@@ -9,7 +9,11 @@
       "X": 2,
       "J": 6
     },
-    "keyedAt": "2026-12-02T16:19:59.299Z"
+    "keyedAt": "2026-12-02T16:19:59.299Z",
+    "hashAlgo": "pbkdf2-sha256-600000",
+    "keySaltPrefix": "shengyinghoutu-2026-",
+    "hashLen": 32,
+    "updatedAt": "2026-12-02T16:49:41.981Z"
   },
   "teams": [
     {
@@ -45,7 +49,8 @@
           "role": ""
         }
       ],
-      "keyHash": "9c4ff6c09496b48c"
+      "keyHash": "f66f1469eb563e0c1c7fe9366858b62fdd755eb8be9dde054510962972e4735d",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F02",
@@ -80,7 +85,8 @@
           "role": ""
         }
       ],
-      "keyHash": "9de38a7149b31745"
+      "keyHash": "85a8da529ced63dd6867de580fae46605022171196b748568e0934224bacd4d6",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F03",
@@ -122,7 +128,8 @@
           "role": ""
         }
       ],
-      "keyHash": "4ef1828573775202"
+      "keyHash": "f44c78762b0c7bed02f5b9400bc8346217ba28b2b26347a99a6dbe76d359d9a8",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F04",
@@ -178,7 +185,8 @@
           "role": ""
         }
       ],
-      "keyHash": "c3f64d8ee9880f2e"
+      "keyHash": "341f22bb48988da38a1223e3e3b2e5b2bb92b686dd3051f9849cefd1515a7644",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F05",
@@ -227,7 +235,8 @@
           "role": ""
         }
       ],
-      "keyHash": "bcaeec273e0acd4c"
+      "keyHash": "a0d27aeda69fbf7452cbba048a4e513656b0e608381e490c3bdb8dd0a8cdd3e8",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F06",
@@ -262,7 +271,8 @@
           "role": ""
         }
       ],
-      "keyHash": "36fda24098237ba7"
+      "keyHash": "0d1fcb6f55592b0d8ea43d3e9d43e76c37d095bd9300e79483bb21b4a7a59f62",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F07",
@@ -304,7 +314,8 @@
           "role": ""
         }
       ],
-      "keyHash": "6ceb371e3de0b8a9"
+      "keyHash": "717bc6d31bd550cbe7d292b0bb00a05407aab7854792fb75c4852955bee89ed8",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F08",
@@ -360,7 +371,8 @@
           "role": ""
         }
       ],
-      "keyHash": "5841663d72788599"
+      "keyHash": "a530f8199fa2acdb29c66a40104d27bca9b595c7f2121e96a7e6a4d6883df8d3",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F09",
@@ -416,7 +428,8 @@
           "role": ""
         }
       ],
-      "keyHash": "0b38d8a3170a06de"
+      "keyHash": "f8d9df7b235c2b1420fc651b266ea44d0b251ae55dca421e95bde8ca25d2523b",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F10",
@@ -472,7 +485,8 @@
           "role": ""
         }
       ],
-      "keyHash": "dde45376c1b06097"
+      "keyHash": "823da3755669960ab8af053df02ebce9f2d9c03a9699c82579c6c82f4c342f09",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F11",
@@ -507,7 +521,8 @@
           "role": ""
         }
       ],
-      "keyHash": "891b2db2c49c47e9"
+      "keyHash": "3c9841441400cc8befda44f3c8b5de37ad9ffad85ec45950f856490caef04686",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F12",
@@ -563,7 +578,8 @@
           "role": ""
         }
       ],
-      "keyHash": "bb26d963515432c5"
+      "keyHash": "6dd0338419adb49fa5209c0e3087e97e5731b6cf78675e218f9a3b219be8c4d0",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F13",
@@ -619,7 +635,8 @@
           "role": ""
         }
       ],
-      "keyHash": "6d2b58b16445b5ac"
+      "keyHash": "e8b2dcb514cab1d70d1bfce2f46a2f9661e9fd0b27f39179d3351ee63af2431d",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F14",
@@ -668,7 +685,8 @@
           "role": ""
         }
       ],
-      "keyHash": "f06f60837a877b8b"
+      "keyHash": "f2a4f52e243f48497b7bf03e4d27d8585fdcfb61070486833b2e686ad33d994d",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F15",
@@ -703,7 +721,8 @@
           "role": ""
         }
       ],
-      "keyHash": "3acc73c86d185ae9"
+      "keyHash": "ad7c4d6dc5ae8b14c702d29d44aaf00147d768ba4e8068d87a5b544a95acf7dc",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F16",
@@ -745,7 +764,8 @@
           "role": ""
         }
       ],
-      "keyHash": "dd9fc23bd14257ac"
+      "keyHash": "2e5aac7ff681fc90cd9db236419c3d8711b4597cc6c9425388d3b2eff9bed35f",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F17",
@@ -758,7 +778,8 @@
       "prelimWork": "《隐于岁月 向阳而行》",
       "prelimScore": 83.71,
       "members": [],
-      "keyHash": "f83b9f8edff5378d"
+      "keyHash": "7ca9f2488b5725da9e0620aa9e5b40245d110b71e98367ff92cf93a15e983238",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F18",
@@ -814,7 +835,8 @@
           "role": ""
         }
       ],
-      "keyHash": "9963c301ff6d2756"
+      "keyHash": "389bed435a83d521fda5c9ca9e86868f6e8b6cbc9199d26ffb411931fe7fa64b",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F19",
@@ -863,7 +885,8 @@
           "role": ""
         }
       ],
-      "keyHash": "6d74dfff7229340b"
+      "keyHash": "aa74abfa6808c881107abbdfae8bd6d2d1bbf273409ae0fda90f42926c23b02b",
+      "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
       "finalCode": "F20",
@@ -898,7 +921,8 @@
           "role": ""
         }
       ],
-      "keyHash": "3f8ebcef1246d480"
+      "keyHash": "f2090987552c2541ea47f5b5aa6aac09b3f714c213da5e1719bb17cf38a7f953",
+      "hashAlgo": "pbkdf2-sha256-600000"
     }
   ]
 }
