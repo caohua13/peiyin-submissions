@@ -36,8 +36,14 @@
     "music": "none"
    },
    "video": {
-    "status": "pending",
-    "fileName": "TESTSRC.mp4"
+    "status": "ready",
+    "fileName": "TESTSRC.mp4",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media/assets/video/finals/TEST04.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-TEST04/TEST04-original.mp4",
+    "playbackMB": 0.7,
+    "width": 1280,
+    "height": 720,
+    "builtAt": "2026-12-02T17:48:33.352Z"
    }
   }
  }
