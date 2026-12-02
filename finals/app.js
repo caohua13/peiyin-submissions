@@ -4,11 +4,11 @@
 
   const REPO_OWNER = 'caohua13';
   const REPO_NAME = 'peiyin-submissions';
+  const INBOX_REPO = 'peiyin-inbox';
   const DATA_PATH = 'data/final-submissions.json';
-  const RELEASE_TAG = 'finals-inbox';
   const DEADLINE = new Date('2026-12-07T12:00:00+08:00');
   const MAX_BYTES = 800 * 1024 * 1024;
-  const CHUNK_BYTES = 90 * 1024 * 1024;
+  const CHUNK_BYTES = 32 * 1024 * 1024;
   const DRAFT_KEY = 'finals.draft.v1.';
 
   const $ = s => document.querySelector(s);
@@ -58,8 +58,11 @@
     const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
     return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 16);
   }
-  async function api(method, path, body, host) {
-    const res = await fetch('https://' + (host || 'api.github.com') + '/repos/' + REPO_OWNER + '/' + REPO_NAME + path, {
+  async function api(method, path, body, opts) {
+    opts = opts || {};
+    const repo = opts.repo || REPO_NAME;
+    const host = opts.host || 'api.github.com';
+    const res = await fetch('https://' + host + '/repos/' + REPO_OWNER + '/' + repo + path, {
       method: method,
       headers: {
         Authorization: 'Bearer ' + token,
@@ -73,7 +76,7 @@
     const text = await res.text();
     let json = null;
     try { json = text ? JSON.parse(text) : null; } catch (e) { json = { raw: text }; }
-    if (!res.ok) throw Object.assign(new Error(method + ' ' + path + ' → ' + res.status + ' ' + text.slice(0, 160)), { status: res.status });
+    if (!res.ok) throw Object.assign(new Error(method + ' ' + path + ' → ' + res.status + ' ' + text.slice(0, 160)), { status: res.status, body: json });
     return json;
   }
   function toast(msg, type) {
@@ -437,57 +440,16 @@
     $('#idea-count').textContent = ($('#createIdea').value || '').length + ' / 300';
   }
 
-  /* ---------- 上传 ---------- */
-  async function ensureRelease() {
-    if (releaseId) return releaseId;
-    try {
-      const r = await api('GET', '/releases/tags/' + RELEASE_TAG);
-      if (r && r.id) { releaseId = r.id; return releaseId; }
-    } catch (e) { /* 不存在则创建 */ }
-    const made = await api('POST', '/releases', {
-      tag_name: RELEASE_TAG,
-      name: '决赛作品收件箱',
-      body: '决赛作品原始文件分片存放处，由提交页自动上传。',
-      draft: false,
-      prerelease: true
-    });
-    releaseId = made.id;
-    return releaseId;
-  }
-
-  async function uploadAsset(name, blob) {
-    const id = await ensureRelease();
-    const q = '?name=' + encodeURIComponent(name);
-    const headers = {
-      Authorization: 'Bearer ' + token,
-      'Content-Type': 'application/octet-stream',
-      'User-Agent': 'finals-submit',
-      Accept: 'application/vnd.github+json'
-    };
-    const paths = [
-      'https://uploads.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/releases/' + id + '/assets' + q,
-      'https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/releases/' + id + '/assets' + q
-    ];
-    let lastErr = null;
-    for (const url of paths) {
-      for (let attempt = 1; attempt <= 3; attempt++) {
-        try {
-          const res = await fetch(url, { method: 'POST', headers: headers, body: blob });
-          if (res.ok) return await res.json();
-          const txt = await res.text();
-          if (res.status === 422 && /already_exists/i.test(txt)) {
-            const del = await fetch('https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/releases/assets/PLACEHOLDER', { method: 'DELETE' });
-            throw new Error('同名分片已存在');
-          }
-          throw new Error('HTTP ' + res.status + ' ' + txt.slice(0, 120));
-        } catch (e) {
-          lastErr = e;
-          if (attempt < 3) await new Promise(r => setTimeout(r, 1200 * attempt));
-        }
-      }
+  /* ---------- 上传（Git Blob 分片 → 一次提交） ---------- */
+  function b64bytes(bytes) {
+    let bin = '';
+    const CH = 0x8000;
+    for (let i = 0; i < bytes.length; i += CH) {
+      bin += String.fromCharCode.apply(null, bytes.subarray(i, i + CH));
     }
-    throw lastErr || new Error('分片上传失败');
+    return btoa(bin);
   }
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
 
   function setProgress(pct, text) {
     $('#progress-wrap').style.display = 'block';
@@ -496,27 +458,53 @@
   }
 
   async function uploadVideo(code) {
-    const total = Math.max(1, Math.ceil(selectedFile.size / CHUNK_BYTES));
-    const names = [];
+    const size = selectedFile.size;
+    const total = Math.max(1, Math.ceil(size / CHUNK_BYTES));
+    const ext = (selectedFile.name.split('.').pop() || 'mp4').toLowerCase();
+    const entries = [];
+    const t0 = Date.now();
+
     for (let i = 0; i < total; i++) {
       const start = i * CHUNK_BYTES;
-      const end = Math.min(selectedFile.size, start + CHUNK_BYTES);
-      const blob = selectedFile.slice(start, end);
-      const name = code + '-part-' + String(i + 1).padStart(3, '0') + '.' + (selectedFile.name.split('.').pop() || 'mp4');
-      let done = false;
-      for (let retry = 0; retry < 3 && !done; retry++) {
+      const end = Math.min(size, start + CHUNK_BYTES);
+      const bytes = new Uint8Array(await selectedFile.slice(start, end).arrayBuffer());
+      const payload = b64bytes(bytes);
+      let sha = null, lastErr = null;
+      for (let attempt = 1; attempt <= 4 && !sha; attempt++) {
         try {
-          await uploadAsset(name, blob);
-          names.push(name);
-          done = true;
+          const blob = await api('POST', '/git/blobs', { content: payload, encoding: 'base64' }, { repo: INBOX_REPO });
+          sha = blob.sha;
         } catch (e) {
-          if (retry === 2) throw new Error('第 ' + (i + 1) + '/' + total + ' 片上传失败：' + e.message);
-          await new Promise(r => setTimeout(r, 1500));
+          lastErr = e;
+          if (attempt < 4) await sleep(1500 * attempt);
         }
       }
-      setProgress((i + 1) / total * 92, '正在上传第 ' + (i + 1) + '/' + total + ' 片（' + Math.round((i + 1) / total * 100) + '%）');
+      if (!sha) throw new Error('第 ' + (i + 1) + '/' + total + ' 片上传失败：' + (lastErr && lastErr.message || '未知错误'));
+      entries.push({ path: 'inbox/' + code + '/part-' + String(i + 1).padStart(3, '0') + '.' + ext, mode: '100644', type: 'blob', sha: sha });
+
+      const done = (i + 1) / total;
+      const mbDone = Math.round((end / 1048576));
+      const mbTotal = Math.round(size / 1048576);
+      const sec = Math.max(1, Math.round((Date.now() - t0) / 1000));
+      const speed = (mbDone / sec).toFixed(1);
+      const left = Math.max(0, Math.round((size - end) / 1048576 / Math.max(0.2, mbDone / sec) / 60));
+      setProgress(done * 90,
+        '正在上传 ' + (i + 1) + '/' + total + ' 片　' + mbDone + ' / ' + mbTotal + ' MB　' +
+        speed + ' MB/s　' + (done >= 1 ? '即将完成' : '剩余约 ' + left + ' 分钟'));
     }
-    return { chunks: names, total };
+
+    setProgress(93, '正在写入仓库…');
+    const ref = await api('GET', '/git/ref/heads/main', null, { repo: INBOX_REPO });
+    const baseCommit = await api('GET', '/git/commits/' + ref.object.sha, null, { repo: INBOX_REPO });
+    const tree = await api('POST', '/git/trees', { base_tree: baseCommit.tree.sha, tree: entries }, { repo: INBOX_REPO });
+    const commit = await api('POST', '/git/commits', {
+      message: 'inbox: ' + code + ' (' + total + ' 片, ' + (size / 1048576).toFixed(1) + 'MB)',
+      tree: tree.sha,
+      parents: [ref.object.sha]
+    }, { repo: INBOX_REPO });
+    await api('PATCH', '/git/refs/heads/main', { sha: commit.sha }, { repo: INBOX_REPO });
+
+    return { chunks: entries.map(e => e.path), total: total, commit: commit.sha, inboxRepo: INBOX_REPO };
   }
 
   /* ---------- 提交 ---------- */
@@ -571,7 +559,8 @@
           sizeMB: +probe.sizeMB.toFixed(1),
           chunks: up.chunks,
           chunkTotal: up.total,
-          releaseTag: RELEASE_TAG,
+          inboxRepo: up.inboxRepo,
+          inboxCommit: up.commit,
           status: 'pending_assembly'
         },
         technicalCheck: {
