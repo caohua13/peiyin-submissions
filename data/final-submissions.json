@@ -1,4 +1,44 @@
 {
-  "updatedAt": null,
-  "items": {}
+ "updatedAt": "2026-12-02T17:46:22.557Z",
+ "items": {
+  "TEST04": {
+   "finalCode": "TEST04",
+   "prelimId": "X99",
+   "team": "回填验证队",
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "prelimScore": 80,
+   "submittedAt": "2026-12-02T17:46:22.555Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "13800000000",
+    "qq": ""
+   },
+   "members": [
+    {
+     "name": "测试员",
+     "sid": "2023001",
+     "college": "测试学院",
+     "leader": true,
+     "role": "配音"
+    }
+   ],
+   "work": {
+    "name": "《回填链路验证》",
+    "dubForm": "group",
+    "intro": "验证用",
+    "createIdea": "验证用",
+    "durationSec": 4
+   },
+   "mediaStatement": {
+    "videoSource": "original",
+    "audioRecording": "self",
+    "music": "none"
+   },
+   "video": {
+    "status": "pending",
+    "fileName": "TESTSRC.mp4"
+   }
+  }
+ }
 }
