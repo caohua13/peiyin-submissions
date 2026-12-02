@@ -146,13 +146,92 @@
 
     if (key) {
       const h = await sha16(key);
-      authorized = h === team.keyHash;
+      if (h === team.keyHash) authorized = true;
     }
-    if (!authorized) readonly = true;
-    if (Date.now() > DEADLINE.getTime()) readonly = true;
+    try {
+      if (sessionStorage.getItem('finals.unlocked.' + team.finalCode) === '1') authorized = true;
+    } catch (e) { /* 隐私模式 */ }
 
+    if (!authorized) {
+      $('#loading').style.display = 'none';
+      showGate();
+      return;
+    }
+    await enter();
+  }
+
+  /* ---------- 口令校验 ---------- */
+  function gateKey() { return 'finals.gate.' + team.finalCode; }
+  function readAttempts() {
+    try { return JSON.parse(localStorage.getItem(gateKey()) || '{}'); } catch (e) { return {}; }
+  }
+  function writeAttempts(o) {
+    try { localStorage.setItem(gateKey(), JSON.stringify(o)); } catch (e) { }
+  }
+  function lockRemain() {
+    const a = readAttempts();
+    if (a.until && Date.now() < a.until) return Math.ceil((a.until - Date.now()) / 60000);
+    if (a.until && Date.now() >= a.until) writeAttempts({ n: 0 });
+    return 0;
+  }
+
+  function showGate() {
+    $('#gate').style.display = 'block';
+    $('#gate-team').textContent = team.finalCode + ' · ' + team.team;
+    $('#gate-btn').addEventListener('click', tryUnlock);
+    $('#gate-input').addEventListener('keydown', e => {
+      if (e.key === 'Enter') { e.preventDefault(); tryUnlock(); }
+    });
+    const left = lockRemain();
+    if (left > 0) {
+      $('#gate-btn').disabled = true;
+      $('#gate-msg').innerHTML = '<span style="color:#b91c1c">口令错误次数过多，请 ' + left + ' 分钟后再试</span>';
+    } else {
+      setTimeout(() => $('#gate-input').focus(), 150);
+    }
+  }
+
+  async function tryUnlock() {
+    const left = lockRemain();
+    if (left > 0) return;
+    const inp = $('#gate-input');
+    const val = (inp.value || '').trim().toLowerCase();
+    const msg = $('#gate-msg');
+    if (!val) { msg.innerHTML = '<span style="color:#b91c1c">请输入口令</span>'; return; }
+
+    const h = await sha16(val);
+    if (h === team.keyHash) {
+      authorized = true;
+      try { sessionStorage.setItem('finals.unlocked.' + team.finalCode, '1'); } catch (e) { }
+      writeAttempts({ n: 0 });
+      msg.innerHTML = '<span style="color:#15803d">口令正确</span>';
+      await enter();
+      return;
+    }
+
+    const a = readAttempts();
+    const n = (a.n || 0) + 1;
+    if (n >= 5) {
+      writeAttempts({ n: 0, until: Date.now() + 10 * 60000 });
+      msg.innerHTML = '<span style="color:#b91c1c">错误 5 次，已锁定 10 分钟</span>';
+      $('#gate-btn').disabled = true;
+    } else {
+      writeAttempts({ n: n });
+      msg.innerHTML = '<span style="color:#b91c1c">口令不正确，还可尝试 ' + (5 - n) + ' 次</span>';
+    }
+    inp.value = '';
+    inp.focus();
+    const card = document.querySelector('.gate-card');
+    card.classList.remove('gate-shake');
+    void card.offsetWidth;
+    card.classList.add('gate-shake');
+  }
+
+  async function enter() {
+    readonly = Date.now() > DEADLINE.getTime();
     await loadSubmission();
 
+    $('#gate').style.display = 'none';
     $('#loading').style.display = 'none';
     $('#main').style.display = 'block';
 
@@ -161,7 +240,7 @@
     restoreDraft();
     bind();
     tick();
-    setInterval(tick, 1000);
+    if (!window._cdTimer) window._cdTimer = setInterval(tick, 1000);
     if (readonly) applyReadonly();
     updateState();
   }
@@ -202,11 +281,6 @@
 
     if (readonly) {
       $('#closed-box').style.display = 'block';
-      if (!authorized) {
-        $('#closed-box').querySelector('.notice-title').textContent = '只读模式';
-        $('#closed-box').querySelector('.notice-body').textContent =
-          '当前链接缺少有效密钥，只能查看，不能提交。如需提交请使用组委会发给你的完整链接。';
-      }
     }
   }
 
