@@ -130,63 +130,80 @@
       if (!token) throw new Error('配置中的 token 无效');
     } catch (e) { fail(e.message); return; }
 
-    const params = new URLSearchParams(location.search);
-    const code = (params.get('t') || '').toUpperCase();
-    const key = params.get('k') || '';
-    if (!code) { fail('链接缺少队伍编号，请使用组委会发给你的专属链接。'); return; }
-
     try {
       const res = await fetch('data/teams.json?v=' + Date.now());
       if (!res.ok) throw new Error('无法读取队伍数据（HTTP ' + res.status + '）');
       teamsDoc = await res.json();
     } catch (e) { fail('载入队伍数据失败：' + e.message); return; }
 
-    team = (teamsDoc.teams || []).find(t => t.finalCode === code);
-    if (!team) { fail('找不到队伍编号 ' + code + '，请核对链接。'); return; }
-
-    if (key) {
-      const h = await sha16(key);
-      if (h === team.keyHash) authorized = true;
+    // 记住上次解锁的队伍（同一会话内免重输）
+    let remembered = '';
+    try { remembered = sessionStorage.getItem('finals.unlocked.code') || ''; } catch (e) { }
+    if (remembered) {
+      const t = (teamsDoc.teams || []).find(x => x.finalCode === remembered);
+      if (t) { team = t; authorized = true; await enter(); return; }
     }
-    try {
-      if (sessionStorage.getItem('finals.unlocked.' + team.finalCode) === '1') authorized = true;
-    } catch (e) { /* 隐私模式 */ }
 
-    if (!authorized) {
-      $('#loading').style.display = 'none';
-      showGate();
-      return;
-    }
-    await enter();
+    // 兼容旧链接 ?t=F05（预选，但仍需口令）
+    const params = new URLSearchParams(location.search);
+    const pre = (params.get('t') || '').toUpperCase();
+    $('#loading').style.display = 'none';
+    showGate(pre);
   }
 
   /* ---------- 口令校验 ---------- */
-  function gateKey() { return 'finals.gate.' + team.finalCode; }
-  function readAttempts() {
-    try { return JSON.parse(localStorage.getItem(gateKey()) || '{}'); } catch (e) { return {}; }
+  const GATE_LOCK_KEY = 'finals.gate.lock';
+  function readLock() {
+    try { return JSON.parse(localStorage.getItem(GATE_LOCK_KEY) || '{}'); } catch (e) { return {}; }
   }
-  function writeAttempts(o) {
-    try { localStorage.setItem(gateKey(), JSON.stringify(o)); } catch (e) { }
+  function writeLock(o) {
+    try { localStorage.setItem(GATE_LOCK_KEY, JSON.stringify(o)); } catch (e) { }
   }
   function lockRemain() {
-    const a = readAttempts();
+    const a = readLock();
     if (a.until && Date.now() < a.until) return Math.ceil((a.until - Date.now()) / 60000);
-    if (a.until && Date.now() >= a.until) writeAttempts({ n: 0 });
+    if (a.until && Date.now() >= a.until) writeLock({ n: 0 });
     return 0;
   }
 
-  function showGate() {
+  function showGate(preselect) {
+    const sel = $('#gate-team-select');
+    const groups = [
+      ['G', '革命主题赛道'],
+      ['X', '新时代主题赛道'],
+      ['J', '金融主题赛道'],
+    ];
+    sel.innerHTML = '<option value="">— 请选择队伍 —</option>';
+    groups.forEach(([code, label]) => {
+      const list = (teamsDoc.teams || []).filter(t => t.track === code);
+      if (!list.length) return;
+      const og = document.createElement('optgroup');
+      og.label = label;
+      list.forEach(t => {
+        const o = document.createElement('option');
+        o.value = t.finalCode;
+        o.textContent = t.finalCode + ' · ' + t.team + '（初赛 ' + t.prelimId + '）';
+        og.appendChild(o);
+      });
+      sel.appendChild(og);
+    });
+    if (preselect && (teamsDoc.teams || []).some(t => t.finalCode === preselect)) sel.value = preselect;
+
     $('#gate').style.display = 'block';
-    $('#gate-team').textContent = team.finalCode + ' · ' + team.team;
     $('#gate-btn').addEventListener('click', tryUnlock);
     $('#gate-input').addEventListener('keydown', e => {
       if (e.key === 'Enter') { e.preventDefault(); tryUnlock(); }
     });
+    sel.addEventListener('change', () => {
+      $('#gate-msg').innerHTML = '';
+      if (sel.value) $('#gate-input').focus();
+    });
+
     const left = lockRemain();
     if (left > 0) {
       $('#gate-btn').disabled = true;
       $('#gate-msg').innerHTML = '<span style="color:#b91c1c">口令错误次数过多，请 ' + left + ' 分钟后再试</span>';
-    } else {
+    } else if (sel.value) {
       setTimeout(() => $('#gate-input').focus(), 150);
     }
   }
@@ -194,33 +211,53 @@
   async function tryUnlock() {
     const left = lockRemain();
     if (left > 0) return;
-    const inp = $('#gate-input');
-    const val = (inp.value || '').trim().toLowerCase();
     const msg = $('#gate-msg');
+    const sel = $('#gate-team-select');
+    const inp = $('#gate-input');
+    const code = sel.value;
+    const val = (inp.value || '').trim().toLowerCase();
+
+    if (!code) { msg.innerHTML = '<span style="color:#b91c1c">请先选择你的队伍</span>'; return; }
     if (!val) { msg.innerHTML = '<span style="color:#b91c1c">请输入口令</span>'; return; }
 
+    const picked = (teamsDoc.teams || []).find(x => x.finalCode === code);
     const h = await sha16(val);
-    if (h === team.keyHash) {
+
+    if (picked && h === picked.keyHash) {
+      team = picked;
       authorized = true;
-      try { sessionStorage.setItem('finals.unlocked.' + team.finalCode, '1'); } catch (e) { }
-      writeAttempts({ n: 0 });
-      msg.innerHTML = '<span style="color:#15803d">口令正确</span>';
+      try { sessionStorage.setItem('finals.unlocked.code', team.finalCode); } catch (e) { }
+      writeLock({ n: 0 });
+      msg.innerHTML = '<span style="color:#15803d">口令正确，正在进入…</span>';
       await enter();
       return;
     }
 
-    const a = readAttempts();
+    // 口令属于另一支队伍？给出明确提示，避免近名队伍选错
+    const owner = (teamsDoc.teams || []).find(x => x.keyHash === h);
+    if (owner && picked) {
+      msg.innerHTML = '<span style="color:#b91c1c">该口令属于 ' + owner.finalCode + '「' + esc(owner.team) + '」，<br>你选的是 ' + picked.finalCode + '「' + esc(picked.team) + '」，请重新选择</span>';
+      shake();
+      inp.value = '';
+      return;
+    }
+
+    const a = readLock();
     const n = (a.n || 0) + 1;
     if (n >= 5) {
-      writeAttempts({ n: 0, until: Date.now() + 10 * 60000 });
+      writeLock({ n: 0, until: Date.now() + 10 * 60000 });
       msg.innerHTML = '<span style="color:#b91c1c">错误 5 次，已锁定 10 分钟</span>';
       $('#gate-btn').disabled = true;
     } else {
-      writeAttempts({ n: n });
+      writeLock({ n: n });
       msg.innerHTML = '<span style="color:#b91c1c">口令不正确，还可尝试 ' + (5 - n) + ' 次</span>';
     }
     inp.value = '';
     inp.focus();
+    shake();
+  }
+
+  function shake() {
     const card = document.querySelector('.gate-card');
     card.classList.remove('gate-shake');
     void card.offsetWidth;
