@@ -54,9 +54,19 @@
     for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
     return new TextDecoder().decode(bytes);
   }
-  async function sha16(text) {
-    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
-    return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 16);
+  /* 口令派生：PBKDF2-SHA256 60 万次迭代，防离线爆破 */
+  const PBKDF2_ITERATIONS = 600000;
+  const KEY_SALT_PREFIX = 'shengyinghoutu-2026-';
+  async function hashKey(code, pwd) {
+    const enc = new TextEncoder();
+    const material = await crypto.subtle.importKey(
+      'raw', enc.encode(String(pwd).toLowerCase()), 'PBKDF2', false, ['deriveBits']
+    );
+    const bits = await crypto.subtle.deriveBits(
+      { name: 'PBKDF2', salt: enc.encode(KEY_SALT_PREFIX + code), iterations: PBKDF2_ITERATIONS, hash: 'SHA-256' },
+      material, 256
+    );
+    return Array.from(new Uint8Array(bits)).map(b => b.toString(16).padStart(2, '0')).join('');
   }
   async function api(method, path, body, opts) {
     opts = opts || {};
@@ -211,7 +221,20 @@
     if (!val) { msg.innerHTML = '<span style="color:#b91c1c">请输入口令</span>'; return; }
 
     const picked = (teamsDoc.teams || []).find(x => x.finalCode === code);
-    const h = await sha16(val);
+    const btn = $('#gate-btn');
+    btn.disabled = true;
+    const oldLabel = btn.textContent;
+    btn.textContent = '正在校验…';
+    let h = '';
+    try {
+      h = await hashKey(code, val);
+    } catch (e) {
+      msg.innerHTML = '<span style="color:#b91c1c">校验失败，请刷新页面重试</span>';
+      btn.disabled = false; btn.textContent = oldLabel;
+      return;
+    }
+    btn.disabled = false;
+    btn.textContent = oldLabel;
 
     if (picked && h === picked.keyHash) {
       team = picked;
