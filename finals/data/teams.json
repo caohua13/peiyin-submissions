@@ -13,7 +13,8 @@
     "hashAlgo": "pbkdf2-sha256-600000",
     "keySaltPrefix": "shengyinghoutu-2026-",
     "hashLen": 32,
-    "updatedAt": "2026-12-02T16:49:41.981Z"
+    "updatedAt": "2026-12-02T16:52:51.859Z",
+    "keySalt": "shengyinghoutu-caiqixincheng-2026-finals"
   },
   "teams": [
     {
@@ -49,7 +50,7 @@
           "role": ""
         }
       ],
-      "keyHash": "f66f1469eb563e0c1c7fe9366858b62fdd755eb8be9dde054510962972e4735d",
+      "keyHash": "e252f5bab5ca329f4803f8c1df6bd0811e4f6118beca14db9db2a72ad4ae0800",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -85,7 +86,7 @@
           "role": ""
         }
       ],
-      "keyHash": "85a8da529ced63dd6867de580fae46605022171196b748568e0934224bacd4d6",
+      "keyHash": "cbaf985abd5d9350ac71e07f08b52f8be310fc28c185888115c60d57ba9b2761",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -128,7 +129,7 @@
           "role": ""
         }
       ],
-      "keyHash": "f44c78762b0c7bed02f5b9400bc8346217ba28b2b26347a99a6dbe76d359d9a8",
+      "keyHash": "5546e2a1f540788fc7f518379bd95c8005a761ed2b1341f7b5f1c67991d8d231",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -185,7 +186,7 @@
           "role": ""
         }
       ],
-      "keyHash": "341f22bb48988da38a1223e3e3b2e5b2bb92b686dd3051f9849cefd1515a7644",
+      "keyHash": "4c9b8460ad09da4505212c1538ad2240e6bd11e52f25a0ef5b4223891bef9e02",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -235,7 +236,7 @@
           "role": ""
         }
       ],
-      "keyHash": "a0d27aeda69fbf7452cbba048a4e513656b0e608381e490c3bdb8dd0a8cdd3e8",
+      "keyHash": "793b45978cc1def83ce901114598085783cb7955f7b6df8eaa14d6a14893b086",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -271,7 +272,7 @@
           "role": ""
         }
       ],
-      "keyHash": "0d1fcb6f55592b0d8ea43d3e9d43e76c37d095bd9300e79483bb21b4a7a59f62",
+      "keyHash": "640bb5ab0c5e5d64773a513c4e09c6ed4fd9027acfe1a0f938d767de016567c3",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -314,7 +315,7 @@
           "role": ""
         }
       ],
-      "keyHash": "717bc6d31bd550cbe7d292b0bb00a05407aab7854792fb75c4852955bee89ed8",
+      "keyHash": "60028ad210848ff825633154971c537094c1110cbf48b3bf7b0900573405e876",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -371,7 +372,7 @@
           "role": ""
         }
       ],
-      "keyHash": "a530f8199fa2acdb29c66a40104d27bca9b595c7f2121e96a7e6a4d6883df8d3",
+      "keyHash": "d1b145d4ec3aec8b984e30df562fc644dc9f5fdadec33cb3633042e9592ce0b9",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -428,7 +429,7 @@
           "role": ""
         }
       ],
-      "keyHash": "f8d9df7b235c2b1420fc651b266ea44d0b251ae55dca421e95bde8ca25d2523b",
+      "keyHash": "707b0eba5e583af9af6f2e215ec39e33cde24bf5872dd61759363da3da66f332",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -485,7 +486,7 @@
           "role": ""
         }
       ],
-      "keyHash": "823da3755669960ab8af053df02ebce9f2d9c03a9699c82579c6c82f4c342f09",
+      "keyHash": "f71e80c410c1fdb4c04fb9a696a2f39cc7cf28c5285f4a526d4e3313ddd1c8df",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -521,7 +522,7 @@
           "role": ""
         }
       ],
-      "keyHash": "3c9841441400cc8befda44f3c8b5de37ad9ffad85ec45950f856490caef04686",
+      "keyHash": "5e3141b482c996429fb3f49b6b1583bfda98ef5f5acc854ee1b75d7050d7a130",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -578,7 +579,7 @@
           "role": ""
         }
       ],
-      "keyHash": "6dd0338419adb49fa5209c0e3087e97e5731b6cf78675e218f9a3b219be8c4d0",
+      "keyHash": "42750f04a75e7bda46e033e9934493024b8d1638371ac52cdede6ae08c20daa3",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -635,7 +636,7 @@
           "role": ""
         }
       ],
-      "keyHash": "e8b2dcb514cab1d70d1bfce2f46a2f9661e9fd0b27f39179d3351ee63af2431d",
+      "keyHash": "c2c6708ff497ca06d90f7cdb63d026a20d1c83d1df2ce97f262e819d61bee201",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -685,7 +686,7 @@
           "role": ""
         }
       ],
-      "keyHash": "f2a4f52e243f48497b7bf03e4d27d8585fdcfb61070486833b2e686ad33d994d",
+      "keyHash": "26c47df8c6fedbbaf8a3ffdfa9f9cf603d5ab369e5859875c193936626290ae0",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -721,7 +722,7 @@
           "role": ""
         }
       ],
-      "keyHash": "ad7c4d6dc5ae8b14c702d29d44aaf00147d768ba4e8068d87a5b544a95acf7dc",
+      "keyHash": "9781ed5ed2dd9cf4892ba0e825126487b1fa24ec090364d2895d368be71e389f",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -764,7 +765,7 @@
           "role": ""
         }
       ],
-      "keyHash": "2e5aac7ff681fc90cd9db236419c3d8711b4597cc6c9425388d3b2eff9bed35f",
+      "keyHash": "eed6cf39085c48e65879bb19a56d28d0f4c752f27b6532952945fe5f202f9ffe",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -778,7 +779,7 @@
       "prelimWork": "《隐于岁月 向阳而行》",
       "prelimScore": 83.71,
       "members": [],
-      "keyHash": "7ca9f2488b5725da9e0620aa9e5b40245d110b71e98367ff92cf93a15e983238",
+      "keyHash": "5a2c516bc4e84610a99b0da2c4bc0cb2bb9f9b57b4996f256727a7158b0d18db",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -835,7 +836,7 @@
           "role": ""
         }
       ],
-      "keyHash": "389bed435a83d521fda5c9ca9e86868f6e8b6cbc9199d26ffb411931fe7fa64b",
+      "keyHash": "edbf7f46f6a99c4e4b548772bebf60bdc0e4dfdffcbc75210e1289ed0db9ad77",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -885,7 +886,7 @@
           "role": ""
         }
       ],
-      "keyHash": "aa74abfa6808c881107abbdfae8bd6d2d1bbf273409ae0fda90f42926c23b02b",
+      "keyHash": "031a2db0bda520b27470c5870e985998af3384dbf78585fe06fd730ed505e14c",
       "hashAlgo": "pbkdf2-sha256-600000"
     },
     {
@@ -921,7 +922,7 @@
           "role": ""
         }
       ],
-      "keyHash": "f2090987552c2541ea47f5b5aa6aac09b3f714c213da5e1719bb17cf38a7f953",
+      "keyHash": "e3a349df680bd955a798f4b43fd0a820a155d2e9444a0d393cfa341e9bdf0c75",
       "hashAlgo": "pbkdf2-sha256-600000"
     }
   ]
