@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f6f8">
+<title>决赛作品提交 · 声映红途 财启新程</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 顶部 -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-mark">声</span>
+      <div class="brand-text">
+        <b>“声映红途，财启新程”</b>
+        <span>红色与金融主题配音大赛 · 决赛作品提交</span>
+      </div>
+    </div>
+    <div class="countdown" id="countdown">
+      <span class="cd-label">距离截止</span>
+      <span class="cd-time" id="cd-time">—</span>
+    </div>
+  </div>
+</header>
+
+<!-- 载入中 -->
+<div id="loading" class="state-page">
+  <div class="spinner"></div>
+  <p>正在载入…</p>
+</div>
+
+<!-- 错误 -->
+<div id="fatal" class="state-page" style="display:none">
+  <div class="state-icon err">!</div>
+  <h2>无法载入</h2>
+  <p id="fatal-msg"></p>
+  <p class="muted">请确认链接完整，或联系组委会。</p>
+</div>
+
+<!-- 主体 -->
+<main id="main" style="display:none">
+
+  <!-- 队伍卡片 -->
+  <section class="card team-card" id="team-card">
+    <div class="team-head">
+      <div class="team-code" id="team-code">F01</div>
+      <div class="team-meta">
+        <h1 id="team-name">队伍名称</h1>
+        <div class="team-tags" id="team-tags"></div>
+      </div>
+      <div class="team-state" id="team-state"></div>
+    </div>
+  </section>
+
+  <!-- 已有提交提示 -->
+  <section class="card notice warn" id="existing-box" style="display:none">
+    <div class="notice-title">⚠️ 你已提交过一版</div>
+    <div id="existing-info" class="notice-body"></div>
+    <div class="notice-foot muted">本次提交将覆盖上一版，系统只保留最新版本。</div>
+  </section>
+
+  <!-- 截止提示 -->
+  <section class="card notice info" id="closed-box" style="display:none">
+    <div class="notice-title">提交已截止</div>
+    <div class="notice-body">截止时间为 2026 年 12 月 7 日 12:00。页面现在为只读状态，可查看已提交内容，不能修改。</div>
+  </section>
+
+  <form id="form" autocomplete="off">
+
+    <!-- 1 队伍与成员 -->
+    <section class="card">
+      <div class="step-head">
+        <span class="step-no">1</span>
+        <h2>队伍与成员</h2>
+        <span class="step-desc">成员信息已从初赛登记带出，可修改</span>
+      </div>
+
+      <div class="field-grid two">
+        <label class="field">
+          <span class="field-label">队长手机 <i class="req">*</i></span>
+          <input type="tel" name="leaderPhone" id="leaderPhone" placeholder="11 位手机号" maxlength="11" inputmode="numeric">
+        </label>
+        <label class="field">
+          <span class="field-label">队长 QQ <i class="req">*</i></span>
+          <input type="text" name="leaderQQ" id="leaderQQ" placeholder="QQ 号" maxlength="15" inputmode="numeric">
+        </label>
+      </div>
+
+      <div class="members-head">
+        <span class="field-label">成员名单 <i class="req">*</i></span>
+        <span class="members-count" id="member-count">0 / 6 人</span>
+        <span class="muted small">限制 3–6 人</span>
+      </div>
+
+      <div class="member-table" id="member-table">
+        <div class="member-row member-row-head">
+          <span>姓名</span><span>学号</span><span>学院</span><span>队内分工</span><span></span>
+        </div>
+        <!-- 行由 JS 生成 -->
+      </div>
+
+      <button type="button" class="btn-ghost" id="add-member">+ 添加成员</button>
+      <p class="hint" id="member-hint"></p>
+    </section>
+
+    <!-- 2 作品信息 -->
+    <section class="card">
+      <div class="step-head">
+        <span class="step-no">2</span>
+        <h2>作品信息</h2>
+      </div>
+
+      <label class="field">
+        <span class="field-label">作品名称 <i class="req">*</i></span>
+        <input type="text" name="workName" id="workName" placeholder="决赛作品名称" maxlength="40">
+      </label>
+
+      <div class="field">
+        <span class="field-label">配音形式 <i class="req">*</i></span>
+        <div class="opt-row" id="dubForm">
+          <label class="opt"><input type="radio" name="dubForm" value="solo"><span>单人独配</span></label>
+          <label class="opt"><input type="radio" name="dubForm" value="duo"><span>双人对配</span></label>
+          <label class="opt"><input type="radio" name="dubForm" value="group"><span>三人以上群配</span></label>
+        </div>
+      </div>
+
+      <label class="field">
+        <span class="field-label">作品简介 <i class="req">*</i><span class="counter" id="intro-count">0 / 150</span></span>
+        <textarea name="intro" id="intro" rows="3" maxlength="150" placeholder="简述剧情内容与主题表达"></textarea>
+      </label>
+
+      <label class="field">
+        <span class="field-label">创作思路 <i class="req">*</i><span class="counter" id="idea-count">0 / 300</span></span>
+        <textarea name="createIdea" id="createIdea" rows="4" maxlength="300" placeholder="为什么选这个片段、想表达什么、角色分配与配音处理上做了哪些设计"></textarea>
+      </label>
+    </section>
+
+    <!-- 3 素材声明 -->
+    <section class="card">
+      <div class="step-head">
+        <span class="step-no">3</span>
+        <h2>素材声明</h2>
+        <span class="step-desc">全部必填，请如实填写</span>
+      </div>
+
+      <!-- ① -->
+      <div class="field">
+        <span class="field-label">① 视频画面的主要来源 <i class="req">*</i></span>
+        <div class="opt-col">
+          <label class="opt"><input type="radio" name="videoSource" value="original"><span>全部由队员原创拍摄 / 制作</span></label>
+          <label class="opt"><input type="radio" name="videoSource" value="ai"><span>使用 AI 生成画面（图生视频 / 文生视频等）</span></label>
+          <label class="opt"><input type="radio" name="videoSource" value="film"><span>使用影视剧 / 纪录片片段</span></label>
+          <label class="opt"><input type="radio" name="videoSource" value="network"><span>使用网络素材 / 图片</span></label>
+          <label class="opt"><input type="radio" name="videoSource" value="mix"><span>以上多种混合</span></label>
+        </div>
+        <div class="sub-field" id="otherSourceWrap" style="display:none">
+          <input type="text" name="videoSourceOther" id="videoSourceOther" placeholder="请说明混合素材的具体构成">
+        </div>
+        <div class="sub-field" id="sourceNameWrap" style="display:none">
+          <input type="text" name="videoSourceName" id="videoSourceName" placeholder="影视原片名称 / 素材来源 / AI 工具名称">
+        </div>
+      </div>
+
+      <!-- ② -->
+      <div class="field">
+        <span class="field-label">② 音频录制方式 <i class="req">*</i></span>
+        <div class="opt-col">
+          <label class="opt"><input type="radio" name="audioRecording" value="self"><span>全部由队员本人录制</span></label>
+          <label class="opt"><input type="radio" name="audioRecording" value="partial"><span>部分队员录制，部分使用原片音频</span></label>
+        </div>
+        <div class="ban-box">
+          <b>⛔ 严禁使用 AI 语音合成、声音克隆或变声工具</b>
+          <span>一经查实，取消参赛资格并公示。</span>
+        </div>
+      </div>
+
+      <!-- ③ -->
+      <div class="field">
+        <span class="field-label">③ 配乐 / 音效使用情况 <i class="req">*</i></span>
+        <div class="opt-col">
+          <label class="opt"><input type="radio" name="music" value="none"><span>无，仅人声</span></label>
+          <label class="opt"><input type="radio" name="music" value="free"><span>使用公共版权音乐</span></label>
+          <label class="opt"><input type="radio" name="music" value="film"><span>使用影视原声</span></label>
+          <label class="opt"><input type="radio" name="music" value="other"><span>其他</span></label>
+        </div>
+        <div class="sub-field" id="musicSourceWrap" style="display:none">
+          <input type="text" name="musicSource" id="musicSource" placeholder="请填写配乐 / 音效来源">
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 上传 -->
+    <section class="card">
+      <div class="step-head">
+        <span class="step-no">4</span>
+        <h2>上传作品视频</h2>
+        <span class="step-desc">MP4 格式，≤ 800MB</span>
+      </div>
+
+      <div class="drop" id="drop">
+        <input type="file" id="file-input" accept="video/mp4,video/quicktime,video/x-matroska,.mp4,.mov,.mkv" hidden>
+        <div class="drop-icon">↑</div>
+        <div class="drop-main">点击选择 或 拖拽视频到此处</div>
+        <div class="drop-sub">支持 MP4 / MOV / MKV，单文件不超过 800MB</div>
+      </div>
+
+      <div class="file-info" id="file-info" style="display:none">
+        <div class="file-row">
+          <span class="file-name" id="file-name"></span>
+          <span class="file-size" id="file-size"></span>
+          <button type="button" class="btn-text" id="file-clear">移除</button>
+        </div>
+        <div id="probe-result"></div>
+      </div>
+
+      <div class="progress-wrap" id="progress-wrap" style="display:none">
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        <div class="progress-text" id="progress-text"></div>
+      </div>
+    </section>
+
+    <!-- 承诺与提交 -->
+    <section class="card commit-card">
+      <label class="commit-line">
+        <input type="checkbox" id="commitment">
+        <span>我承诺本作品<strong>未使用 AI 配音</strong>，人声全部由本队成员本人录制</span>
+      </label>
+
+      <div class="submit-bar">
+        <div class="validation-msg" id="validation-msg"></div>
+        <button type="submit" class="btn-primary" id="submit-btn" disabled>提交作品</button>
+      </div>
+      <p class="hint muted">截止时间 2026 年 12 月 7 日 12:00。截止前可重复提交，只保留最新版本。</p>
+    </section>
+
+  </form>
+
+  <!-- 成功 -->
+  <section class="card success-card" id="success" style="display:none">
+    <div class="state-icon ok">✓</div>
+    <h2>提交成功</h2>
+    <div id="success-info" class="info-list"></div>
+    <div class="success-actions">
+      <button class="btn-ghost" id="resubmit-btn">重新提交</button>
+    </div>
+  </section>
+
+</main>
+
+<div id="toast-host" class="toast-host"></div>
+
+<script src="../data/config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
