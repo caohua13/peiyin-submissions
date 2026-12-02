@@ -1,4 +1,117 @@
 {
-  "updatedAt": null,
-  "items": {}
+ "items": {
+  "F05": {
+   "finalCode": "F05",
+   "prelimId": "G20",
+   "team": "从容应队",
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "prelimScore": 88.29,
+   "submittedAt": "2026-12-02T16:29:19.433Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "13800138000",
+    "qq": "123456789"
+   },
+   "members": [
+    {
+     "name": "王灵慧",
+     "sid": "202500630095",
+     "college": "文化传播学院",
+     "leader": true,
+     "role": "配音·魏若来"
+    },
+    {
+     "name": "曹源",
+     "sid": "202500610004",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": "配音·沈图南"
+    },
+    {
+     "name": "庞惠珂",
+     "sid": "202400810095",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": "配音·林樵松"
+    },
+    {
+     "name": "王骄阳",
+     "sid": "202400600025",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": "剪辑/字幕"
+    },
+    {
+     "name": "杨展妍",
+     "sid": "202500800616",
+     "college": "低空科学与工程学院",
+     "leader": false,
+     "role": "录音/混音"
+    }
+   ],
+   "work": {
+    "name": "【自动化测试】追风者选段",
+    "dubForm": "group",
+    "intro": "这是一条自动化测试记录，用于验证提交链路是否正常。",
+    "createIdea": "测试创作思路字段能否正常保存与回显，长度上限 300 字。",
+    "durationSec": 4
+   },
+   "mediaStatement": {
+    "videoSource": "film",
+    "videoSourceOther": "",
+    "videoSourceName": "《追风者》",
+    "audioRecording": "self",
+    "music": "film",
+    "musicSource": "原片配乐",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-02T16:29:19.433Z"
+   },
+   "video": {
+    "fileName": "TESTSRC.mp4",
+    "sizeMB": 0.1,
+    "chunks": [
+     "inbox/F05/part-001.mp4"
+    ],
+    "chunkTotal": 1,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "1166ffb129ac016792ee3ec529142de7bc2a5b97",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 4,
+    "width": 1280,
+    "height": 720,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "0.1 MB",
+      "note": ""
+     },
+     {
+      "s": "warn",
+      "k": "时长",
+      "v": "0:04",
+      "note": "不足 3 分钟，按规则扣 5 分"
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1280×720",
+      "note": ""
+     }
+    ]
+   }
+  }
+ },
+ "updatedAt": "2026-12-02T16:29:19.433Z"
 }
