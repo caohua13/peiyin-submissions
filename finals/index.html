@@ -40,6 +40,19 @@
   <p class="muted">请确认链接完整，或联系组委会。</p>
 </div>
 
+<!-- 口令校验 -->
+<div id="gate" class="state-page" style="display:none">
+  <div class="gate-card">
+    <div class="gate-lock">🔒</div>
+    <h2>请输入提交口令</h2>
+    <div class="gate-team" id="gate-team"></div>
+    <p class="muted small">口令由组委会单独发送给队长，请勿转发</p>
+    <input type="text" id="gate-input" maxlength="8" placeholder="6 位口令" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <button type="button" class="btn-primary" id="gate-btn">进入提交页面</button>
+    <p class="hint" id="gate-msg"></p>
+  </div>
+</div>
+
 <!-- 主体 -->
 <main id="main" style="display:none">
 
