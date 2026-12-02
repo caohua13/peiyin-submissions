@@ -56,14 +56,14 @@
   }
   /* 口令派生：PBKDF2-SHA256 60 万次迭代，防离线爆破 */
   const PBKDF2_ITERATIONS = 600000;
-  const KEY_SALT_PREFIX = 'shengyinghoutu-2026-';
-  async function hashKey(code, pwd) {
+  const KEY_SALT = 'shengyinghoutu-caiqixincheng-2026-finals';
+  async function hashKey(pwd) {
     const enc = new TextEncoder();
     const material = await crypto.subtle.importKey(
       'raw', enc.encode(String(pwd).toLowerCase()), 'PBKDF2', false, ['deriveBits']
     );
     const bits = await crypto.subtle.deriveBits(
-      { name: 'PBKDF2', salt: enc.encode(KEY_SALT_PREFIX + code), iterations: PBKDF2_ITERATIONS, hash: 'SHA-256' },
+      { name: 'PBKDF2', salt: enc.encode(KEY_SALT), iterations: PBKDF2_ITERATIONS, hash: 'SHA-256' },
       material, 256
     );
     return Array.from(new Uint8Array(bits)).map(b => b.toString(16).padStart(2, '0')).join('');
@@ -227,7 +227,7 @@
     btn.textContent = '正在校验…';
     let h = '';
     try {
-      h = await hashKey(code, val);
+      h = await hashKey(val);
     } catch (e) {
       msg.innerHTML = '<span style="color:#b91c1c">校验失败，请刷新页面重试</span>';
       btn.disabled = false; btn.textContent = oldLabel;
