@@ -545,34 +545,10 @@
   function applyReadonly() {
     document.body.classList.add('readonly');
     const ex = allSubs.items[team.finalCode];
-    if (ex) {
-      $('#leaderPhone').value = (ex.leader && ex.leader.phone) || '';
-      $('#leaderQQ').value = (ex.leader && ex.leader.qq) || '';
-      $('#workName').value = (ex.work && ex.work.name) || '';
-      $('#intro').value = (ex.work && ex.work.intro) || '';
-      $('#createIdea').value = (ex.work && ex.work.createIdea) || '';
-      if (ex.work && ex.work.dubForm) {
-        const el = document.querySelector('[name="dubForm"][value="' + ex.work.dubForm + '"]');
-        if (el) el.checked = true;
-      }
-      if (Array.isArray(ex.members) && ex.members.length) { members = ex.members; renderMembers(); }
-      const ms = ex.mediaStatement || {};
-      [['videoSource', ms.videoSource], ['audioRecording', ms.audioRecording], ['music', ms.music]].forEach(p => {
-        if (!p[1]) return;
-        const el = document.querySelector('[name="' + p[0] + '"][value="' + p[1] + '"]');
-        if (el) el.checked = true;
-      });
-      $('#videoSourceOther').value = ms.videoSourceOther || '';
-      $('#videoSourceName').value = ms.videoSourceName || '';
-      $('#musicSource').value = ms.musicSource || '';
-      $('#commitment').checked = !!ms.commitment;
-      toggleConditional();
-      if (ex.video) {
-        $('#file-info').style.display = 'block';
-        $('#file-name').textContent = ex.video.fileName || '—';
-        $('#file-size').textContent = ex.video.sizeMB ? fmtSize(ex.video.sizeMB) : '';
-        $('#probe-result').innerHTML = '<span class="muted">已提交，视频由组委会统一处理。</span>';
-      }
+    if (ex && (ex.video && ex.video.playbackUrl || ex.work || (ex.members && ex.members.length))) {
+      /* 截止后同样只展示封面：隐藏整张表单，不显露任何已提交内容 */
+      $('#form').style.display = 'none';
+      return;
     }
     $('#intro-count').textContent = ($('#intro').value || '').length + ' / 150';
     $('#idea-count').textContent = ($('#createIdea').value || '').length + ' / 300';
