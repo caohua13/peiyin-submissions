@@ -85,13 +85,13 @@
 
     <div class="existing-preview" id="existing-preview" style="display:none">
       <div class="existing-cover">
-        <video id="existing-video" preload="metadata" playsinline muted></video>
-        <div class="existing-cover-badge">已提交作品</div>
+        <video id="existing-video" preload="metadata" playsinline muted disablepictureinpicture
+               controlslist="nodownload noplaybackrate noremoteplayback" oncontextmenu="return false"></video>
+        <div class="existing-cover-badge">已提交作品 · 封面</div>
       </div>
       <div class="existing-preview-side">
         <div class="existing-preview-title">封面预览</div>
-        <p class="muted small">点击封面可播放，确认是否是你要提交的版本。</p>
-        <button type="button" class="btn-ghost btn-sm" id="existing-play">▶ 播放</button>
+        <p class="muted small">仅展示封面一帧，用于确认提交的是哪个版本；不提供播放，避免作品提前外泄。</p>
         <button type="button" class="btn-danger-ghost" id="delete-submission">删除已提交的视频</button>
       </div>
     </div>
