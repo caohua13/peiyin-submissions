@@ -273,19 +273,14 @@
 
     pv.style.display = 'flex';
     const v = $('#existing-video');
-    // #t=0.5 让浏览器停在第一帧作为封面
+    // 只取第一帧作为静态封面：#t=0.5 定位后浏览器停在画面上，不提供任何播放入口
     v.src = url + '#t=0.5';
     v.controls = false;
     v.muted = true;
-
-    const play = () => {
-      if (v.controls) { v.play().catch(() => { }); return; }
-      v.controls = true;
-      v.muted = false;
-      v.play().catch(() => { });
-    };
-    v.onclick = play;
-    $('#existing-play').onclick = play;
+    v.autoplay = false;
+    v.removeAttribute('controls');
+    v.addEventListener('play', () => { try { v.pause(); v.currentTime = 0.5; } catch (e) { } });
+    v.onclick = e => e.preventDefault();
     $('#delete-submission').onclick = () => deleteSubmission();
   }
 
