@@ -24,6 +24,8 @@
   let submissionSha = null;
   let allSubs = { items: {} };
   let releaseId = null;
+  /* 演练测试队专用口令（仅前端校验，用于防止真实队伍误入测试队） */
+  const TEST_PASS = '123432';
   let members = [];
   let noRosterSeed = false;
 
@@ -163,16 +165,32 @@
       const o = document.createElement('option');
       o.value = t.finalCode;
       o.textContent = t.finalCode + ' · ' + t.team +
-        (t.test ? ' · 演练测试，不计分' : (leader ? ' · 队长 ' + leader.name : '')) +
+        (t.test ? ' · 演练测试，不计分（需口令）' : (leader ? ' · 队长 ' + leader.name : '')) +
         (submitted ? '（已提交）' : '');
       sel.appendChild(o);
     });
     if (preselect && list.some(t => t.finalCode === preselect)) sel.value = preselect;
+    syncTestBox();
 
     $('#gate').style.display = 'block';
     $('#gate-btn').addEventListener('click', enterSelected);
-    sel.addEventListener('change', () => { $('#gate-msg').innerHTML = ''; });
+    sel.addEventListener('change', () => { $('#gate-msg').innerHTML = ''; syncTestBox(); });
     $('#gate-btn').focus();
+  }
+
+  /** 选中的是演练测试队时才显示口令框 */
+  function syncTestBox() {
+    const code = $('#gate-team-select').value;
+    const picked = (teamsDoc.teams || []).find(x => x.finalCode === code);
+    const box = $('#gate-pass-box');
+    if (!box) return;
+    if (picked && picked.test) {
+      box.style.display = 'block';
+      $('#gate-pass').value = '';
+    } else {
+      box.style.display = 'none';
+      $('#gate-pass').value = '';
+    }
   }
 
   async function enterSelected() {
@@ -183,6 +201,15 @@
     if (!code) { msg.innerHTML = '<span style="color:#b91c1c">请先选择你的队伍</span>'; return; }
     const picked = (teamsDoc.teams || []).find(x => x.finalCode === code);
     if (!picked) { msg.innerHTML = '<span style="color:#b91c1c">队伍数据异常，请刷新页面重试</span>'; return; }
+
+    if (picked.test) {
+      const pass = ($('#gate-pass').value || '').trim();
+      if (pass !== TEST_PASS) {
+        msg.innerHTML = '<span style="color:#b91c1c">演练口令不正确</span>';
+        $('#gate-pass').focus();
+        return;
+      }
+    }
 
     team = picked;
     authorized = true;
