@@ -25,6 +25,7 @@
   let allSubs = { items: {} };
   let releaseId = null;
   let members = [];
+  let noRosterSeed = false;
 
   /* ---------- 通用 ---------- */
   const XOR_KEY = 'shengyinghoutu-caiqixincheng-2026';
@@ -198,9 +199,18 @@
     $('#loading').style.display = 'none';
     $('#main').style.display = 'block';
 
+    /* 已提交过的队伍：表单不预填任何信息，只展示封面预览，
+       避免他人选到本队时直接看到作品内容 */
+    const alreadySubmitted = !!allSubs.items[team.finalCode];
+    noRosterSeed = alreadySubmitted;
+    if (alreadySubmitted) {
+      clearDraft();
+      members = [];
+    }
+
     renderTeam();
     renderMembers();
-    restoreDraft();
+    if (!alreadySubmitted) restoreDraft();
     bind();
     tick();
     if (!window._cdTimer) window._cdTimer = setInterval(tick, 1000);
@@ -237,8 +247,6 @@
       box.style.display = 'block';
       $('#existing-info').innerHTML =
         '<div class="info-row"><span>提交时间</span><b>' + new Date(existing.submittedAt).toLocaleString('zh-CN') + '</b></div>' +
-        '<div class="info-row"><span>作品名称</span><b>' + esc(existing.work && existing.work.name || '—') + '</b></div>' +
-        '<div class="info-row"><span>视频文件</span><b class="mono small">' + esc(existing.video && existing.video.fileName || '—') + '</b></div>' +
         '<div class="info-row"><span>提交次数</span><b>' + (existing.submitCount || 1) + ' 次</b></div>';
 
       renderExistingPreview(existing);
@@ -336,7 +344,7 @@
 
   /* ---------- 成员表 ---------- */
   function renderMembers() {
-    if (!members.length) {
+    if (!members.length && !noRosterSeed) {
       members = (team.members || []).map(m => ({
         name: m.name || '', sid: m.sid || '', college: m.college || '',
         leader: !!m.leader, role: m.role || ''
@@ -416,6 +424,10 @@
 
   function saveDraft() {
     try { localStorage.setItem(DRAFT_KEY + team.finalCode, JSON.stringify(collect())); } catch (e) { }
+  }
+
+  function clearDraft() {
+    try { localStorage.removeItem(DRAFT_KEY + team.finalCode); } catch (e) { }
   }
 
   function restoreDraft() {
@@ -710,6 +722,8 @@
       submissionSha = r.content.sha;
 
       setProgress(100, '提交成功');
+      clearDraft();
+      noRosterSeed = true;
       renderSuccess(record);
       toast('提交成功', 'ok');
     } catch (e) {
