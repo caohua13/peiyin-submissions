@@ -161,7 +161,8 @@
       const submitted = !!(allSubs && allSubs.items && allSubs.items[t.finalCode]);
       const o = document.createElement('option');
       o.value = t.finalCode;
-      o.textContent = t.finalCode + ' · ' + t.team + (leader ? ' · 队长 ' + leader.name : '') +
+      o.textContent = t.finalCode + ' · ' + t.team +
+        (t.test ? ' · 演练测试，不计分' : (leader ? ' · 队长 ' + leader.name : '')) +
         (submitted ? '（已提交）' : '');
       sel.appendChild(o);
     });
@@ -222,10 +223,12 @@
   function renderTeam() {
     $('#team-code').textContent = team.finalCode;
     $('#team-name').textContent = team.team;
-    $('#team-tags').innerHTML =
-      '<span class="tag track">' + esc(team.trackName) + '</span>' +
-      '<span class="tag">初赛 ' + esc(team.prelimId) + ' · 第 ' + team.prelimRank + ' 名</span>' +
-      '<span class="tag">初赛得分 ' + team.prelimScore.toFixed(2) + '</span>';
+    $('#team-tags').innerHTML = team.test
+      ? '<span class="tag track">演练测试</span>' +
+        '<span class="tag" style="background:#eff6ff;color:#1d4ed8;border-color:#bfdbfe">数据不计入评分</span>'
+      : '<span class="tag track">' + esc(team.trackName) + '</span>' +
+        '<span class="tag">初赛 ' + esc(team.prelimId) + ' · 第 ' + team.prelimRank + ' 名</span>' +
+        '<span class="tag">初赛得分 ' + team.prelimScore.toFixed(2) + '</span>';
 
     const existing = allSubs.items[team.finalCode];
     if (existing) {
