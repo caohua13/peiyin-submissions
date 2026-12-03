@@ -416,3 +416,6 @@ body.readonly .submit-bar{display:none}
 body.readonly #delete-submission{display:none}
 body.readonly #existing-box .notice-foot{display:none}
 body.readonly #existing-preview .btn-ghost{display:none}
+/* 封面：静态一帧，禁止交互与画中画 */
+#existing-video{pointer-events:none;user-select:none}
+.existing-cover{overflow:hidden}
