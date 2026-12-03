@@ -55,7 +55,11 @@
     <button type="button" class="btn-primary" id="gate-btn">进入提交页面</button>
     <p class="hint" id="gate-msg"></p>
 
-    <p class="muted small" style="margin-top:16px">每队作品提交一次即可；截止前重新提交会覆盖上一次的作品。</p>
+    <div class="gate-deadline">
+      <span>提交截止</span>
+      <b>2026 年 12 月 7 日 12:00</b>
+    </div>
+    <p class="muted small" style="margin-top:10px">每队作品提交一次即可；截止前重新提交会覆盖上一次的作品。</p>
   </div>
 </div>
 
@@ -78,6 +82,20 @@
   <section class="card notice warn" id="existing-box" style="display:none">
     <div class="notice-title">⚠️ 你已提交过一版</div>
     <div id="existing-info" class="notice-body"></div>
+
+    <div class="existing-preview" id="existing-preview" style="display:none">
+      <div class="existing-cover">
+        <video id="existing-video" preload="metadata" playsinline muted></video>
+        <div class="existing-cover-badge">已提交作品</div>
+      </div>
+      <div class="existing-preview-side">
+        <div class="existing-preview-title">封面预览</div>
+        <p class="muted small">点击封面可播放，确认是否是你要提交的版本。</p>
+        <button type="button" class="btn-ghost btn-sm" id="existing-play">▶ 播放</button>
+        <button type="button" class="btn-danger-ghost" id="delete-submission">删除已提交的视频</button>
+      </div>
+    </div>
+
     <div class="notice-foot muted">本次提交将覆盖上一版，系统只保留最新版本。</div>
   </section>
 
