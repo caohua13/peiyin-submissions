@@ -40,23 +40,22 @@
   <p class="muted">请确认链接完整，或联系组委会。</p>
 </div>
 
-<!-- 口令校验 -->
+<!-- 选择队伍（无需口令） -->
 <div id="gate" class="state-page" style="display:none">
   <div class="gate-card">
-    <div class="gate-lock">🔒</div>
-    <h2>选择队伍并输入口令</h2>
-    <p class="muted small">口令由组委会单独发送给队长，请勿转发</p>
+    <div class="gate-lock">🎬</div>
+    <h2>选择你的队伍</h2>
+    <p class="muted small">在下拉框里找到本队（F 编号 · 队名 · 队长），选中即可进入提交页面</p>
 
     <label class="gate-label">你的队伍</label>
     <select id="gate-team-select">
       <option value="">— 请选择队伍 —</option>
     </select>
 
-    <label class="gate-label">提交口令</label>
-    <input type="text" id="gate-input" maxlength="8" placeholder="6 位口令" autocomplete="off" autocapitalize="off" spellcheck="false">
-
     <button type="button" class="btn-primary" id="gate-btn">进入提交页面</button>
     <p class="hint" id="gate-msg"></p>
+
+    <p class="muted small" style="margin-top:16px">每队作品提交一次即可；截止前重新提交会覆盖上一次的作品。</p>
   </div>
 </div>
 
