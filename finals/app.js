@@ -54,20 +54,6 @@
     for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
     return new TextDecoder().decode(bytes);
   }
-  /* 口令派生：PBKDF2-SHA256 60 万次迭代，防离线爆破 */
-  const PBKDF2_ITERATIONS = 600000;
-  const KEY_SALT = 'shengyinghoutu-caiqixincheng-2026-finals';
-  async function hashKey(pwd) {
-    const enc = new TextEncoder();
-    const material = await crypto.subtle.importKey(
-      'raw', enc.encode(String(pwd).toLowerCase()), 'PBKDF2', false, ['deriveBits']
-    );
-    const bits = await crypto.subtle.deriveBits(
-      { name: 'PBKDF2', salt: enc.encode(KEY_SALT), iterations: PBKDF2_ITERATIONS, hash: 'SHA-256' },
-      material, 256
-    );
-    return Array.from(new Uint8Array(bits)).map(b => b.toString(16).padStart(2, '0')).join('');
-  }
   async function api(method, path, body, opts) {
     opts = opts || {};
     const repo = opts.repo || REPO_NAME;
@@ -154,27 +140,17 @@
       if (t) { team = t; authorized = true; await enter(); return; }
     }
 
-    // 兼容旧链接 ?t=F05（预选，但仍需口令）
+    // 预读提交记录，供选队列表标注「已提交」
+    try { await loadSubmission(); } catch (e) { }
+
+    // 兼容旧链接 ?t=F05（预选该队伍）
     const params = new URLSearchParams(location.search);
     const pre = (params.get('t') || '').toUpperCase();
     $('#loading').style.display = 'none';
     showGate(pre);
   }
 
-  /* ---------- 口令校验 ---------- */
-  const GATE_LOCK_KEY = 'finals.gate.lock';
-  function readLock() {
-    try { return JSON.parse(localStorage.getItem(GATE_LOCK_KEY) || '{}'); } catch (e) { return {}; }
-  }
-  function writeLock(o) {
-    try { localStorage.setItem(GATE_LOCK_KEY, JSON.stringify(o)); } catch (e) { }
-  }
-  function lockRemain() {
-    const a = readLock();
-    if (a.until && Date.now() < a.until) return Math.ceil((a.until - Date.now()) / 60000);
-    if (a.until && Date.now() >= a.until) writeLock({ n: 0 });
-    return 0;
-  }
+  /* ---------- 选择队伍 ---------- */
 
   function showGate(preselect) {
     const sel = $('#gate-team-select');
@@ -182,102 +158,35 @@
     sel.innerHTML = '<option value="">— 请选择队伍 —</option>';
     list.forEach(t => {
       const leader = (t.members || []).find(m => m.leader);
+      const submitted = !!(allSubs && allSubs.items && allSubs.items[t.finalCode]);
       const o = document.createElement('option');
       o.value = t.finalCode;
-      o.textContent = t.finalCode + ' · ' + t.team + (leader ? ' · 队长 ' + leader.name : '');
+      o.textContent = t.finalCode + ' · ' + t.team + (leader ? ' · 队长 ' + leader.name : '') +
+        (submitted ? '（已提交）' : '');
       sel.appendChild(o);
     });
     if (preselect && list.some(t => t.finalCode === preselect)) sel.value = preselect;
 
     $('#gate').style.display = 'block';
-    $('#gate-btn').addEventListener('click', tryUnlock);
-    $('#gate-input').addEventListener('keydown', e => {
-      if (e.key === 'Enter') { e.preventDefault(); tryUnlock(); }
-    });
-    sel.addEventListener('change', () => {
-      $('#gate-msg').innerHTML = '';
-      if (sel.value) $('#gate-input').focus();
-    });
-
-    const left = lockRemain();
-    if (left > 0) {
-      $('#gate-btn').disabled = true;
-      $('#gate-msg').innerHTML = '<span style="color:#b91c1c">口令错误次数过多，请 ' + left + ' 分钟后再试</span>';
-    } else if (sel.value) {
-      setTimeout(() => $('#gate-input').focus(), 150);
-    }
+    $('#gate-btn').addEventListener('click', enterSelected);
+    sel.addEventListener('change', () => { $('#gate-msg').innerHTML = ''; });
+    $('#gate-btn').focus();
   }
 
-  async function tryUnlock() {
-    const left = lockRemain();
-    if (left > 0) return;
+  async function enterSelected() {
     const msg = $('#gate-msg');
     const sel = $('#gate-team-select');
-    const inp = $('#gate-input');
     const code = sel.value;
-    const val = (inp.value || '').trim().toLowerCase();
 
     if (!code) { msg.innerHTML = '<span style="color:#b91c1c">请先选择你的队伍</span>'; return; }
-    if (!val) { msg.innerHTML = '<span style="color:#b91c1c">请输入口令</span>'; return; }
-
     const picked = (teamsDoc.teams || []).find(x => x.finalCode === code);
-    const btn = $('#gate-btn');
-    btn.disabled = true;
-    const oldLabel = btn.textContent;
-    btn.textContent = '正在校验…';
-    let h = '';
-    try {
-      h = await hashKey(val);
-    } catch (e) {
-      msg.innerHTML = '<span style="color:#b91c1c">校验失败，请刷新页面重试</span>';
-      btn.disabled = false; btn.textContent = oldLabel;
-      return;
-    }
-    btn.disabled = false;
-    btn.textContent = oldLabel;
+    if (!picked) { msg.innerHTML = '<span style="color:#b91c1c">队伍数据异常，请刷新页面重试</span>'; return; }
 
-    if (picked && h === picked.keyHash) {
-      team = picked;
-      authorized = true;
-      try { sessionStorage.setItem('finals.unlocked.code', team.finalCode); } catch (e) { }
-      writeLock({ n: 0 });
-      msg.innerHTML = '<span style="color:#15803d">口令正确，正在进入…</span>';
-      await enter();
-      return;
-    }
-
-    // 口令属于另一支队伍？给出明确提示，避免近名队伍选错
-    const owner = (teamsDoc.teams || []).find(x => x.keyHash === h);
-    if (owner && picked) {
-      const lead = (owner.members || []).find(m => m.leader);
-      msg.innerHTML = '<span style="color:#b91c1c">该口令属于 ' + owner.finalCode + '「' + esc(owner.team) + '」' +
-        (lead ? '（队长 ' + esc(lead.name) + '）' : '') +
-        '，<br>你选的是 ' + picked.finalCode + '「' + esc(picked.team) + '」，请重新选择</span>';
-      shake();
-      inp.value = '';
-      return;
-    }
-
-    const a = readLock();
-    const n = (a.n || 0) + 1;
-    if (n >= 5) {
-      writeLock({ n: 0, until: Date.now() + 10 * 60000 });
-      msg.innerHTML = '<span style="color:#b91c1c">错误 5 次，已锁定 10 分钟</span>';
-      $('#gate-btn').disabled = true;
-    } else {
-      writeLock({ n: n });
-      msg.innerHTML = '<span style="color:#b91c1c">口令不正确，还可尝试 ' + (5 - n) + ' 次</span>';
-    }
-    inp.value = '';
-    inp.focus();
-    shake();
-  }
-
-  function shake() {
-    const card = document.querySelector('.gate-card');
-    card.classList.remove('gate-shake');
-    void card.offsetWidth;
-    card.classList.add('gate-shake');
+    team = picked;
+    authorized = true;
+    try { sessionStorage.setItem('finals.unlocked.code', team.finalCode); } catch (e) { }
+    msg.innerHTML = '<span style="color:#15803d">正在进入…</span>';
+    await enter();
   }
 
   async function enter() {
