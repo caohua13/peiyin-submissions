@@ -1,4 +1,112 @@
 {
- "updatedAt": "2026-12-03T01:38:55.395Z",
- "items": {}
+ "updatedAt": "2026-12-03T02:08:56.995Z",
+ "items": {
+  "T01": {
+   "finalCode": "T01",
+   "prelimId": "T01",
+   "team": "测试队（演练用）",
+   "track": "G",
+   "trackName": "演练测试赛道",
+   "prelimScore": 0,
+   "submittedAt": "2026-12-03T02:08:56.995Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "16638770189",
+    "qq": "3430433207"
+   },
+   "members": [
+    {
+     "name": "测试甲",
+     "sid": "202400000001",
+     "college": "测试学院",
+     "leader": true,
+     "role": "配音·测试"
+    },
+    {
+     "name": "测试乙",
+     "sid": "202400000002",
+     "college": "测试学院",
+     "leader": false,
+     "role": "剪辑"
+    },
+    {
+     "name": "测试丙",
+     "sid": "202400000003",
+     "college": "测试学院",
+     "leader": false,
+     "role": "配音·测试"
+    }
+   ],
+   "work": {
+    "name": "123",
+    "dubForm": "group",
+    "intro": "456",
+    "createIdea": "789",
+    "durationSec": 278
+   },
+   "mediaStatement": {
+    "videoSource": "original",
+    "videoSourceOther": "",
+    "videoSourceName": "",
+    "audioRecording": "self",
+    "music": "none",
+    "musicSource": "",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-03T02:08:56.995Z"
+   },
+   "video": {
+    "fileName": "1000096692.mp4",
+    "sizeMB": 297.5,
+    "chunks": [
+     "inbox/T01/part-001.mp4",
+     "inbox/T01/part-002.mp4",
+     "inbox/T01/part-003.mp4",
+     "inbox/T01/part-004.mp4",
+     "inbox/T01/part-005.mp4",
+     "inbox/T01/part-006.mp4",
+     "inbox/T01/part-007.mp4",
+     "inbox/T01/part-008.mp4",
+     "inbox/T01/part-009.mp4",
+     "inbox/T01/part-010.mp4"
+    ],
+    "chunkTotal": 10,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "84c56ffd4eadd2380ab9fc088cd6c92a1b16b3f9",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 278,
+    "width": 1920,
+    "height": 1080,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "297.5 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "4:38",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1920×1080",
+      "note": ""
+     }
+    ]
+   }
+  }
+ }
 }
