@@ -200,13 +200,7 @@ textarea{resize:vertical;min-height:64px;line-height:1.55}
   border-right:1px solid var(--line-soft);padding-left:9px;
 }
 .cell-name input{border-right:none;padding-left:2px}
-.leader-toggle{
-  width:11px;height:11px;flex:none;padding:0;cursor:pointer;
-  border-radius:50%;border:1.5px solid #d5d8dd;background:#fff;
-  transition:.15s;
-}
-.leader-toggle:hover{border-color:var(--accent)}
-.leader-toggle.on{background:var(--accent);border-color:var(--accent)}
+/* .leader-toggle 改为文字胶囊，见文件末尾 */
 .leader-dot{
   display:inline-block;width:5px;height:5px;border-radius:50%;
   background:var(--accent);margin-right:5px;vertical-align:middle;
@@ -367,4 +361,54 @@ body.readonly .submit-bar{display:none}
   .team-meta h1{font-size:14.5px}
   .submit-bar{flex-direction:column;align-items:stretch}
   .btn-primary{width:100%}
+}
+/* ===== 选队页：截止时间 ===== */
+.gate-deadline{
+  margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:10px 14px;
+}
+.gate-deadline span{font-size:12px;color:#9a3412}
+.gate-deadline b{font-size:14px;color:#c2410c;font-variant-numeric:tabular-nums}
+
+/* ===== 成员表：队长按钮改为文字胶囊 ===== */
+.leader-toggle{
+  flex:none;padding:1px 7px;font-size:10.5px;line-height:1.6;cursor:pointer;
+  border-radius:9px;border:1px solid #e3e6ea;background:#fff;color:#9aa0a6;
+  transition:.15s;white-space:nowrap;font-family:inherit;
+}
+.leader-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.leader-toggle.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+
+/* 删除成员：图标放大，命中区域更大 */
+.member-row .row-del{
+  width:28px;height:28px;border-radius:6px;font-size:15px;
+  display:flex;align-items:center;justify-content:center;
+}
+.member-row .row-del:hover{background:#fef2f2}
+
+/* ===== 已提交：封面预览 + 删除 ===== */
+.existing-preview{
+  display:flex;gap:16px;align-items:flex-start;margin:12px 0 4px;
+  padding:12px;background:#fff;border:1px solid var(--line-soft);border-radius:12px;
+}
+.existing-cover{position:relative;flex:none;width:232px;aspect-ratio:16/9;background:#0f1115;border-radius:8px;overflow:hidden}
+.existing-cover video{width:100%;height:100%;object-fit:cover;display:block;cursor:pointer}
+.existing-cover-badge{
+  position:absolute;left:8px;top:8px;background:rgba(0,0,0,.62);color:#fff;
+  font-size:10.5px;padding:2px 7px;border-radius:99px;letter-spacing:.02em;
+}
+.existing-preview-side{display:flex;flex-direction:column;gap:8px;min-width:0}
+.existing-preview-title{font-size:13px;font-weight:600;color:var(--ink)}
+
+.btn-danger-ghost{
+  margin-top:auto;align-self:flex-start;padding:7px 14px;border-radius:9px;cursor:pointer;
+  border:1px solid #fecaca;background:#fff;color:#b91c1c;font-size:12.5px;font-family:inherit;
+  transition:.15s;
+}
+.btn-danger-ghost:hover{background:#fef2f2;border-color:#fca5a5}
+.btn-danger-ghost:disabled{opacity:.55;cursor:not-allowed}
+
+@media (max-width:640px){
+  .existing-preview{flex-direction:column}
+  .existing-cover{width:100%}
 }
