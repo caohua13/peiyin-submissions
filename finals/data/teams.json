@@ -904,6 +904,41 @@
     }
    ],
    "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "T01",
+   "prelimId": "T01",
+   "prelimRank": 0,
+   "trackRank": 0,
+   "track": "G",
+   "trackName": "演练测试赛道",
+   "team": "测试队（演练用）",
+   "prelimWork": "测试作品",
+   "prelimScore": 0,
+   "test": true,
+   "members": [
+    {
+     "name": "测试甲",
+     "sid": "202400000001",
+     "college": "测试学院",
+     "leader": true,
+     "role": "配音·测试"
+    },
+    {
+     "name": "测试乙",
+     "sid": "202400000002",
+     "college": "测试学院",
+     "leader": false,
+     "role": "剪辑"
+    },
+    {
+     "name": "测试丙",
+     "sid": "202400000003",
+     "college": "测试学院",
+     "leader": false,
+     "role": "配音·测试"
+    }
+   ]
   }
  ]
 }
