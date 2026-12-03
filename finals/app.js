@@ -240,12 +240,97 @@
         '<div class="info-row"><span>作品名称</span><b>' + esc(existing.work && existing.work.name || '—') + '</b></div>' +
         '<div class="info-row"><span>视频文件</span><b class="mono small">' + esc(existing.video && existing.video.fileName || '—') + '</b></div>' +
         '<div class="info-row"><span>提交次数</span><b>' + (existing.submitCount || 1) + ' 次</b></div>';
+
+      renderExistingPreview(existing);
     } else {
       $('#team-state').innerHTML = '<span class="tag" style="background:#fef3c7;color:#b45309;border-color:#fde68a">未提交</span>';
     }
 
     if (readonly) {
       $('#closed-box').style.display = 'block';
+    }
+  }
+
+  /* ---------- 已提交作品的封面预览 / 删除 ---------- */
+  const MEDIA_REPOS = ['peiyin-g-media', 'peiyin-g-media-2', 'peiyin-g-media-3', 'peiyin-g-media-4'];
+  function mediaRepoFor(code) {
+    const n = parseInt(String(code).replace(/\D/g, ''), 10) || 1;
+    return MEDIA_REPOS[Math.floor((n - 1) / 5) % MEDIA_REPOS.length];
+  }
+
+  function renderExistingPreview(existing) {
+    const pv = $('#existing-preview');
+    const url = existing.video && existing.video.playbackUrl;
+    if (!url) { pv.style.display = 'none'; return; }
+
+    pv.style.display = 'flex';
+    const v = $('#existing-video');
+    // #t=0.5 让浏览器停在第一帧作为封面
+    v.src = url + '#t=0.5';
+    v.controls = false;
+    v.muted = true;
+
+    const play = () => {
+      if (v.controls) { v.play().catch(() => { }); return; }
+      v.controls = true;
+      v.muted = false;
+      v.play().catch(() => { });
+    };
+    v.onclick = play;
+    $('#existing-play').onclick = play;
+    $('#delete-submission').onclick = () => deleteSubmission();
+  }
+
+  async function deleteSubmission() {
+    const rec = allSubs.items[team.finalCode];
+    if (!rec) return;
+    const btn = $('#delete-submission');
+    if (!window.confirm('确定删除「' + team.team + '」已提交的视频吗？\n\n删除后可以重新提交，已上传的视频文件和归档会一并清理。')) return;
+
+    btn.disabled = true;
+    const oldLabel = btn.textContent;
+    btn.textContent = '正在删除…';
+    try {
+      // 1) 删除提交记录
+      delete allSubs.items[team.finalCode];
+      allSubs.updatedAt = new Date().toISOString();
+      const r = await api('PUT', '/contents/' + DATA_PATH, {
+        message: 'delete: ' + team.finalCode + ' 删除已提交视频',
+        content: b64encode(JSON.stringify(allSubs, null, 1)),
+        sha: submissionSha,
+        branch: 'main'
+      });
+      submissionSha = r && r.content ? r.content.sha : submissionSha;
+
+      // 2) 删除媒体仓库里的播放文件
+      const mediaRepo = mediaRepoFor(team.finalCode);
+      try {
+        const f = await api('GET', '/contents/assets/video/finals/' + team.finalCode + '.mp4?ref=gh-pages', null, { repo: mediaRepo });
+        if (f && f.sha) {
+          await api('DELETE', '/contents/assets/video/finals/' + team.finalCode + '.mp4',
+            { message: 'delete: 移除 ' + team.finalCode + ' 播放文件', sha: f.sha, branch: 'gh-pages' },
+            { repo: mediaRepo });
+        }
+      } catch (e) { console.warn('媒体文件删除失败（可忽略）', e); }
+
+      // 3) 删除原始文件归档，避免重新提交时重名冲突
+      try {
+        const rel = await api('GET', '/releases/tags/raw-' + team.finalCode, null, { repo: INBOX_REPO });
+        if (rel && rel.id) {
+          for (const a of rel.assets || []) {
+            await api('DELETE', '/releases/assets/' + a.id, null, { repo: INBOX_REPO });
+          }
+          await api('DELETE', '/releases/' + rel.id, null, { repo: INBOX_REPO });
+        }
+      } catch (e) { console.warn('归档删除失败（可忽略）', e); }
+
+      toast('已删除，可以重新提交', 'ok');
+      setTimeout(() => location.reload(), 900);
+    } catch (e) {
+      console.error(e);
+      btn.disabled = false;
+      btn.textContent = oldLabel;
+      toast('删除失败：' + e.message, 'err');
     }
   }
 
@@ -269,13 +354,15 @@
     row.dataset.i = String(i);
     row.innerHTML =
       '<div class="cell-name">' +
-        '<button type="button" class="leader-toggle' + (m.leader ? ' on' : '') + '" title="设为队长"></button>' +
+        '<button type="button" class="leader-toggle' + (m.leader ? ' on' : '') + '" title="点击设为本队队长">' +
+          (m.leader ? '队长' : '设队长') +
+        '</button>' +
         '<input class="m-name" placeholder="姓名" value="' + esc(m.name) + '">' +
       '</div>' +
       '<input class="m-sid" placeholder="12 位学号" maxlength="12" inputmode="numeric" value="' + esc(m.sid) + '">' +
       '<input class="m-college" placeholder="学院" value="' + esc(m.college) + '">' +
       '<input class="m-role" placeholder="如：配音·沈图南 / 剪辑" value="' + esc(m.role) + '">' +
-      '<button type="button" class="row-del" title="删除">×</button>';
+      '<button type="button" class="row-del" title="删除这名成员">×</button>';
 
     row.querySelector('.leader-toggle').addEventListener('click', () => {
       if (readonly) return;
