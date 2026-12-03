@@ -281,61 +281,9 @@
     v.removeAttribute('controls');
     v.addEventListener('play', () => { try { v.pause(); v.currentTime = 0.5; } catch (e) { } });
     v.onclick = e => e.preventDefault();
-    $('#delete-submission').onclick = () => deleteSubmission();
   }
 
-  async function deleteSubmission() {
-    const rec = allSubs.items[team.finalCode];
-    if (!rec) return;
-    const btn = $('#delete-submission');
-    if (!window.confirm('确定删除「' + team.team + '」已提交的视频吗？\n\n删除后可以重新提交，已上传的视频文件和归档会一并清理。')) return;
 
-    btn.disabled = true;
-    const oldLabel = btn.textContent;
-    btn.textContent = '正在删除…';
-    try {
-      // 1) 删除提交记录
-      delete allSubs.items[team.finalCode];
-      allSubs.updatedAt = new Date().toISOString();
-      const r = await api('PUT', '/contents/' + DATA_PATH, {
-        message: 'delete: ' + team.finalCode + ' 删除已提交视频',
-        content: b64encode(JSON.stringify(allSubs, null, 1)),
-        sha: submissionSha,
-        branch: 'main'
-      });
-      submissionSha = r && r.content ? r.content.sha : submissionSha;
-
-      // 2) 删除媒体仓库里的播放文件
-      const mediaRepo = mediaRepoFor(team.finalCode);
-      try {
-        const f = await api('GET', '/contents/assets/video/finals/' + team.finalCode + '.mp4?ref=gh-pages', null, { repo: mediaRepo });
-        if (f && f.sha) {
-          await api('DELETE', '/contents/assets/video/finals/' + team.finalCode + '.mp4',
-            { message: 'delete: 移除 ' + team.finalCode + ' 播放文件', sha: f.sha, branch: 'gh-pages' },
-            { repo: mediaRepo });
-        }
-      } catch (e) { console.warn('媒体文件删除失败（可忽略）', e); }
-
-      // 3) 删除原始文件归档，避免重新提交时重名冲突
-      try {
-        const rel = await api('GET', '/releases/tags/raw-' + team.finalCode, null, { repo: INBOX_REPO });
-        if (rel && rel.id) {
-          for (const a of rel.assets || []) {
-            await api('DELETE', '/releases/assets/' + a.id, null, { repo: INBOX_REPO });
-          }
-          await api('DELETE', '/releases/' + rel.id, null, { repo: INBOX_REPO });
-        }
-      } catch (e) { console.warn('归档删除失败（可忽略）', e); }
-
-      toast('已删除，可以重新提交', 'ok');
-      setTimeout(() => location.reload(), 900);
-    } catch (e) {
-      console.error(e);
-      btn.disabled = false;
-      btn.textContent = oldLabel;
-      toast('删除失败：' + e.message, 'err');
-    }
-  }
 
   /* ---------- 成员表 ---------- */
   function renderMembers() {
