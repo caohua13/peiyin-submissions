@@ -419,3 +419,7 @@ body.readonly #existing-preview .btn-ghost{display:none}
 /* 封面：静态一帧，禁止交互与画中画 */
 #existing-video{pointer-events:none;user-select:none}
 .existing-cover{overflow:hidden}
+
+#gate-pass-box{margin-top:12px}
+#gate-pass{width:100%;padding:9px 11px;border:1px solid #d1d5db;border-radius:6px;font-size:14px;letter-spacing:2px}
+#gate-pass:focus{outline:none;border-color:#b91c1c;box-shadow:0 0 0 3px rgba(185,28,28,.08)}
