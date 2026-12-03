@@ -1,929 +1,909 @@
 {
-  "meta": {
-    "title": "声映红途，财启新程 · 决赛",
-    "generatedAt": "2026-12-02T16:19:25.865Z",
-    "deadline": "2026-12-07T12:00:00+08:00",
-    "total": 20,
-    "tracks": {
-      "G": 12,
-      "X": 2,
-      "J": 6
-    },
-    "keyedAt": "2026-12-02T16:19:59.299Z",
-    "hashAlgo": "pbkdf2-sha256-600000",
-    "keySaltPrefix": "shengyinghoutu-2026-",
-    "hashLen": 32,
-    "updatedAt": "2026-12-02T16:52:51.859Z",
-    "keySalt": "shengyinghoutu-caiqixincheng-2026-finals"
+ "meta": {
+  "title": "声映红途，财启新程 · 决赛",
+  "generatedAt": "2026-12-02T16:19:25.865Z",
+  "deadline": "2026-12-07T12:00:00+08:00",
+  "total": 20,
+  "tracks": {
+   "G": 12,
+   "X": 2,
+   "J": 6
   },
-  "teams": [
+  "keyedAt": "2026-12-02T16:19:59.299Z",
+  "hashAlgo": "pbkdf2-sha256-600000",
+  "keySaltPrefix": "shengyinghoutu-2026-",
+  "hashLen": 32,
+  "updatedAt": "2026-12-02T16:52:51.859Z",
+  "keySalt": "shengyinghoutu-caiqixincheng-2026-finals"
+ },
+ "teams": [
+  {
+   "finalCode": "F01",
+   "prelimId": "G22",
+   "prelimRank": 1,
+   "trackRank": 1,
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "team": "启明声队",
+   "prelimWork": "百年新声，启明华夏",
+   "prelimScore": 89.59,
+   "members": [
     {
-      "finalCode": "F01",
-      "prelimId": "G22",
-      "prelimRank": 1,
-      "trackRank": 1,
-      "track": "G",
-      "trackName": "革命主题赛道",
-      "team": "启明声队",
-      "prelimWork": "百年新声，启明华夏",
-      "prelimScore": 89.59,
-      "members": [
-        {
-          "name": "姚慕瑶",
-          "sid": "202400620067",
-          "college": "空间科学与技术学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "左静怡",
-          "sid": "202400620187",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "周子豪",
-          "sid": "202400830034",
-          "college": "空间科学与技术学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "e252f5bab5ca329f4803f8c1df6bd0811e4f6118beca14db9db2a72ad4ae0800",
-      "hashAlgo": "pbkdf2-sha256-600000"
+     "name": "姚慕瑶",
+     "sid": "202400620067",
+     "college": "空间科学与技术学院",
+     "leader": true,
+     "role": ""
     },
     {
-      "finalCode": "F02",
-      "prelimId": "Xx03",
-      "prelimRank": 2,
-      "trackRank": 1,
-      "track": "X",
-      "trackName": "新时代主题赛道",
-      "team": "FORTUNE队",
-      "prelimWork": "山花烂漫时·谷雨逢春",
-      "prelimScore": 89.57,
-      "members": [
-        {
-          "name": "徐艺菲",
-          "sid": "202400620502",
-          "college": "商学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "孙雯",
-          "sid": "202400620518",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "张毓洋",
-          "sid": "202400620407",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "cbaf985abd5d9350ac71e07f08b52f8be310fc28c185888115c60d57ba9b2761",
-      "hashAlgo": "pbkdf2-sha256-600000"
+     "name": "左静怡",
+     "sid": "202400620187",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
     },
     {
-      "finalCode": "F03",
-      "prelimId": "G23",
-      "prelimRank": 3,
-      "trackRank": 2,
-      "track": "G",
-      "trackName": "革命主题赛道",
-      "team": "请输入文本队",
-      "prelimWork": "人物故事——许涤新",
-      "prelimScore": 89.43,
-      "members": [
-        {
-          "name": "孙澳",
-          "sid": "202500800434",
-          "college": "低空科学与工程学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "李润田",
-          "sid": "202500800223",
-          "college": "低空科学与工程学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "吴瑾",
-          "sid": "202500800551",
-          "college": "低空科学与工程学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "李星",
-          "sid": "202500800236",
-          "college": "低空科学与工程学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "5546e2a1f540788fc7f518379bd95c8005a761ed2b1341f7b5f1c67991d8d231",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F04",
-      "prelimId": "J10",
-      "prelimRank": 4,
-      "trackRank": 1,
-      "track": "J",
-      "trackName": "金融主题赛道",
-      "team": "赤心经世队",
-      "prelimWork": "《金融为民，追风前行》",
-      "prelimScore": 89.14,
-      "members": [
-        {
-          "name": "周香序",
-          "sid": "202500620455",
-          "college": "商学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "倪畅",
-          "sid": "202500620251",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "康津玮",
-          "sid": "202500620136",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "陈佳怡",
-          "sid": "202500620016",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "杨家羽",
-          "sid": "202500620370",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "任宇晴",
-          "sid": "202600720110",
-          "college": "怀卡托国际商学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "4c9b8460ad09da4505212c1538ad2240e6bd11e52f25a0ef5b4223891bef9e02",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F05",
-      "prelimId": "G20",
-      "prelimRank": 5,
-      "trackRank": 3,
-      "track": "G",
-      "trackName": "革命主题赛道",
-      "team": "从容应队",
-      "prelimWork": "追风者",
-      "prelimScore": 88.29,
-      "members": [
-        {
-          "name": "王灵慧",
-          "sid": "202500630095",
-          "college": "文化传播学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "曹源",
-          "sid": "202500610004",
-          "college": "文化传播学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "庞惠珂",
-          "sid": "202400810095",
-          "college": "文化传播学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "王骄阳",
-          "sid": "202400600025",
-          "college": "文化传播学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "杨展妍",
-          "sid": "202500800616",
-          "college": "低空科学与工程学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "793b45978cc1def83ce901114598085783cb7955f7b6df8eaa14d6a14893b086",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F06",
-      "prelimId": "J9",
-      "prelimRank": 6,
-      "trackRank": 2,
-      "track": "J",
-      "trackName": "金融主题赛道",
-      "team": "TFgirls",
-      "prelimWork": "扁担载信 金融为民",
-      "prelimScore": 88.07,
-      "members": [
-        {
-          "name": "宋佳宁",
-          "sid": "202600720026",
-          "college": "怀卡托国际商学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "王佳妮",
-          "sid": "202600720023",
-          "college": "怀卡托国际商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "于若涵",
-          "sid": "202600720105",
-          "college": "怀卡托国际商学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "640bb5ab0c5e5d64773a513c4e09c6ed4fd9027acfe1a0f938d767de016567c3",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F07",
-      "prelimId": "Xx01",
-      "prelimRank": 7,
-      "trackRank": 2,
-      "track": "X",
-      "trackName": "新时代主题赛道",
-      "team": "声生不息队",
-      "prelimWork": "《非凡中国，不朽十年》",
-      "prelimScore": 87.57,
-      "members": [
-        {
-          "name": "徐正扬",
-          "sid": "202500610128",
-          "college": "文化传播学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "王英宁",
-          "sid": "202500610117",
-          "college": "文化传播学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "白梓硕",
-          "sid": "202600610089",
-          "college": "文化传播学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "王研",
-          "sid": "202500610115",
-          "college": "文化传播学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "60028ad210848ff825633154971c537094c1110cbf48b3bf7b0900573405e876",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F08",
-      "prelimId": "G9",
-      "prelimRank": 8,
-      "trackRank": 4,
-      "track": "G",
-      "trackName": "革命主题赛道",
-      "team": "追风小队",
-      "prelimWork": "追风者",
-      "prelimScore": 86.93,
-      "members": [
-        {
-          "name": "井致",
-          "sid": "202500620134",
-          "college": "商学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "黄泷锐",
-          "sid": "202500620112",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "马艺宁",
-          "sid": "202500620241",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "李婷婷",
-          "sid": "202500620159",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "张琪",
-          "sid": "202600620107",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "仲建宇",
-          "sid": "202500640171",
-          "college": "纪检监察学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "d1b145d4ec3aec8b984e30df562fc644dc9f5fdadec33cb3633042e9592ce0b9",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F09",
-      "prelimId": "J12",
-      "prelimRank": 9,
-      "trackRank": 3,
-      "track": "J",
-      "trackName": "金融主题赛道",
-      "team": "薪火金声队",
-      "prelimWork": "《百年金融三部曲》",
-      "prelimScore": 86.57,
-      "members": [
-        {
-          "name": "郝美倩",
-          "sid": "202400620017",
-          "college": "商学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "郑雯慧",
-          "sid": "202500620443",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "李依林",
-          "sid": "202400800207",
-          "college": "低空科学与工程学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "李婷婷",
-          "sid": "202500620159",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "仲建宇",
-          "sid": "202500640171",
-          "college": "纪检监察学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "赵紫欣",
-          "sid": "202400620136",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "707b0eba5e583af9af6f2e215ec39e33cde24bf5872dd61759363da3da66f332",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F10",
-      "prelimId": "G21",
-      "prelimRank": 10,
-      "trackRank": 5,
-      "track": "G",
-      "trackName": "革命主题赛道",
-      "team": "声叙万象队",
-      "prelimWork": "《105年，初心滚烫！》",
-      "prelimScore": 85.57,
-      "members": [
-        {
-          "name": "王妍文序",
-          "sid": "202400620020",
-          "college": "商学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "逯濮硕",
-          "sid": "202400620111",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "薛翔翰",
-          "sid": "202400620139",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "江恺琦",
-          "sid": "202400620132",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "刘钊辰",
-          "sid": "202400620338",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "朱梦芸",
-          "sid": "202500620459",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "f71e80c410c1fdb4c04fb9a696a2f39cc7cf28c5285f4a526d4e3313ddd1c8df",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F11",
-      "prelimId": "G27",
-      "prelimRank": 11,
-      "trackRank": 6,
-      "track": "G",
-      "trackName": "革命主题赛道",
-      "team": "一炬三声",
-      "prelimWork": "黎明前的呐喊",
-      "prelimScore": 85.57,
-      "members": [
-        {
-          "name": "金一冉",
-          "sid": "202600720008",
-          "college": "山东大学怀卡托国际商学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "陈禹含",
-          "sid": "202600720054",
-          "college": "山东大学怀卡托国际商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "苗钧童",
-          "sid": "202600720037",
-          "college": "山东大学怀卡托国际商学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "5e3141b482c996429fb3f49b6b1583bfda98ef5f5acc854ee1b75d7050d7a130",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F12",
-      "prelimId": "G12",
-      "prelimRank": 12,
-      "trackRank": 7,
-      "track": "G",
-      "trackName": "革命主题赛道",
-      "team": "琼崖回声队",
-      "prelimWork": "电影《红色娘子军》选段",
-      "prelimScore": 84.86,
-      "members": [
-        {
-          "name": "李宇欣",
-          "sid": "202600610109",
-          "college": "文化传播学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "朱鑫意",
-          "sid": "202300630252",
-          "college": "翻译学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "委思羽",
-          "sid": "202400620158",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "童心悦",
-          "sid": "202400620072",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "杨睿昳",
-          "sid": "202400620064",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "刘镒昌",
-          "sid": "202500600015",
-          "college": "东北亚学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "42750f04a75e7bda46e033e9934493024b8d1638371ac52cdede6ae08c20daa3",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F13",
-      "prelimId": "G14",
-      "prelimRank": 13,
-      "trackRank": 8,
-      "track": "G",
-      "trackName": "革命主题赛道",
-      "team": "声财有道队",
-      "prelimWork": "建国大业",
-      "prelimScore": 84.86,
-      "members": [
-        {
-          "name": "廖妤婕",
-          "sid": "202500620179",
-          "college": "商学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "向雨轩",
-          "sid": "202500620348",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "袁欣玥",
-          "sid": "202500620397",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "先泽亮",
-          "sid": "202500620345",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "张佳慧",
-          "sid": "202500620345",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "扈新好",
-          "sid": "202500620345",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "c2c6708ff497ca06d90f7cdb63d026a20d1c83d1df2ce97f262e819d61bee201",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F14",
-      "prelimId": "J1",
-      "prelimRank": 14,
-      "trackRank": 4,
-      "track": "J",
-      "trackName": "金融主题赛道",
-      "team": "声映红信队",
-      "prelimWork": "《算盘虽停，账本鲜红》",
-      "prelimScore": 84.57,
-      "members": [
-        {
-          "name": "潘蕊玲",
-          "sid": "202500620255",
-          "college": "商学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "张翰钦",
-          "sid": "202500620405",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "张航",
-          "sid": "202500620406",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "严培玉",
-          "sid": "202600620119",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "牛雨涵",
-          "sid": "202600630009",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "26c47df8c6fedbbaf8a3ffdfa9f9cf603d5ab369e5859875c193936626290ae0",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F15",
-      "prelimId": "G16",
-      "prelimRank": 15,
-      "trackRank": 9,
-      "track": "G",
-      "trackName": "革命主题赛道",
-      "team": "草原小分队",
-      "prelimWork": "燎原星火",
-      "prelimScore": 84,
-      "members": [
-        {
-          "name": "贾玉荣",
-          "sid": "202600640094",
-          "college": "纪检监察学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "李伊",
-          "sid": "202600640140",
-          "college": "纪检监察学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "叶建睿",
-          "sid": "202600640116",
-          "college": "纪检监察学院",
-          "leader": true,
-          "role": ""
-        }
-      ],
-      "keyHash": "9781ed5ed2dd9cf4892ba0e825126487b1fa24ec090364d2895d368be71e389f",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F16",
-      "prelimId": "G24",
-      "prelimRank": 16,
-      "trackRank": 10,
-      "track": "G",
-      "trackName": "革命主题赛道",
-      "team": "星火叙声队",
-      "prelimWork": "百年回响",
-      "prelimScore": 83.79,
-      "members": [
-        {
-          "name": "陈一葶",
-          "sid": "202300630116",
-          "college": "商学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "于新娟",
-          "sid": "202400620277",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "于泽泽",
-          "sid": "202500620393",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "尚英杰",
-          "sid": "202500620267",
-          "college": "低空科学与工程学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "eed6cf39085c48e65879bb19a56d28d0f4c752f27b6532952945fe5f202f9ffe",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F17",
-      "prelimId": "G1",
-      "prelimRank": 17,
-      "trackRank": 11,
-      "track": "G",
-      "trackName": "革命主题赛道",
-      "team": "红音拾光队",
-      "prelimWork": "《隐于岁月 向阳而行》",
-      "prelimScore": 83.71,
-      "members": [],
-      "keyHash": "5a2c516bc4e84610a99b0da2c4bc0cb2bb9f9b57b4996f256727a7158b0d18db",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F18",
-      "prelimId": "G31",
-      "prelimRank": 18,
-      "trackRank": 12,
-      "track": "G",
-      "trackName": "革命主题赛道",
-      "team": "青声不息队",
-      "prelimWork": "《巾帼音，振山河》",
-      "prelimScore": 82.93,
-      "members": [
-        {
-          "name": "陈佳",
-          "sid": "202400620062",
-          "college": "商学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "刘心睿",
-          "sid": "202400820039",
-          "college": "数学与统计学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "杨佳慧",
-          "sid": "202400620021",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "翟若冰",
-          "sid": "202400620148",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "王贺诚",
-          "sid": "202600820206",
-          "college": "数学与统计学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "俞浩然",
-          "sid": "202500600085",
-          "college": "东北亚学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "edbf7f46f6a99c4e4b548772bebf60bdc0e4dfdffcbc75210e1289ed0db9ad77",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F19",
-      "prelimId": "J4",
-      "prelimRank": 19,
-      "trackRank": 5,
-      "track": "J",
-      "trackName": "金融主题赛道",
-      "team": "薪火金声",
-      "prelimWork": "从瑞金走来—中国人民银行和红色国库事业发展时间轴",
-      "prelimScore": 82.29,
-      "members": [
-        {
-          "name": "何林孟昊",
-          "sid": "202500620095",
-          "college": "商学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "胡明杰",
-          "sid": "202500620104",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "郝美倩",
-          "sid": "202400620017",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "丁力丰",
-          "sid": "202500620053",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "丁俊杰",
-          "sid": "202500620052",
-          "college": "商学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "031a2db0bda520b27470c5870e985998af3384dbf78585fe06fd730ed505e14c",
-      "hashAlgo": "pbkdf2-sha256-600000"
-    },
-    {
-      "finalCode": "F20",
-      "prelimId": "J2",
-      "prelimRank": 20,
-      "trackRank": 6,
-      "track": "J",
-      "trackName": "金融主题赛道",
-      "team": "声映初心队",
-      "prelimWork": "信用与民心",
-      "prelimScore": 82.14,
-      "members": [
-        {
-          "name": "周梓彦",
-          "sid": "202500830211",
-          "college": "空间科学与技术学院",
-          "leader": true,
-          "role": ""
-        },
-        {
-          "name": "张诚远",
-          "sid": "202500830181",
-          "college": "空间科学与技术学院",
-          "leader": false,
-          "role": ""
-        },
-        {
-          "name": "许汪晗",
-          "sid": "202500830158",
-          "college": "空间科学与技术学院",
-          "leader": false,
-          "role": ""
-        }
-      ],
-      "keyHash": "e3a349df680bd955a798f4b43fd0a820a155d2e9444a0d393cfa341e9bdf0c75",
-      "hashAlgo": "pbkdf2-sha256-600000"
+     "name": "周子豪",
+     "sid": "202400830034",
+     "college": "空间科学与技术学院",
+     "leader": false,
+     "role": ""
     }
-  ]
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F02",
+   "prelimId": "Xx03",
+   "prelimRank": 2,
+   "trackRank": 1,
+   "track": "X",
+   "trackName": "新时代主题赛道",
+   "team": "FORTUNE队",
+   "prelimWork": "山花烂漫时·谷雨逢春",
+   "prelimScore": 89.57,
+   "members": [
+    {
+     "name": "徐艺菲",
+     "sid": "202400620502",
+     "college": "商学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "孙雯",
+     "sid": "202400620518",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "张毓洋",
+     "sid": "202400620407",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F03",
+   "prelimId": "G23",
+   "prelimRank": 3,
+   "trackRank": 2,
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "team": "请输入文本队",
+   "prelimWork": "人物故事——许涤新",
+   "prelimScore": 89.43,
+   "members": [
+    {
+     "name": "孙澳",
+     "sid": "202500800434",
+     "college": "低空科学与工程学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "李润田",
+     "sid": "202500800223",
+     "college": "低空科学与工程学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "吴瑾",
+     "sid": "202500800551",
+     "college": "低空科学与工程学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "李星",
+     "sid": "202500800236",
+     "college": "低空科学与工程学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F04",
+   "prelimId": "J10",
+   "prelimRank": 4,
+   "trackRank": 1,
+   "track": "J",
+   "trackName": "金融主题赛道",
+   "team": "赤心经世队",
+   "prelimWork": "《金融为民，追风前行》",
+   "prelimScore": 89.14,
+   "members": [
+    {
+     "name": "周香序",
+     "sid": "202500620455",
+     "college": "商学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "倪畅",
+     "sid": "202500620251",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "康津玮",
+     "sid": "202500620136",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "陈佳怡",
+     "sid": "202500620016",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "杨家羽",
+     "sid": "202500620370",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "任宇晴",
+     "sid": "202600720110",
+     "college": "怀卡托国际商学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F05",
+   "prelimId": "G20",
+   "prelimRank": 5,
+   "trackRank": 3,
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "team": "从容应队",
+   "prelimWork": "追风者",
+   "prelimScore": 88.29,
+   "members": [
+    {
+     "name": "王灵慧",
+     "sid": "202500630095",
+     "college": "文化传播学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "曹源",
+     "sid": "202500610004",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "庞惠珂",
+     "sid": "202400810095",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "王骄阳",
+     "sid": "202400600025",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "杨展妍",
+     "sid": "202500800616",
+     "college": "低空科学与工程学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F06",
+   "prelimId": "J9",
+   "prelimRank": 6,
+   "trackRank": 2,
+   "track": "J",
+   "trackName": "金融主题赛道",
+   "team": "TFgirls",
+   "prelimWork": "扁担载信 金融为民",
+   "prelimScore": 88.07,
+   "members": [
+    {
+     "name": "宋佳宁",
+     "sid": "202600720026",
+     "college": "怀卡托国际商学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "王佳妮",
+     "sid": "202600720023",
+     "college": "怀卡托国际商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "于若涵",
+     "sid": "202600720105",
+     "college": "怀卡托国际商学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F07",
+   "prelimId": "Xx01",
+   "prelimRank": 7,
+   "trackRank": 2,
+   "track": "X",
+   "trackName": "新时代主题赛道",
+   "team": "声生不息队",
+   "prelimWork": "《非凡中国，不朽十年》",
+   "prelimScore": 87.57,
+   "members": [
+    {
+     "name": "徐正扬",
+     "sid": "202500610128",
+     "college": "文化传播学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "王英宁",
+     "sid": "202500610117",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "白梓硕",
+     "sid": "202600610089",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "王研",
+     "sid": "202500610115",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F08",
+   "prelimId": "G9",
+   "prelimRank": 8,
+   "trackRank": 4,
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "team": "追风小队",
+   "prelimWork": "追风者",
+   "prelimScore": 86.93,
+   "members": [
+    {
+     "name": "井致",
+     "sid": "202500620134",
+     "college": "商学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "黄泷锐",
+     "sid": "202500620112",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "马艺宁",
+     "sid": "202500620241",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "李婷婷",
+     "sid": "202500620159",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "张琪",
+     "sid": "202600620107",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "仲建宇",
+     "sid": "202500640171",
+     "college": "纪检监察学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F09",
+   "prelimId": "J12",
+   "prelimRank": 9,
+   "trackRank": 3,
+   "track": "J",
+   "trackName": "金融主题赛道",
+   "team": "薪火金声队",
+   "prelimWork": "《百年金融三部曲》",
+   "prelimScore": 86.57,
+   "members": [
+    {
+     "name": "郝美倩",
+     "sid": "202400620017",
+     "college": "商学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "郑雯慧",
+     "sid": "202500620443",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "李依林",
+     "sid": "202400800207",
+     "college": "低空科学与工程学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "李婷婷",
+     "sid": "202500620159",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "仲建宇",
+     "sid": "202500640171",
+     "college": "纪检监察学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "赵紫欣",
+     "sid": "202400620136",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F10",
+   "prelimId": "G21",
+   "prelimRank": 10,
+   "trackRank": 5,
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "team": "声叙万象队",
+   "prelimWork": "《105年，初心滚烫！》",
+   "prelimScore": 85.57,
+   "members": [
+    {
+     "name": "王妍文序",
+     "sid": "202400620020",
+     "college": "商学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "逯濮硕",
+     "sid": "202400620111",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "薛翔翰",
+     "sid": "202400620139",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "江恺琦",
+     "sid": "202400620132",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "刘钊辰",
+     "sid": "202400620338",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "朱梦芸",
+     "sid": "202500620459",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F11",
+   "prelimId": "G27",
+   "prelimRank": 11,
+   "trackRank": 6,
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "team": "一炬三声",
+   "prelimWork": "黎明前的呐喊",
+   "prelimScore": 85.57,
+   "members": [
+    {
+     "name": "金一冉",
+     "sid": "202600720008",
+     "college": "山东大学怀卡托国际商学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "陈禹含",
+     "sid": "202600720054",
+     "college": "山东大学怀卡托国际商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "苗钧童",
+     "sid": "202600720037",
+     "college": "山东大学怀卡托国际商学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F12",
+   "prelimId": "G12",
+   "prelimRank": 12,
+   "trackRank": 7,
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "team": "琼崖回声队",
+   "prelimWork": "电影《红色娘子军》选段",
+   "prelimScore": 84.86,
+   "members": [
+    {
+     "name": "李宇欣",
+     "sid": "202600610109",
+     "college": "文化传播学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "朱鑫意",
+     "sid": "202300630252",
+     "college": "翻译学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "委思羽",
+     "sid": "202400620158",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "童心悦",
+     "sid": "202400620072",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "杨睿昳",
+     "sid": "202400620064",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "刘镒昌",
+     "sid": "202500600015",
+     "college": "东北亚学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F13",
+   "prelimId": "G14",
+   "prelimRank": 13,
+   "trackRank": 8,
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "team": "声财有道队",
+   "prelimWork": "建国大业",
+   "prelimScore": 84.86,
+   "members": [
+    {
+     "name": "廖妤婕",
+     "sid": "202500620179",
+     "college": "商学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "向雨轩",
+     "sid": "202500620348",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "袁欣玥",
+     "sid": "202500620397",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "先泽亮",
+     "sid": "202500620345",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "张佳慧",
+     "sid": "202500620345",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "扈新好",
+     "sid": "202500620345",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F14",
+   "prelimId": "J1",
+   "prelimRank": 14,
+   "trackRank": 4,
+   "track": "J",
+   "trackName": "金融主题赛道",
+   "team": "声映红信队",
+   "prelimWork": "《算盘虽停，账本鲜红》",
+   "prelimScore": 84.57,
+   "members": [
+    {
+     "name": "潘蕊玲",
+     "sid": "202500620255",
+     "college": "商学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "张翰钦",
+     "sid": "202500620405",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "张航",
+     "sid": "202500620406",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "严培玉",
+     "sid": "202600620119",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "牛雨涵",
+     "sid": "202600630009",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F15",
+   "prelimId": "G16",
+   "prelimRank": 15,
+   "trackRank": 9,
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "team": "草原小分队",
+   "prelimWork": "燎原星火",
+   "prelimScore": 84,
+   "members": [
+    {
+     "name": "贾玉荣",
+     "sid": "202600640094",
+     "college": "纪检监察学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "李伊",
+     "sid": "202600640140",
+     "college": "纪检监察学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "叶建睿",
+     "sid": "202600640116",
+     "college": "纪检监察学院",
+     "leader": true,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F16",
+   "prelimId": "G24",
+   "prelimRank": 16,
+   "trackRank": 10,
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "team": "星火叙声队",
+   "prelimWork": "百年回响",
+   "prelimScore": 83.79,
+   "members": [
+    {
+     "name": "陈一葶",
+     "sid": "202300630116",
+     "college": "商学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "于新娟",
+     "sid": "202400620277",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "于泽泽",
+     "sid": "202500620393",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "尚英杰",
+     "sid": "202500620267",
+     "college": "低空科学与工程学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F17",
+   "prelimId": "G1",
+   "prelimRank": 17,
+   "trackRank": 11,
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "team": "红音拾光队",
+   "prelimWork": "《隐于岁月 向阳而行》",
+   "prelimScore": 83.71,
+   "members": [],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F18",
+   "prelimId": "G31",
+   "prelimRank": 18,
+   "trackRank": 12,
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "team": "青声不息队",
+   "prelimWork": "《巾帼音，振山河》",
+   "prelimScore": 82.93,
+   "members": [
+    {
+     "name": "陈佳",
+     "sid": "202400620062",
+     "college": "商学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "刘心睿",
+     "sid": "202400820039",
+     "college": "数学与统计学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "杨佳慧",
+     "sid": "202400620021",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "翟若冰",
+     "sid": "202400620148",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "王贺诚",
+     "sid": "202600820206",
+     "college": "数学与统计学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "俞浩然",
+     "sid": "202500600085",
+     "college": "东北亚学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F19",
+   "prelimId": "J4",
+   "prelimRank": 19,
+   "trackRank": 5,
+   "track": "J",
+   "trackName": "金融主题赛道",
+   "team": "薪火金声",
+   "prelimWork": "从瑞金走来—中国人民银行和红色国库事业发展时间轴",
+   "prelimScore": 82.29,
+   "members": [
+    {
+     "name": "何林孟昊",
+     "sid": "202500620095",
+     "college": "商学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "胡明杰",
+     "sid": "202500620104",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "郝美倩",
+     "sid": "202400620017",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "丁力丰",
+     "sid": "202500620053",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "丁俊杰",
+     "sid": "202500620052",
+     "college": "商学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  },
+  {
+   "finalCode": "F20",
+   "prelimId": "J2",
+   "prelimRank": 20,
+   "trackRank": 6,
+   "track": "J",
+   "trackName": "金融主题赛道",
+   "team": "声映初心队",
+   "prelimWork": "信用与民心",
+   "prelimScore": 82.14,
+   "members": [
+    {
+     "name": "周梓彦",
+     "sid": "202500830211",
+     "college": "空间科学与技术学院",
+     "leader": true,
+     "role": ""
+    },
+    {
+     "name": "张诚远",
+     "sid": "202500830181",
+     "college": "空间科学与技术学院",
+     "leader": false,
+     "role": ""
+    },
+    {
+     "name": "许汪晗",
+     "sid": "202500830158",
+     "college": "空间科学与技术学院",
+     "leader": false,
+     "role": ""
+    }
+   ],
+   "hashAlgo": "pbkdf2-sha256-600000"
+  }
+ ]
 }
