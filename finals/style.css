@@ -412,3 +412,7 @@ body.readonly .submit-bar{display:none}
   .existing-preview{flex-direction:column}
   .existing-cover{width:100%}
 }
+/* 截止后只读：同样只展示封面 */
+body.readonly #delete-submission{display:none}
+body.readonly #existing-box .notice-foot{display:none}
+body.readonly #existing-preview .btn-ghost{display:none}
