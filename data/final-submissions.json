@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T05:11:27.601Z",
+ "updatedAt": "2026-12-04T05:54:45.351Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -95,6 +95,114 @@
       "k": "时长",
       "v": "1:50",
       "note": "不足 3 分钟，按规则扣 5 分"
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1280×720",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "F07": {
+   "finalCode": "F07",
+   "prelimId": "Xx01",
+   "team": "声生不息队",
+   "track": "X",
+   "trackName": "新时代主题赛道",
+   "prelimScore": 87.57,
+   "submittedAt": "2026-12-04T05:54:45.351Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "15929540512",
+    "qq": "2701319723"
+   },
+   "members": [
+    {
+     "name": "徐正扬",
+     "sid": "202500610128",
+     "college": "文化传播学院",
+     "leader": true,
+     "role": "配音、视频剪辑"
+    },
+    {
+     "name": "王英宁",
+     "sid": "202500610117",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": "配音"
+    },
+    {
+     "name": "白梓硕",
+     "sid": "202600610089",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": "配音"
+    },
+    {
+     "name": "王研",
+     "sid": "202500610115",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": "配音、音频剪辑"
+    }
+   ],
+   "work": {
+    "name": "《希望》",
+    "dubForm": "group",
+    "intro": "本配音作品聚焦新时代教育脱贫的发展历程，回望偏远乡村曾经闭塞落后的求学困境，以甘南教师拉毛草的故事为核心，串联起各地乡村教师扎根山野的坚守。从崎岖难行的上学路，到路桥通达、教育资源持续下沉的今天，我们以四人配音的声音叙事，致敬扎根基层的教育工作者，见证教育点亮山区孩童梦想、托举乡村希望的时代变迁。",
+    "createIdea": "团队部分成员来自陕南、东北山区，亲身体会过山区教育曾经的不便，由此确定创作主题。素材取自新华社、中国教育报等权威内容，叙事层层推进，从贫困现状切入，展现大山孩子求学的艰难，再以拉毛草的事迹作为典型，延伸全国各地教育帮扶成果。配音由四位成员配合完成，单人台词负责铺陈背景、讲述人物细节，把故事娓娓道来；在主旨升华、情感厚重的段落安排合音，依靠和声增强气势，放大感染力。以个体故事承载时代命题，用声音传递温度，致敬所有在教育脱贫路上默默坚守、照亮孩子前路的乡村教师。",
+    "durationSec": 342
+   },
+   "mediaStatement": {
+    "videoSource": "mix",
+    "videoSourceOther": "纪录片与网络素材：哔哩哔哩@中国教育报@新华社@这个思政不太冷（均已在视频末尾注明）",
+    "videoSourceName": "哔哩哔哩@中国教育报@新华社@这个思政不太冷",
+    "audioRecording": "partial",
+    "music": "free",
+    "musicSource": "剪映（会员授权纯音乐部分）",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-04T05:54:45.351Z"
+   },
+   "video": {
+    "fileName": "新时代主题赛道 徐正扬 声生不息队 《希望》.mp4",
+    "sizeMB": 100.1,
+    "chunks": [
+     "inbox/F07/part-001.mp4",
+     "inbox/F07/part-002.mp4",
+     "inbox/F07/part-003.mp4",
+     "inbox/F07/part-004.mp4"
+    ],
+    "chunkTotal": 4,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "be125c5c3958cf928edd782b1f787ccb04450da0",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 342,
+    "width": 1280,
+    "height": 720,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "100.1 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "5:42",
+      "note": ""
      },
      {
       "s": "ok",
