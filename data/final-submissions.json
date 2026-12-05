@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T16:12:34.196Z",
+ "updatedAt": "2026-12-05T07:37:46.155Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -214,6 +214,135 @@
       "s": "ok",
       "k": "分辨率",
       "v": "1280×720",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "F13": {
+   "finalCode": "F13",
+   "prelimId": "G14",
+   "team": "声财有道队",
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "prelimScore": 84.86,
+   "submittedAt": "2026-12-05T07:37:46.155Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "17606264498",
+    "qq": "2842206041"
+   },
+   "members": [
+    {
+     "name": "廖妤婕",
+     "sid": "202500620179",
+     "college": "商学院",
+     "leader": true,
+     "role": "剪辑，幕后"
+    },
+    {
+     "name": "向雨轩",
+     "sid": "202500620348",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音：小兵"
+    },
+    {
+     "name": "袁欣玥",
+     "sid": "202500620397",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音：向警予"
+    },
+    {
+     "name": "先泽亮",
+     "sid": "202500620345",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音：陈独秀，陈庚"
+    },
+    {
+     "name": "张佳慧",
+     "sid": "202500620345",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音：群众"
+    },
+    {
+     "name": "扈新好",
+     "sid": "202500620345",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音：毛泽东"
+    }
+   ],
+   "work": {
+    "name": "破晓之辩",
+    "dubForm": "group",
+    "intro": "本作品选取《建军大业》中共五大会议片段。1927年大革命危急，党内就“是否交出武装”爆发激烈交锋。面对妥协退让，毛泽东拍案而起直言“一条枪都不能交”，向警予等人据理力争。片段以密集台词与激烈群像，生动再现了革命先驱在绝境中坚持真理、探寻“枪杆子里面出政权”的思想觉醒与无畏精神。",
+    "createIdea": "选择中共五大会议片段，是因为这场会议是中国革命生死存亡的转折点，没有硝烟却惊心动魄。毛泽东“一条枪都不能交”的呐喊，是党独立领导武装斗争的思想先声。为还原这一历史厚重感，我们未添加任何额外音效，完全依托原片背景音乐，通过对原片音频的精准分轨与消音处理，让队员能纯粹聚焦人声表达。面对片段中密集的人物交锋，我们挑战“一人分饰多角”，通过快速切换声线与情绪，力求生动刻画毛泽东的激昂坚定与陈独秀的焦灼，以及向警予等革命群像，以声音重现先辈在绝境中坚持真理、敢于斗争的峥嵘岁月。",
+    "durationSec": 302
+   },
+   "mediaStatement": {
+    "videoSource": "film",
+    "videoSourceOther": "",
+    "videoSourceName": "《建军大业》",
+    "audioRecording": "self",
+    "music": "film",
+    "musicSource": "哔哩哔哩",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-05T07:37:46.155Z"
+   },
+   "video": {
+    "fileName": "1000032026.mp4",
+    "sizeMB": 350.2,
+    "chunks": [
+     "inbox/F13/part-001.mp4",
+     "inbox/F13/part-002.mp4",
+     "inbox/F13/part-003.mp4",
+     "inbox/F13/part-004.mp4",
+     "inbox/F13/part-005.mp4",
+     "inbox/F13/part-006.mp4",
+     "inbox/F13/part-007.mp4",
+     "inbox/F13/part-008.mp4",
+     "inbox/F13/part-009.mp4",
+     "inbox/F13/part-010.mp4",
+     "inbox/F13/part-011.mp4"
+    ],
+    "chunkTotal": 11,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "86807cdd3514bfb5377047a079e5bc54038198bc",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 302,
+    "width": 1920,
+    "height": 862,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "350.2 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "5:02",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1920×862",
       "note": ""
      }
     ]
