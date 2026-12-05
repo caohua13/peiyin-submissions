@@ -313,7 +313,13 @@
     "chunkTotal": 11,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "86807cdd3514bfb5377047a079e5bc54038198bc",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media-3/assets/video/finals/F13.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F13/F13-original.mp4",
+    "playbackMB": 68.2,
+    "width": 1920,
+    "height": 862,
+    "builtAt": "2026-12-05T07:43:53.617Z"
    },
    "technicalCheck": {
     "duration": 302,
