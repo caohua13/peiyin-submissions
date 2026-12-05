@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T14:46:44.524Z",
+ "updatedAt": "2026-12-05T15:20:08.206Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -361,8 +361,8 @@
    "track": "G",
    "trackName": "革命主题赛道",
    "prelimScore": 85.57,
-   "submittedAt": "2026-12-05T14:46:44.524Z",
-   "submitCount": 1,
+   "submittedAt": "2026-12-05T15:20:08.206Z",
+   "submitCount": 2,
    "leader": {
     "phone": "15645991719",
     "qq": "1543511416"
@@ -380,32 +380,32 @@
      "sid": "202400620111",
      "college": "商学院",
      "leader": false,
-     "role": "配音：毛泽东、老人、科研建设者"
+     "role": "配音：老人、科研工作者、军人等"
     },
     {
      "name": "薛翔翰",
      "sid": "202400620139",
      "college": "商学院",
      "leader": false,
-     "role": "配音：陈独秀、周恩来、朱德"
+     "role": "配音：钱学森、周恩来、陈独秀等"
     },
     {
      "name": "江恺琦",
      "sid": "202400620132",
      "college": "商学院",
      "leader": false,
-     "role": "配音：李大钊、彭德怀"
+     "role": "配音：彭德怀、李大钊、毛泽东等"
     },
     {
      "name": "刘钊辰",
      "sid": "202400620338",
      "college": "商学院",
      "leader": false,
-     "role": "配音：王进喜"
+     "role": "配音：王进喜、士兵等"
     },
     {
      "name": "朱梦芸",
-     "sid": "202500620459",
+     "sid": "202400620459",
      "college": "商学院",
      "leader": false,
      "role": "剪辑"
@@ -427,11 +427,11 @@
     "musicSource": "剪映公开音频",
     "aiVoiceDeclared": false,
     "commitment": true,
-    "declaredAt": "2026-12-05T14:46:44.524Z"
+    "declaredAt": "2026-12-05T15:20:08.206Z"
    },
    "video": {
     "fileName": "F10声叙万象 《105年 初心滚烫》.mp4",
-    "sizeMB": 355.2,
+    "sizeMB": 355,
     "chunks": [
      "inbox/F10/part-001.mp4",
      "inbox/F10/part-002.mp4",
@@ -448,14 +448,8 @@
     ],
     "chunkTotal": 12,
     "inboxRepo": "peiyin-inbox",
-    "inboxCommit": "b4640dd7b49724662aa674411630ac783bb51902",
-    "status": "ready",
-    "playbackUrl": "https://caohua13.github.io/peiyin-g-media-2/assets/video/finals/F10.mp4",
-    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F10/F10-original.mp4",
-    "playbackMB": 68.4,
-    "width": 1920,
-    "height": 1080,
-    "builtAt": "2026-12-05T14:54:29.522Z"
+    "inboxCommit": "e67b880e36af7ee639dc2c13546bab2fcc981a6d",
+    "status": "pending_assembly"
    },
    "technicalCheck": {
     "duration": 384,
@@ -472,7 +466,7 @@
      {
       "s": "ok",
       "k": "文件大小",
-      "v": "355.2 MB",
+      "v": "355.0 MB",
       "note": ""
      },
      {
