@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T07:37:46.155Z",
+ "updatedAt": "2026-12-05T14:46:44.524Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -349,6 +349,136 @@
       "s": "ok",
       "k": "分辨率",
       "v": "1920×862",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "F10": {
+   "finalCode": "F10",
+   "prelimId": "G21",
+   "team": "声叙万象队",
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "prelimScore": 85.57,
+   "submittedAt": "2026-12-05T14:46:44.524Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "15645991719",
+    "qq": "1543511416"
+   },
+   "members": [
+    {
+     "name": "王妍文序",
+     "sid": "202400620020",
+     "college": "商学院",
+     "leader": true,
+     "role": "配音：旁白"
+    },
+    {
+     "name": "逯濮硕",
+     "sid": "202400620111",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音：毛泽东、老人、科研建设者"
+    },
+    {
+     "name": "薛翔翰",
+     "sid": "202400620139",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音：陈独秀、周恩来、朱德"
+    },
+    {
+     "name": "江恺琦",
+     "sid": "202400620132",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音：李大钊、彭德怀"
+    },
+    {
+     "name": "刘钊辰",
+     "sid": "202400620338",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音：王进喜"
+    },
+    {
+     "name": "朱梦芸",
+     "sid": "202500620459",
+     "college": "商学院",
+     "leader": false,
+     "role": "剪辑"
+    }
+   ],
+   "work": {
+    "name": "《105年，初心滚烫！》",
+    "dubForm": "group",
+    "intro": "《105年，初心滚烫！》以中国共产党第一人称自述为叙事主线，通过经典影视片段与历史影像，串联建党、革命、建国、艰苦奋斗及新时代发展等历史篇章，展现中国共产党团结带领人民从苦难走向辉煌的壮阔历程。作品以多角色配音再现历史情境，致敬一代代奋斗者，彰显中国共产党为人民谋幸福、为民族谋复兴的初心与使命。",
+    "createIdea": "恰逢中国共产党成立105周年，作为新时代有责任、有担当的山东大学青年学子，我们深感今日和平与幸福生活的来之不易。党让中华民族获得了第二次生命，也赋予了新时代青年接续奋斗的使命。怀着对革命先辈的崇敬与对家国的热爱，我们选择《105年，初心滚烫！》作为配音作品，以声音重温峥嵘岁月，用青春致敬百年初心。\n在角色分配上，我们结合成员的音色特点与表演优势，采用一人多角、多人接力的形式，象征不同时代奋斗者的精神传承。配音时注重人物性格、历史情境与情感层次，力求在悲壮中体现坚韧，在激昂中彰显担当。剪辑上，通过人声分离、原声保留处理，将历史原声与青年之声交融，实现跨越百年的精神对话，传递山大学子的赤诚与信仰。",
+    "durationSec": 384
+   },
+   "mediaStatement": {
+    "videoSource": "film",
+    "videoSourceOther": "",
+    "videoSourceName": "《105年，初心滚烫！》——新华社",
+    "audioRecording": "partial",
+    "music": "free",
+    "musicSource": "剪映公开音频",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-05T14:46:44.524Z"
+   },
+   "video": {
+    "fileName": "F10声叙万象 《105年 初心滚烫》.mp4",
+    "sizeMB": 355.2,
+    "chunks": [
+     "inbox/F10/part-001.mp4",
+     "inbox/F10/part-002.mp4",
+     "inbox/F10/part-003.mp4",
+     "inbox/F10/part-004.mp4",
+     "inbox/F10/part-005.mp4",
+     "inbox/F10/part-006.mp4",
+     "inbox/F10/part-007.mp4",
+     "inbox/F10/part-008.mp4",
+     "inbox/F10/part-009.mp4",
+     "inbox/F10/part-010.mp4",
+     "inbox/F10/part-011.mp4",
+     "inbox/F10/part-012.mp4"
+    ],
+    "chunkTotal": 12,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "b4640dd7b49724662aa674411630ac783bb51902",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 384,
+    "width": 1920,
+    "height": 1080,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "355.2 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "6:24",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1920×1080",
       "note": ""
      }
     ]
