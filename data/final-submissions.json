@@ -449,7 +449,13 @@
     "chunkTotal": 12,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "e67b880e36af7ee639dc2c13546bab2fcc981a6d",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media-2/assets/video/finals/F10.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F10/F10-original.mp4",
+    "playbackMB": 68.3,
+    "width": 1920,
+    "height": 1080,
+    "builtAt": "2026-12-05T15:29:54.025Z"
    },
    "technicalCheck": {
     "duration": 384,
