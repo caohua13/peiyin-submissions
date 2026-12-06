@@ -1201,7 +1201,13 @@
     "chunkTotal": 9,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "f12a46fa3b94b2bae5cb7bf165bc44b5ff4e34bf",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media-3/assets/video/finals/F12.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F12/F12-original.mov",
+    "playbackMB": 67.7,
+    "width": 1440,
+    "height": 1080,
+    "builtAt": "2026-12-06T12:36:35.733Z"
    },
    "technicalCheck": {
     "duration": 417,
