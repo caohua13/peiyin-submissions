@@ -1573,7 +1573,7 @@
     "playbackMB": 67.8,
     "width": 1920,
     "height": 960,
-    "builtAt": "2026-12-06T15:12:31.903Z"
+    "builtAt": "2026-12-06T19:27:21.058Z"
    },
    "technicalCheck": {
     "duration": 421,
@@ -1673,7 +1673,13 @@
     "chunkTotal": 3,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "f5dde50783407455fe63aef5d16dd8266317ee85",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media-3/assets/video/finals/F11.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F11/F11-original.mov",
+    "playbackMB": 67.4,
+    "width": 1280,
+    "height": 692,
+    "builtAt": "2026-12-06T19:27:21.058Z"
    },
    "technicalCheck": {
     "duration": 264,
