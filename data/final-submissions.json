@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T08:13:23.511Z",
+ "updatedAt": "2026-12-06T08:21:03.266Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -869,6 +869,106 @@
       "k": "分辨率",
       "v": "1920×1078",
       "note": ""
+     }
+    ]
+   }
+  },
+  "F20": {
+   "finalCode": "F20",
+   "prelimId": "J2",
+   "team": "声映初心队",
+   "track": "J",
+   "trackName": "金融主题赛道",
+   "prelimScore": 82.14,
+   "submittedAt": "2026-12-06T08:21:03.266Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "15143175742",
+    "qq": "1020259701"
+   },
+   "members": [
+    {
+     "name": "周梓彦",
+     "sid": "202500830211",
+     "college": "空间科学与技术学院",
+     "leader": true,
+     "role": "剪辑"
+    },
+    {
+     "name": "张诚远",
+     "sid": "202500830181",
+     "college": "空间科学与技术学院",
+     "leader": false,
+     "role": "配音"
+    },
+    {
+     "name": "许汪晗",
+     "sid": "202500830158",
+     "college": "空间科学与技术学院",
+     "leader": false,
+     "role": "配音"
+    }
+   ],
+   "work": {
+    "name": "信用与民心",
+    "dubForm": "duo",
+    "intro": "《信用与民心》选取电视剧《追风者》中魏若来带沈图南参观苏区银行的片段，通过公债认购、银行信用、助农贷款等情节，展现红色金融与百姓生产生活的联系。师徒之间的思想碰撞，揭示了信用植根于民心、金融应当服务人民的主题。",
+    "createIdea": "我们选择这一片段，是希望通过具体人物与生活细节，让红色金融的历史意义更容易被理解。作品以“公债—信用—助农—民心”为线索，呈现金融事业与人民生活的紧密联系。配音中，魏若来侧重坚定、真诚与谈及百姓生活时的温暖；沈图南侧重质疑、追问到沉思的层次变化，通过语气与停顿体现师徒之间的思想碰撞。后期完成对白对齐、响度统一及背景声混合，并以AI拟声补齐少量遗漏短句，力求让人物情绪与画面自然衔接，表达金融为民的初心。",
+    "durationSec": 314
+   },
+   "mediaStatement": {
+    "videoSource": "film",
+    "videoSourceOther": "",
+    "videoSourceName": "选取电视剧《追风者》中魏若来带沈图南参观苏区银行的片段",
+    "audioRecording": "partial",
+    "music": "film",
+    "musicSource": "使用影视原声",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-06T08:21:03.266Z"
+   },
+   "video": {
+    "fileName": "金融主题赛道+周梓彦+声映初心队+信用与民心.mp4",
+    "sizeMB": 68.3,
+    "chunks": [
+     "inbox/F20/part-001.mp4",
+     "inbox/F20/part-002.mp4",
+     "inbox/F20/part-003.mp4"
+    ],
+    "chunkTotal": 3,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "55a45a28957ed7d22794c1c206ea0cc3fb91ffbe",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 314,
+    "width": 1280,
+    "height": 592,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "68.3 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "5:14",
+      "note": ""
+     },
+     {
+      "s": "warn",
+      "k": "分辨率",
+      "v": "1280×592",
+      "note": "低于 720p，画质可能受影响"
      }
     ]
    }
