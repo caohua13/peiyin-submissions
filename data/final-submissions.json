@@ -1567,7 +1567,13 @@
     "chunkTotal": 9,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "219250b54f767b9aac96c6d334b87f2df3d78200",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media-2/assets/video/finals/F06.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F06/F06-original.mp4",
+    "playbackMB": 67.8,
+    "width": 1920,
+    "height": 960,
+    "builtAt": "2026-12-06T15:12:31.903Z"
    },
    "technicalCheck": {
     "duration": 421,
