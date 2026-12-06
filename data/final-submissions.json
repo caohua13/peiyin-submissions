@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T09:24:59.969Z",
+ "updatedAt": "2026-12-06T11:30:54.981Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -1232,6 +1232,134 @@
       "s": "ok",
       "k": "分辨率",
       "v": "1440×1080",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "F19": {
+   "finalCode": "F19",
+   "prelimId": "J4",
+   "team": "薪火金声",
+   "track": "J",
+   "trackName": "金融主题赛道",
+   "prelimScore": 82.29,
+   "submittedAt": "2026-12-06T11:30:54.981Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "17835087446",
+    "qq": "2568723527"
+   },
+   "members": [
+    {
+     "name": "何林孟昊",
+     "sid": "202500620095",
+     "college": "商学院",
+     "leader": true,
+     "role": "剪辑"
+    },
+    {
+     "name": "胡明杰",
+     "sid": "202500620104",
+     "college": "商学院",
+     "leader": false,
+     "role": "剪辑"
+    },
+    {
+     "name": "郝美倩",
+     "sid": "202400620017",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音"
+    },
+    {
+     "name": "丁力丰",
+     "sid": "202500620053",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音"
+    },
+    {
+     "name": "丁俊杰",
+     "sid": "202500620052",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音"
+    }
+   ],
+   "work": {
+    "name": "烽火铸金脉，今朝启新程",
+    "dubForm": "group",
+    "intro": "本视频以红色金融发展历程为脉络，回望抗战时期根据地兴办银行、发行货币、发展金融事业，在战火中保障军需民生、支援革命斗争的艰辛探索，展现红色金融逐步整合统一、夯实经济根基的历程。从烽火岁月延伸至今朝，传承红色金融初心，激励商学院学子明辨笃行，把握时代发展大势，厚植家国情怀，以青年之力接续奋斗。",
+    "createIdea": "本次作品选取红色金融发展脉络作为配音主题，围绕抗战时期根据地金融建设、红色银行整合统一、新时代青年担当三个阶段展开。选题紧扣商学院专业特色，深挖烽火年代金融救国、金融为民的红色初心，实现红色历史与专业学习的深度融合。作品回望红色金融扎根根据地、稳定民生、支援革命的奋斗历程，激励当代青年学子明辨笃行，勇担金融强国的时代使命。在配音设计上，团队采用三人分段演绎形式，三位成员分别对应不同历史阶段配音，层层推进叙事节奏。段落尾声由单人朗诵诗词升华主题，最后三人齐声发出青年号召，形成由静到扬的听觉效果，完整呈现薪火传承、青年接力的核心立意。",
+    "durationSec": 445
+   },
+   "mediaStatement": {
+    "videoSource": "network",
+    "videoSourceOther": "",
+    "videoSourceName": "素材来源《红色金融发展历史》（抖音）和央视频",
+    "audioRecording": "self",
+    "music": "free",
+    "musicSource": "配乐为抖音相关音乐的多重拼接组合",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-06T11:30:54.981Z"
+   },
+   "video": {
+    "fileName": "烽火铸金脉，今朝启新程.mp4",
+    "sizeMB": 521.9,
+    "chunks": [
+     "inbox/F19/part-001.mp4",
+     "inbox/F19/part-002.mp4",
+     "inbox/F19/part-003.mp4",
+     "inbox/F19/part-004.mp4",
+     "inbox/F19/part-005.mp4",
+     "inbox/F19/part-006.mp4",
+     "inbox/F19/part-007.mp4",
+     "inbox/F19/part-008.mp4",
+     "inbox/F19/part-009.mp4",
+     "inbox/F19/part-010.mp4",
+     "inbox/F19/part-011.mp4",
+     "inbox/F19/part-012.mp4",
+     "inbox/F19/part-013.mp4",
+     "inbox/F19/part-014.mp4",
+     "inbox/F19/part-015.mp4",
+     "inbox/F19/part-016.mp4",
+     "inbox/F19/part-017.mp4"
+    ],
+    "chunkTotal": 17,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "f8f3c87f782c6aa6be2cd0c39d28ac20a6eea20d",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 445,
+    "width": 1486,
+    "height": 1080,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "521.9 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "7:25",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1486×1080",
       "note": ""
      }
     ]
