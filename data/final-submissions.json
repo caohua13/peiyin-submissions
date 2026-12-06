@@ -72,7 +72,7 @@
     "playbackMB": 68.6,
     "width": 1720,
     "height": 720,
-    "builtAt": "2026-12-06T07:19:09.677Z"
+    "builtAt": "2026-12-06T08:38:38.814Z"
    },
    "technicalCheck": {
     "duration": 120,
@@ -716,7 +716,7 @@
     "playbackMB": 67.9,
     "width": 1920,
     "height": 1080,
-    "builtAt": "2026-12-06T07:19:09.677Z"
+    "builtAt": "2026-12-06T08:38:38.814Z"
    },
    "technicalCheck": {
     "duration": 415,
@@ -838,7 +838,13 @@
     "chunkTotal": 4,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "2f3630db6725424de38db921c5c5e8c0e8b2b08c",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media-2/assets/video/finals/F08.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F08/F08-original.mp4",
+    "playbackMB": 68.3,
+    "width": 1920,
+    "height": 1078,
+    "builtAt": "2026-12-06T08:38:38.814Z"
    },
    "technicalCheck": {
     "duration": 268,
@@ -938,7 +944,13 @@
     "chunkTotal": 3,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "55a45a28957ed7d22794c1c206ea0cc3fb91ffbe",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media-4/assets/video/finals/F20.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F20/F20-original.mp4",
+    "playbackMB": 67.8,
+    "width": 1280,
+    "height": 592,
+    "builtAt": "2026-12-06T08:38:38.814Z"
    },
    "technicalCheck": {
     "duration": 314,
