@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T08:49:27.693Z",
+ "updatedAt": "2026-12-06T09:24:59.969Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -1104,6 +1104,128 @@
       "s": "ok",
       "k": "分辨率",
       "v": "1920×1080",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "F12": {
+   "finalCode": "F12",
+   "prelimId": "G12",
+   "team": "琼崖回声队",
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "prelimScore": 84.86,
+   "submittedAt": "2026-12-06T09:24:59.969Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "15680992518",
+    "qq": "3854952141"
+   },
+   "members": [
+    {
+     "name": "李宇欣",
+     "sid": "202600610109",
+     "college": "文化传播学院",
+     "leader": true,
+     "role": "配音：娘子军A+剪辑"
+    },
+    {
+     "name": "朱鑫意",
+     "sid": "202300630252",
+     "college": "翻译学院",
+     "leader": false,
+     "role": "剪辑"
+    },
+    {
+     "name": "委思羽",
+     "sid": "202400620158",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音：琼花"
+    },
+    {
+     "name": "童心悦",
+     "sid": "202400620072",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音：娘子军B"
+    },
+    {
+     "name": "杨睿昳",
+     "sid": "202400620064",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音：连长"
+    },
+    {
+     "name": "刘镒昌",
+     "sid": "202500600015",
+     "college": "东北亚学院",
+     "leader": false,
+     "role": "配音：南霸天、师长、士兵A"
+    }
+   ],
+   "work": {
+    "name": "电影《红色娘子军》选段",
+    "dubForm": "group",
+    "intro": "片段取自1960年谢晋版《红色娘子军》电影：琼花投奔娘子军、领枪入伍；随后她侦察时为报私仇擅开枪打伤南霸天，暴露部署，被连长批评收枪。两场戏展现琼花从女奴到战士、从复仇到大义的成长，讴歌女性的觉醒与革命信仰。",
+    "createIdea": "选这两段，首先是因为队员招募时女多男少；其次该片段人物较多，适合六人群配；主题符合赛道要求，积极向上。\n配音上：琼花从倔强渴望到怒火爆发再到醒悟坚定，做出\"火—爆—沉—定\"曲线；连长发枪沉稳、批评快硬；南霸天、师长、士兵A一人分饰，用声线区隔身份；剪辑让声口与镜头对齐，独白群声交替推进。",
+    "durationSec": 417
+   },
+   "mediaStatement": {
+    "videoSource": "film",
+    "videoSourceOther": "",
+    "videoSourceName": "《红色娘子军》电影（1960谢晋导演版）",
+    "audioRecording": "self",
+    "music": "film",
+    "musicSource": "优酷视频电影资源、剪映音乐结尾报分工时背景音",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-06T09:24:59.969Z"
+   },
+   "video": {
+    "fileName": "9E3E345A741588FCDC42982B99CE1F5B.mov",
+    "sizeMB": 105.1,
+    "chunks": [
+     "inbox/F12/part-001.mov",
+     "inbox/F12/part-002.mov",
+     "inbox/F12/part-003.mov",
+     "inbox/F12/part-004.mov"
+    ],
+    "chunkTotal": 4,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "38b34160bef3e35683944e7989db4afd940fbe98",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 417,
+    "width": 1440,
+    "height": 1080,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MOV",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "105.1 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "6:57",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1440×1080",
       "note": ""
      }
     ]
