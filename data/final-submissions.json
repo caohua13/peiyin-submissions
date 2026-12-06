@@ -66,7 +66,13 @@
     "chunkTotal": 3,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "d632fb3bbc6c6a724c8ec9b0d01bb8f14a9541d8",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media/assets/video/finals/T01.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-T01/T01-original.mp4",
+    "playbackMB": 68.6,
+    "width": 1720,
+    "height": 720,
+    "builtAt": "2026-12-06T06:54:24.715Z"
    },
    "technicalCheck": {
     "duration": 120,
