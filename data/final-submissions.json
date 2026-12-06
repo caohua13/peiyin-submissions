@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T06:59:44.078Z",
+ "updatedAt": "2026-12-06T08:13:23.511Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -746,6 +746,128 @@
       "s": "ok",
       "k": "分辨率",
       "v": "1920×1080",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "F08": {
+   "finalCode": "F08",
+   "prelimId": "G9",
+   "team": "追风小队",
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "prelimScore": 86.93,
+   "submittedAt": "2026-12-06T08:13:23.511Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "15320717607",
+    "qq": "2269456717"
+   },
+   "members": [
+    {
+     "name": "井致",
+     "sid": "202500620134",
+     "college": "商学院",
+     "leader": false,
+     "role": "剪辑"
+    },
+    {
+     "name": "黄泷锐",
+     "sid": "202500620112",
+     "college": "商学院",
+     "leader": true,
+     "role": "负责人"
+    },
+    {
+     "name": "马艺宁",
+     "sid": "202500620241",
+     "college": "商学院",
+     "leader": false,
+     "role": "沈近真"
+    },
+    {
+     "name": "李婷婷",
+     "sid": "202500620159",
+     "college": "商学院",
+     "leader": false,
+     "role": "独白"
+    },
+    {
+     "name": "张琪",
+     "sid": "202600620107",
+     "college": "商学院",
+     "leader": false,
+     "role": "魏若来"
+    },
+    {
+     "name": "仲建宇",
+     "sid": "202500640171",
+     "college": "纪检监察学院",
+     "leader": false,
+     "role": "沈图南"
+    }
+   ],
+   "work": {
+    "name": "追风者",
+    "dubForm": "group",
+    "intro": "本次配音作品选自电视剧《追风者》的两个经典片段，分别是魏若来与沈近真关于信仰与理想的林间对话，以及沈近真与哥哥沈图南因信仰对立爆发的激烈对峙。作品通过细腻的配音演绎，展现了1930年代上海背景下，不同立场的青年在家国大义、个人信仰与亲情羁绊间的挣扎与抉择，传递出革命先辈为理想献身的热血与赤诚。",
+    "createIdea": "我们选取了剧中最具信仰冲突与精神感召力的两个片段，开头先以共产党员沈近真的独白引出对家国的深情，接着是她和魏若来探讨信仰，再转入与沈图南的激烈对峙，最后以沈近真坚定的信念台词收束。作品整体上采用三人以上群配，顺着这条情绪线设计配音节奏，从温柔深沉，到对峙的激烈，再到探讨理想的恳切，最后归于坚定，用声音传递出革命青年的信仰力量和共产党人的崇高精神。",
+    "durationSec": 268
+   },
+   "mediaStatement": {
+    "videoSource": "film",
+    "videoSourceOther": "",
+    "videoSourceName": "《追风者》",
+    "audioRecording": "self",
+    "music": "free",
+    "musicSource": "来源于公共版权音乐《last reunion》",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-06T08:13:23.511Z"
+   },
+   "video": {
+    "fileName": "1000129050.mp4",
+    "sizeMB": 111.2,
+    "chunks": [
+     "inbox/F08/part-001.mp4",
+     "inbox/F08/part-002.mp4",
+     "inbox/F08/part-003.mp4",
+     "inbox/F08/part-004.mp4"
+    ],
+    "chunkTotal": 4,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "2f3630db6725424de38db921c5c5e8c0e8b2b08c",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 268,
+    "width": 1920,
+    "height": 1078,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "111.2 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "4:28",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1920×1078",
       "note": ""
      }
     ]
