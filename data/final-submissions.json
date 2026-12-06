@@ -1330,7 +1330,13 @@
     "chunkTotal": 17,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "f8f3c87f782c6aa6be2cd0c39d28ac20a6eea20d",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media-4/assets/video/finals/F19.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F19/F19-original.mp4",
+    "playbackMB": 68,
+    "width": 1486,
+    "height": 1080,
+    "builtAt": "2026-12-06T11:37:55.396Z"
    },
    "technicalCheck": {
     "duration": 445,
