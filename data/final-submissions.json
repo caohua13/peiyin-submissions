@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T05:37:57.503Z",
+ "updatedAt": "2026-12-06T06:50:44.738Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -8,41 +8,41 @@
    "track": "G",
    "trackName": "演练测试赛道",
    "prelimScore": 0,
-   "submittedAt": "2026-12-03T05:11:27.601Z",
-   "submitCount": 2,
+   "submittedAt": "2026-12-06T06:50:44.738Z",
+   "submitCount": 3,
    "leader": {
     "phone": "16638770189",
-    "qq": "3430433207"
+    "qq": "11437"
    },
    "members": [
     {
-     "name": "测试甲",
-     "sid": "202400000001",
-     "college": "测试学院",
+     "name": "1",
+     "sid": "202500620008",
+     "college": "1",
+     "leader": false,
+     "role": "1"
+    },
+    {
+     "name": "2",
+     "sid": "202800620008",
+     "college": "d",
+     "leader": false,
+     "role": "4"
+    },
+    {
+     "name": "13",
+     "sid": "200900620008",
+     "college": "45",
      "leader": true,
-     "role": "配音·测试"
-    },
-    {
-     "name": "测试乙",
-     "sid": "202400000002",
-     "college": "测试学院",
-     "leader": false,
-     "role": "剪辑"
-    },
-    {
-     "name": "测试丙",
-     "sid": "202400000003",
-     "college": "测试学院",
-     "leader": false,
-     "role": "配音·测试"
+     "role": "4"
     }
    ],
    "work": {
-    "name": "123",
-    "dubForm": "group",
-    "intro": "456",
-    "createIdea": "789",
-    "durationSec": 110
+    "name": "1",
+    "dubForm": "solo",
+    "intro": "1",
+    "createIdea": "1:",
+    "durationSec": 120
    },
    "mediaStatement": {
     "videoSource": "original",
@@ -53,28 +53,24 @@
     "musicSource": "",
     "aiVoiceDeclared": false,
     "commitment": true,
-    "declaredAt": "2026-12-03T05:11:27.601Z"
+    "declaredAt": "2026-12-06T06:50:44.738Z"
    },
    "video": {
-    "fileName": "1000140805.mp4",
-    "sizeMB": 25.8,
+    "fileName": "1000114716.mp4",
+    "sizeMB": 72.3,
     "chunks": [
-     "inbox/T01/part-001.mp4"
+     "inbox/T01/part-001.mp4",
+     "inbox/T01/part-002.mp4",
+     "inbox/T01/part-003.mp4"
     ],
-    "chunkTotal": 1,
+    "chunkTotal": 3,
     "inboxRepo": "peiyin-inbox",
-    "inboxCommit": "b08999ba6fc91b30dc8423bc70c270fa49f1f279",
-    "status": "ready",
-    "playbackUrl": "https://caohua13.github.io/peiyin-g-media/assets/video/finals/T01.mp4",
-    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-T01/T01-original.mp4",
-    "playbackMB": 85.4,
-    "width": 1280,
-    "height": 720,
-    "builtAt": "2026-12-03T05:13:35.769Z"
+    "inboxCommit": "d632fb3bbc6c6a724c8ec9b0d01bb8f14a9541d8",
+    "status": "pending_assembly"
    },
    "technicalCheck": {
-    "duration": 110,
-    "width": 1280,
+    "duration": 120,
+    "width": 1720,
     "height": 720,
     "passed": true,
     "checks": [
@@ -87,19 +83,19 @@
      {
       "s": "ok",
       "k": "文件大小",
-      "v": "25.8 MB",
+      "v": "72.3 MB",
       "note": ""
      },
      {
       "s": "warn",
       "k": "时长",
-      "v": "1:50",
+      "v": "1:60",
       "note": "不足 3 分钟，按规则扣 5 分"
      },
      {
       "s": "ok",
       "k": "分辨率",
-      "v": "1280×720",
+      "v": "1720×720",
       "note": ""
      }
     ]
