@@ -72,7 +72,7 @@
     "playbackMB": 68.6,
     "width": 1720,
     "height": 720,
-    "builtAt": "2026-12-06T08:38:38.814Z"
+    "builtAt": "2026-12-06T09:06:16.167Z"
    },
    "technicalCheck": {
     "duration": 120,
@@ -716,7 +716,7 @@
     "playbackMB": 67.9,
     "width": 1920,
     "height": 1080,
-    "builtAt": "2026-12-06T08:38:38.814Z"
+    "builtAt": "2026-12-06T09:06:16.167Z"
    },
    "technicalCheck": {
     "duration": 415,
@@ -844,7 +844,7 @@
     "playbackMB": 68.3,
     "width": 1920,
     "height": 1078,
-    "builtAt": "2026-12-06T08:38:38.814Z"
+    "builtAt": "2026-12-06T09:06:16.167Z"
    },
    "technicalCheck": {
     "duration": 268,
@@ -950,7 +950,7 @@
     "playbackMB": 67.8,
     "width": 1280,
     "height": 592,
-    "builtAt": "2026-12-06T08:38:38.814Z"
+    "builtAt": "2026-12-06T09:06:16.167Z"
    },
    "technicalCheck": {
     "duration": 314,
@@ -1068,7 +1068,13 @@
     "chunkTotal": 14,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "69f9519ede7af60f0b28e140c3f8ed7289515738",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media/assets/video/finals/F03.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F03/F03-original.mp4",
+    "playbackMB": 67.4,
+    "width": 1920,
+    "height": 1080,
+    "builtAt": "2026-12-06T09:06:16.167Z"
    },
    "technicalCheck": {
     "duration": 324,
