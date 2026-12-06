@@ -1455,7 +1455,13 @@
     "chunkTotal": 3,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "c200bb5b6460296404f20a4b2e064cfe038343c0",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media-4/assets/video/finals/F17.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F17/F17-original.mp4",
+    "playbackMB": 68.2,
+    "width": 1280,
+    "height": 720,
+    "builtAt": "2026-12-06T14:26:32.538Z"
    },
    "technicalCheck": {
     "duration": 477,
