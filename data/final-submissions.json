@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T13:45:34.428Z",
+ "updatedAt": "2026-12-06T14:21:03.208Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -1383,8 +1383,8 @@
    "track": "G",
    "trackName": "革命主题赛道",
    "prelimScore": 83.71,
-   "submittedAt": "2026-12-06T13:45:34.428Z",
-   "submitCount": 1,
+   "submittedAt": "2026-12-06T14:21:03.208Z",
+   "submitCount": 2,
    "leader": {
     "phone": "18638188235",
     "qq": "3647138926"
@@ -1395,54 +1395,54 @@
      "sid": "202600720090",
      "college": "怀卡托国际商学院",
      "leader": true,
-     "role": "配音 剪辑"
+     "role": "配音多人 引入词 剪辑"
     },
     {
      "name": "高天睿",
      "sid": "202600720293",
      "college": "怀卡托国际商学院",
      "leader": false,
-     "role": "配音 剪辑"
-    },
-    {
-     "name": "齐思然",
-     "sid": "202600830105",
-     "college": "低空科学与工程学院",
-     "leader": false,
-     "role": "配音"
+     "role": "配音多人 剪辑"
     },
     {
      "name": "王梓豪",
      "sid": "202600800167",
      "college": "低空科学与工程学院",
      "leader": false,
-     "role": "配音"
+     "role": "配音多人 引入词"
+    },
+    {
+     "name": "齐思然",
+     "sid": "202600830105",
+     "college": "低空科学与工程学院",
+     "leader": false,
+     "role": "配音多人 （主赵一曼）"
     },
     {
      "name": "黄楚涵",
      "sid": "202600630057",
      "college": "商学院",
      "leader": false,
-     "role": "配音"
+     "role": "配音 串词"
     }
    ],
    "work": {
-    "name": "信仰",
+    "name": "《信仰》",
     "dubForm": "group",
-    "intro": "《信仰》是一部革命主题配音作品，全长约六分钟。以长征引入词开篇，选取建党、赵一曼狱中独白、开国前筹备三个影视片段，配以引入词，串起革命从点燃、坚守到胜利的精神脉络。尾声与序章首尾呼应，以声画相融的方式缅怀先烈、传承信仰。",
-    "createIdea": "作品以\"信仰\"为精神主线，以声音为革命史立传。开篇借用长征引入词破题，以\"一个民族如何重新站起\"的追问，带入历史现场。主体从建党、赵一曼狱中独白、开国前宣告三个情感节点切入，形成\"点燃—坚守—胜利\"的叙事递进。影视片段前设男女对播引入词，先以叙事铺陈情境，是全片记忆点，体现我们当代青年的爱国主义精神。片段配音坚持贴合画面情绪。尾声以\"以声为炬，以心为碑\"收束，回望未能看见黎明的牺牲者，并以\"那脚步，还在响\"与序章首尾呼应，让历史与当下相遇。",
+    "intro": "《信仰》是一部革命主题配音作品，以长征引入词开篇，选取建党、赵一曼狱中独白、开国前准备三个影视片段，配以男女对播引入词，串起革命从点燃、坚守到胜利的精神脉络。尾声与序章首尾呼应，以声画相融的方式缅怀先烈、传承信仰。",
+    "createIdea": "作品以\"信仰\"为精神主线，以声音为革命史立传。开篇借用长征引入词破题，以\"一个民族如何重新站起\"的追问，带入历史现场。从建党、赵一曼狱中独白、开国前三个情感节点切入，让伟大建党精神、伟大抗战精神、以人民为中心的精神内涵在声画之间依次显影，形成\"点燃—坚守—胜利\"的叙事递进。影视片段前设男女对播引入词，是全片记忆点。片段配音坚持贴合画面情绪：角色独白沉入人物内心，旁白克制留白，避免煽情。尾声以\"以声为炬，以心为碑\"收束，回望未能看见黎明的牺牲者，并以\"那脚步，还在响\"与序章首尾呼应，让历史与当下相遇。",
     "durationSec": 477
    },
    "mediaStatement": {
     "videoSource": "mix",
-    "videoSourceOther": "网上找配音影视素材，AI生成开头背景",
+    "videoSourceOther": "影视片段为《中共一大》《赵一曼》《建国大业》，开头结尾素材来自哔哩哔哩，使用codex完成配音与视频画面同步",
     "videoSourceName": "",
     "audioRecording": "self",
     "music": "free",
-    "musicSource": "哔哩哔哩 剪映 QQ音乐",
+    "musicSource": "QQ音乐 剪映",
     "aiVoiceDeclared": false,
     "commitment": true,
-    "declaredAt": "2026-12-06T13:45:34.428Z"
+    "declaredAt": "2026-12-06T14:21:03.208Z"
    },
    "video": {
     "fileName": "革命主题赛道  梁思齐 红音拾光队 《信仰》.mp4",
@@ -1454,14 +1454,8 @@
     ],
     "chunkTotal": 3,
     "inboxRepo": "peiyin-inbox",
-    "inboxCommit": "5685486781b2299125b20c1bd0c227b37c2affc6",
-    "status": "ready",
-    "playbackUrl": "https://caohua13.github.io/peiyin-g-media-4/assets/video/finals/F17.mp4",
-    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F17/F17-original.mp4",
-    "playbackMB": 68.2,
-    "width": 1280,
-    "height": 720,
-    "builtAt": "2026-12-06T13:49:52.436Z"
+    "inboxCommit": "c200bb5b6460296404f20a4b2e064cfe038343c0",
+    "status": "pending_assembly"
    },
    "technicalCheck": {
     "duration": 477,
