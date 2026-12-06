@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T14:21:03.208Z",
+ "updatedAt": "2026-12-06T14:43:49.114Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -1491,6 +1491,112 @@
       "s": "ok",
       "k": "分辨率",
       "v": "1280×720",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "F06": {
+   "finalCode": "F06",
+   "prelimId": "J9",
+   "team": "TFgirls",
+   "track": "J",
+   "trackName": "金融主题赛道",
+   "prelimScore": 88.07,
+   "submittedAt": "2026-12-06T14:43:49.114Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "15965310757",
+    "qq": "3509378356"
+   },
+   "members": [
+    {
+     "name": "宋佳宁",
+     "sid": "202600720026",
+     "college": "怀卡托国际商学院",
+     "leader": true,
+     "role": "配音苏区女记账员+剪辑"
+    },
+    {
+     "name": "王佳妮",
+     "sid": "202600720023",
+     "college": "怀卡托国际商学院",
+     "leader": false,
+     "role": "配音经济学青年学生+剧本编写"
+    },
+    {
+     "name": "于若涵",
+     "sid": "202600720105",
+     "college": "怀卡托国际商学院",
+     "leader": false,
+     "role": "配音当代驻村干部"
+    }
+   ],
+   "work": {
+    "name": "扁担载信，金融为民",
+    "dubForm": "group",
+    "intro": "我们以\"扁担银行\"为起点，编写原创剧本《扁担载信，金融为民》。借苏区女记账员、当代驻村干部、经济学青年学生三代人的跨时空对话，用一本账本串起红色金融从长征到普惠、再到青年接力故事，实现的\"金融为民\"的传承。",
+    "createIdea": "我们的作品以\"扁担银行\"为历史锚点，讲述一个关于\"信用\"的传承故事：先辈守护百姓积蓄，当代干部把服务送到农户家中，青年在课堂上追问\"所学何用\"——三代人共同回答\"金融为谁服务\"，答案——“人民”跨越九十年从未改变。\n结构上采用三声部时空对话，三代人分别代表历史、当下与未来，以历史互问形成传承的因果链。\n声音上以三种声线区分年代；画面上采用纪录片叙事形式，用遮幅、调色、匹配剪辑完成年代跳转。\n创新点在于运用四处时间转场，把抽象的时代跨越变成视觉语言。",
+    "durationSec": 421
+   },
+   "mediaStatement": {
+    "videoSource": "mix",
+    "videoSourceOther": "使用纪录片、网络素材、新闻、影视剧片段",
+    "videoSourceName": "",
+    "audioRecording": "self",
+    "music": "free",
+    "musicSource": "剪映素材库、QQ音乐",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-06T14:43:49.114Z"
+   },
+   "video": {
+    "fileName": "1123.mp4",
+    "sizeMB": 267.6,
+    "chunks": [
+     "inbox/F06/part-001.mp4",
+     "inbox/F06/part-002.mp4",
+     "inbox/F06/part-003.mp4",
+     "inbox/F06/part-004.mp4",
+     "inbox/F06/part-005.mp4",
+     "inbox/F06/part-006.mp4",
+     "inbox/F06/part-007.mp4",
+     "inbox/F06/part-008.mp4",
+     "inbox/F06/part-009.mp4"
+    ],
+    "chunkTotal": 9,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "219250b54f767b9aac96c6d334b87f2df3d78200",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 421,
+    "width": 1920,
+    "height": 960,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "267.6 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "7:01",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1920×960",
       "note": ""
      }
     ]
