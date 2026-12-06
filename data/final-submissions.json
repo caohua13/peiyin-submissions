@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T15:20:08.206Z",
+ "updatedAt": "2026-12-06T05:37:57.503Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -485,6 +485,133 @@
       "s": "ok",
       "k": "分辨率",
       "v": "1920×1080",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "F01": {
+   "finalCode": "F01",
+   "prelimId": "G22",
+   "team": "启明声队",
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "prelimScore": 89.59,
+   "submittedAt": "2026-12-06T05:37:57.503Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "14747066767",
+    "qq": "1018917229"
+   },
+   "members": [
+    {
+     "name": "姚慕瑶",
+     "sid": "202400620067",
+     "college": "空间科学与技术学院",
+     "leader": true,
+     "role": "选题、剪辑、配音结尾"
+    },
+    {
+     "name": "左静怡",
+     "sid": "202400620187",
+     "college": "商学院",
+     "leader": false,
+     "role": "剪辑、组队"
+    },
+    {
+     "name": "周子豪",
+     "sid": "202400830034",
+     "college": "空间科学与技术学院",
+     "leader": false,
+     "role": "配音陈独秀"
+    },
+    {
+     "name": "卢艾依",
+     "sid": "202500810125",
+     "college": "空间科学与技术学院",
+     "leader": false,
+     "role": "剪辑"
+    },
+    {
+     "name": "陈子莹",
+     "sid": "202500830018",
+     "college": "空间科学与技术学院",
+     "leader": false,
+     "role": "文本提取"
+    },
+    {
+     "name": "薄延杰",
+     "sid": "202400620001",
+     "college": "商学院",
+     "leader": false,
+     "role": "剪辑"
+    }
+   ],
+   "work": {
+    "name": "启明声队",
+    "dubForm": "duo",
+    "intro": "作品《百年新声，启明华夏》取材电视剧《觉醒年代》，截取陈独秀创办《新青年》前夕的一场宣讲，由主创重新配音演绎。他呼号：青年如初春，如朝日；救中国，当以科学与人权并重。我们以青春之声致敬先声，让百年前唤醒青年的那声呐喊在今天依然滚烫。新声不老，华夏长明。",
+    "createIdea": "作品名落在新声与回声上。一百多年前，陈独秀用当时最新、最浅白的语言，把科学与人权讲给青年听，那是新声；今天我们用自己的声音再讲一遍，让它成为回声。但回声不是重复，是应答。我们刻意不模仿特型演员，因为模仿会让历史停在一部剧里；我们想让听众觉得，说这话的人就站在此刻。坦白说，我们这代人的迷茫和他的迷茫形式不同，本质相近——都在问同一个问题：什么值得信，凭什么信。先声已远，回声正当其时：每一代人都要用自己的语言，把觉醒重新讲一遍，这就是我们理解的传承。",
+    "durationSec": 299
+   },
+   "mediaStatement": {
+    "videoSource": "film",
+    "videoSourceOther": "",
+    "videoSourceName": "觉醒年代",
+    "audioRecording": "self",
+    "music": "other",
+    "musicSource": "掌声、部分背景音来自原片",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-06T05:37:57.503Z"
+   },
+   "video": {
+    "fileName": "百年新声，启明华夏.mp4",
+    "sizeMB": 264,
+    "chunks": [
+     "inbox/F01/part-001.mp4",
+     "inbox/F01/part-002.mp4",
+     "inbox/F01/part-003.mp4",
+     "inbox/F01/part-004.mp4",
+     "inbox/F01/part-005.mp4",
+     "inbox/F01/part-006.mp4",
+     "inbox/F01/part-007.mp4",
+     "inbox/F01/part-008.mp4",
+     "inbox/F01/part-009.mp4"
+    ],
+    "chunkTotal": 9,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "13c748ba61cf18d2c31c34e52f5bd2af486ac423",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 299,
+    "width": 2346,
+    "height": 1080,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "264.0 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "4:59",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "2346×1080",
       "note": ""
      }
     ]
