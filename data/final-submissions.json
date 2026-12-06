@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T08:21:03.266Z",
+ "updatedAt": "2026-12-06T08:49:27.693Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -981,6 +981,124 @@
       "k": "分辨率",
       "v": "1280×592",
       "note": "低于 720p，画质可能受影响"
+     }
+    ]
+   }
+  },
+  "F03": {
+   "finalCode": "F03",
+   "prelimId": "G23",
+   "team": "请输入文本队",
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "prelimScore": 89.43,
+   "submittedAt": "2026-12-06T08:49:27.693Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "15588492807",
+    "qq": "2598125333"
+   },
+   "members": [
+    {
+     "name": "孙澳",
+     "sid": "202500800434",
+     "college": "低空科学与工程学院",
+     "leader": true,
+     "role": "配音"
+    },
+    {
+     "name": "李润田",
+     "sid": "202500800223",
+     "college": "低空科学与工程学院",
+     "leader": false,
+     "role": "剪辑"
+    },
+    {
+     "name": "吴瑾",
+     "sid": "202500800551",
+     "college": "低空科学与工程学院",
+     "leader": false,
+     "role": "剪辑"
+    },
+    {
+     "name": "李星",
+     "sid": "202500800236",
+     "college": "低空科学与工程学院",
+     "leader": false,
+     "role": "剪辑"
+    }
+   ],
+   "work": {
+    "name": "许涤新——一个经济学家以笔为刃的一生",
+    "dubForm": "solo",
+    "intro": "作品讲述马克思主义经济学家许涤新的一生：从揭阳少年、苏州监狱的囚徒，到重庆《新华日报》的经济笔杆、香港《经济导报》的创办人，再到新中国工商改造的亲历者与《广义政治经济学》的作者。全片以第二人称“你”贯穿，把一个人的八十二年，写成一代知识分子替国家记账、以笔为刃的历史。",
+    "createIdea": "选这个人物，是因为许涤新长期被“经济学家”四个字盖住，而他首先是革命者。全片用第二人称“你”，让听众站进他的身体里，把国耻、牢狱、物价、账本变成可感的处境，而不是一串年表。\n \n角色分配上，全片为单人独配：叙述者保持克制的中低音，既是旁白也是追问；进入引语时靠气声和停顿切换——狱中独白压低、放慢，重庆赶稿一段提速、加重，晚年回忆转为平缓。配音处理上，刻意避开“朗诵腔”：句尾不收得太圆，关键句（“牢房关得住人，关不住思想”“文章比命重”）留半拍静默再落；数字、书名读实不拖腔，让史实站住，情绪退后半步。",
+    "durationSec": 324
+   },
+   "mediaStatement": {
+    "videoSource": "mix",
+    "videoSourceOther": "觉醒年代/建国大业影视作品原片段+AI 生成图片/网络素材人物图片",
+    "videoSourceName": "觉醒年代",
+    "audioRecording": "self",
+    "music": "free",
+    "musicSource": "Theme of The Age of awakening/Last reunion",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-06T08:49:27.693Z"
+   },
+   "video": {
+    "fileName": "许涤新——一个经济学家以笔为刃的一生.mp4",
+    "sizeMB": 440.1,
+    "chunks": [
+     "inbox/F03/part-001.mp4",
+     "inbox/F03/part-002.mp4",
+     "inbox/F03/part-003.mp4",
+     "inbox/F03/part-004.mp4",
+     "inbox/F03/part-005.mp4",
+     "inbox/F03/part-006.mp4",
+     "inbox/F03/part-007.mp4",
+     "inbox/F03/part-008.mp4",
+     "inbox/F03/part-009.mp4",
+     "inbox/F03/part-010.mp4",
+     "inbox/F03/part-011.mp4",
+     "inbox/F03/part-012.mp4",
+     "inbox/F03/part-013.mp4",
+     "inbox/F03/part-014.mp4"
+    ],
+    "chunkTotal": 14,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "69f9519ede7af60f0b28e140c3f8ed7289515738",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 324,
+    "width": 1920,
+    "height": 1080,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "440.1 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "5:24",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1920×1080",
+      "note": ""
      }
     ]
    }
