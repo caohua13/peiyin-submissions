@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T06:50:44.738Z",
+ "updatedAt": "2026-12-06T06:59:44.078Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -620,6 +620,126 @@
       "s": "ok",
       "k": "分辨率",
       "v": "2346×1080",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "F18": {
+   "finalCode": "F18",
+   "prelimId": "G31",
+   "team": "青声不息队",
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "prelimScore": 82.93,
+   "submittedAt": "2026-12-06T06:59:44.078Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "18839372287",
+    "qq": "2857799459"
+   },
+   "members": [
+    {
+     "name": "陈佳",
+     "sid": "202400620062",
+     "college": "商学院",
+     "leader": true,
+     "role": "配音·赵宜芳 + 剪辑"
+    },
+    {
+     "name": "刘心睿",
+     "sid": "202400820039",
+     "college": "数学与统计学院",
+     "leader": false,
+     "role": "配音·林毓秀"
+    },
+    {
+     "name": "杨佳慧",
+     "sid": "202400620021",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音·金婉仪（独白）"
+    },
+    {
+     "name": "翟若冰",
+     "sid": "202400620148",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音·金婉仪"
+    },
+    {
+     "name": "王贺诚",
+     "sid": "202600820206",
+     "college": "数学与统计学院",
+     "leader": false,
+     "role": "配音·苏柳昌 + 剪辑"
+    },
+    {
+     "name": "俞浩然",
+     "sid": "202500600085",
+     "college": "东北亚学院",
+     "leader": false,
+     "role": "配音·金承宗"
+    }
+   ],
+   "work": {
+    "name": "南京照相馆｜一纸留影念金陵",
+    "dubForm": "group",
+    "intro": "该配音片段讲述南京大屠杀战乱之中，一家人来到照相馆拍下全家福，这是他们最后的团圆。快门定格片刻温情，战火却近在咫尺，相聚转瞬就要消散。它以一张小小的相片，记录乱世里普通家庭的悲欢，借短暂的阖家影像反衬时代的残酷，诉说苦难中人们对家的眷恋，也传递对和平安宁的深切期盼。",
+    "createIdea": "《南京照相馆》这部电影去年在电影院看的时候，我就为电影里呈现的血腥残暴的历史和日军犯下的滔滔罪行感到悲痛与唏嘘。但当时让我最感动的，是赵宜芳和金婉仪在出发的前夕，和家人朋友在照相馆地窖里离别拍照的场景。这次配音作品的完成，给了我们一次更加深刻地品味影片、理解人物、感受历史以及提升民族自豪感的宝贵机会。原来真正自己创造出东西的时候，是会真的感受到和电影人物的共鸣，感觉和那段历史下陷落的南京城和持守“寸土不让”信念的坚定的中国人民，跨越时空心贴着心。后半部分配合着电影片尾曲加上了金婉仪的独白，觉得从孩童的视角出发，可以把当时人民悲惨的境遇、对当时状况的不安，对走出地窖外生活的未知更真实地传达出来。",
+    "durationSec": 415
+   },
+   "mediaStatement": {
+    "videoSource": "film",
+    "videoSourceOther": "",
+    "videoSourceName": "配音片段选自电影《南京照相馆》",
+    "audioRecording": "self",
+    "music": "free",
+    "musicSource": "《南京照相馆》片尾曲——《永远的微笑》",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-06T06:59:44.078Z"
+   },
+   "video": {
+    "fileName": "14a4cb4ce99bc6d6f5a40ba76b20b9aa.mp4",
+    "sizeMB": 54.3,
+    "chunks": [
+     "inbox/F18/part-001.mp4",
+     "inbox/F18/part-002.mp4"
+    ],
+    "chunkTotal": 2,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "f36a0f4b631118c95b90841006ca7c3baea40568",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 415,
+    "width": 1920,
+    "height": 1080,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "54.3 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "6:55",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1920×1080",
       "note": ""
      }
     ]
