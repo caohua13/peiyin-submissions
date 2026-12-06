@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T14:43:49.114Z",
+ "updatedAt": "2026-12-06T19:05:10.356Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -1604,6 +1604,106 @@
       "k": "分辨率",
       "v": "1920×960",
       "note": ""
+     }
+    ]
+   }
+  },
+  "F11": {
+   "finalCode": "F11",
+   "prelimId": "G27",
+   "team": "一炬三声",
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "prelimScore": 85.57,
+   "submittedAt": "2026-12-06T19:05:10.356Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "15065329828",
+    "qq": "3602646313"
+   },
+   "members": [
+    {
+     "name": "金一冉",
+     "sid": "202600720008",
+     "college": "山东大学怀卡托国际商学院",
+     "leader": true,
+     "role": "配音 剪辑"
+    },
+    {
+     "name": "陈禹含",
+     "sid": "202600720054",
+     "college": "山东大学怀卡托国际商学院",
+     "leader": false,
+     "role": "配音 剪辑"
+    },
+    {
+     "name": "苗钧童",
+     "sid": "202600720037",
+     "college": "山东大学怀卡托国际商学院",
+     "leader": false,
+     "role": "配音"
+    }
+   ],
+   "work": {
+    "name": "《薪声》",
+    "dubForm": "group",
+    "intro": "本配音作品为红色主题，分为三个篇章：男性革命者以坚毅之声，诉说救国担当；女性革命者温柔而坚定，展现巾帼力量；青年之声呐喊理想，接续信仰。最后回望当下，过渡到新时代。我们以声音回望峥嵘岁月，致敬每一位为家国奋斗的先辈，传承红色火种，彰显当代青年的初心与使命。",
+    "createIdea": "本次配音选取刑场、战火这类极具张力的片段。在生死关头，更能看见革命者真实的内心：男性革命者的勇敢，不是无所畏惧，而是心怀恐惧依旧选择向前；女性革命者强忍泪水坚守信仰，柔韧的力量同样动人。革命从来不是遥远抽象的历史，而是无数普通人在关键时刻做出的抉择，这份火种，由先辈传递到青年，延续至新时代。\n \n我们依据声音气质分配角色：低沉厚重的声线演绎男性革命者，温润有韧劲的声线塑造女性革命者，清澈干净的声线代表青年。音频设计上，历史部分加入留声机质感、轻微底噪，营造年代氛围；新时代部分切换成干净通透的人声。通过听觉上的反差，完成从历史到当下的过渡，让红色精神的传承，能够被听众真切听见。",
+    "durationSec": 264
+   },
+   "mediaStatement": {
+    "videoSource": "mix",
+    "videoSourceOther": "影视剧加网络图片素材加自己制作",
+    "videoSourceName": "",
+    "audioRecording": "partial",
+    "music": "free",
+    "musicSource": "网易云音乐",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-06T19:05:10.356Z"
+   },
+   "video": {
+    "fileName": "trim.2C171536-DFA2-4E26-989F-957B7254DE61.MOV",
+    "sizeMB": 80.7,
+    "chunks": [
+     "inbox/F11/part-001.mov",
+     "inbox/F11/part-002.mov",
+     "inbox/F11/part-003.mov"
+    ],
+    "chunkTotal": 3,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "f5dde50783407455fe63aef5d16dd8266317ee85",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 264,
+    "width": 1280,
+    "height": 692,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MOV",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "80.7 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "4:24",
+      "note": ""
+     },
+     {
+      "s": "warn",
+      "k": "分辨率",
+      "v": "1280×692",
+      "note": "低于 720p，画质可能受影响"
      }
     ]
    }
