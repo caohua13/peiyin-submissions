@@ -2071,7 +2071,7 @@
     "playbackMB": 68.1,
     "width": 2580,
     "height": 1080,
-    "builtAt": "2026-12-07T03:42:27.737Z"
+    "builtAt": "2026-12-07T04:47:55.007Z"
    },
    "technicalCheck": {
     "duration": 477,
@@ -2182,7 +2182,7 @@
     "playbackMB": 68,
     "width": 1920,
     "height": 872,
-    "builtAt": "2026-12-07T03:42:27.737Z"
+    "builtAt": "2026-12-07T04:47:55.007Z"
    },
    "technicalCheck": {
     "duration": 479,
@@ -2236,7 +2236,7 @@
     "playbackMB": 68.7,
     "width": 1920,
     "height": 1080,
-    "builtAt": "2026-12-07T03:50:43.417Z",
+    "builtAt": "2026-12-07T04:47:55.007Z",
     "fileName": "F14.mp4",
     "repaired": true,
     "repairNote": "提交记录写入时冲突丢失，依据已完成的转码成片补录"
@@ -2314,7 +2314,7 @@
    },
    "video": {
     "fileName": "百年金融三部曲_成片.mp4",
-    "status": "pending_assembly",
+    "status": "ready",
     "sourceNote": "队伍提交表已收到，成片由管理员代传",
     "sizeMB": 113.4,
     "chunkTotal": 4,
@@ -2325,7 +2325,13 @@
      "inbox/F09/part-002.mp4",
      "inbox/F09/part-003.mp4",
      "inbox/F09/part-004.mp4"
-    ]
+    ],
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media-2/assets/video/finals/F09.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F09/F09-original.mp4",
+    "playbackMB": 68.1,
+    "width": 1920,
+    "height": 1080,
+    "builtAt": "2026-12-07T04:47:55.007Z"
    },
    "technicalCheck": {
     "note": "管理员代传，转码完成后自动补全规格"
