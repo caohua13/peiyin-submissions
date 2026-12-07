@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T19:05:10.356Z",
+ "updatedAt": "2026-12-07T00:43:17.961Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -1710,6 +1710,125 @@
       "k": "分辨率",
       "v": "1280×692",
       "note": "低于 720p，画质可能受影响"
+     }
+    ]
+   }
+  },
+  "F05": {
+   "finalCode": "F05",
+   "prelimId": "G20",
+   "team": "从容应队",
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "prelimScore": 88.29,
+   "submittedAt": "2026-12-07T00:43:17.961Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "15909532798",
+    "qq": "3200864462"
+   },
+   "members": [
+    {
+     "name": "王灵慧",
+     "sid": "202500630095",
+     "college": "文化传播学院",
+     "leader": true,
+     "role": "配音沈近真"
+    },
+    {
+     "name": "曹源",
+     "sid": "202500610004",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": "剪辑"
+    },
+    {
+     "name": "庞惠珂",
+     "sid": "202400810095",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": "素材收集"
+    },
+    {
+     "name": "王骄阳",
+     "sid": "202400600025",
+     "college": "文化传播学院",
+     "leader": false,
+     "role": "素材收集"
+    },
+    {
+     "name": "杨展妍",
+     "sid": "202500800616",
+     "college": "低空科学与工程学院",
+     "leader": false,
+     "role": "场地协调"
+    }
+   ],
+   "work": {
+    "name": "追风者",
+    "dubForm": "solo",
+    "intro": "本片段选自《追风者》，包含沈近真与沈图南信仰对峙、以及她向魏若来讲述入党初心的两段台词。在风雨飘摇的年代里，她坦然亮明身份，诉说自己在德国求学时加入共产党的经历，以一腔赤诚诉说革命理想，期盼祖国摆脱屈辱、百姓得以安宁。配音意在传递革命先辈坚定无畏的信仰力量，致敬黑暗中追光前行的革命者。",
+    "createIdea": "选择《追风者》沈近真的片段，是因为这段台词兼具两种极具冲击力的情绪：一边是直面拷问、生死一线的激烈对峙，一边是温柔厚重、娓娓道来的初心独白，人物的信仰不是喊出来的口号，而是藏在平静诉说里的坚定，很适合配音表达。\n本次为单人配音创作，由我一人演绎沈近真全部台词，片段里男性角色保留原声。剪辑上采用穿插式结构，将激烈的对峙片段嵌入平缓的初心自述之中，用情绪的反差来塑造人物：从从容讲起入党经历、救国理想，到骤然面对信仰质问时的坦然爆发，一静一动相互对照，更能体现沈近真外表沉静、内心滚烫，哪怕身处险境也不改信仰的人物特质，让听众感受到革命青年在黑暗里的赤诚与勇气。",
+    "durationSec": 272
+   },
+   "mediaStatement": {
+    "videoSource": "film",
+    "videoSourceOther": "",
+    "videoSourceName": "追风者",
+    "audioRecording": "partial",
+    "music": "film",
+    "musicSource": "原片消除人声",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-07T00:43:17.961Z"
+   },
+   "video": {
+    "fileName": "mmexport1796547132121.mp4",
+    "sizeMB": 235.1,
+    "chunks": [
+     "inbox/F05/part-001.mp4",
+     "inbox/F05/part-002.mp4",
+     "inbox/F05/part-003.mp4",
+     "inbox/F05/part-004.mp4",
+     "inbox/F05/part-005.mp4",
+     "inbox/F05/part-006.mp4",
+     "inbox/F05/part-007.mp4",
+     "inbox/F05/part-008.mp4"
+    ],
+    "chunkTotal": 8,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "2e52883d897507367bbc8bab886dc3789db93e79",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 272,
+    "width": 1922,
+    "height": 1080,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "235.1 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "4:32",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1922×1080",
+      "note": ""
      }
     ]
    }
