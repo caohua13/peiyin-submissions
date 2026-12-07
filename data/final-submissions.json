@@ -2065,7 +2065,13 @@
     "chunkTotal": 21,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "23d1b6467114e3595a2829f9b918fc7e1fc951b1",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media/assets/video/finals/F04.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F04/F04-original.mp4",
+    "playbackMB": 68.1,
+    "width": 2580,
+    "height": 1080,
+    "builtAt": "2026-12-07T03:27:35.095Z"
    },
    "technicalCheck": {
     "duration": 477,
