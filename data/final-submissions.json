@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T04:07:26.294Z",
+ "updatedAt": "2026-12-07T09:32:14.648Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -2223,12 +2223,48 @@
    "submitCount": 1,
    "submittedAt": "2026-12-07T02:05:50Z",
    "work": {
-    "name": "（作品名待队伍补填）",
-    "intro": "",
-    "createIdea": "",
-    "dubForm": ""
+    "name": "《算盘虽停，账本鲜红》",
+    "intro": "以烈士家书与\"账本\"为叙事线索，讲述革命先辈舍身投身红色金融建设，开展对敌经济斗争，以生命守护边区金融档案的感人故事。运用跨时空对话结合声画演绎，将个人信义与家国大义融为一体，再现先辈手握千金却一身清贫的崇高品格。回望烽火岁月，传承红色金融精神，实现革命先辈与当代的精神接力。",
+    "createIdea": "团队立足\"公私两本账\"的独特叙事角度，挖掘红色金融先辈鲜为人知的史实，以个人家书的温情视角映照宏大的革命历程。作品希望展现革命先辈重信守诺、大公无私的人格力量，阐释金融为民的精神内核，让观众感悟红色金融的初心使命。\n\n角色设置烈士遗孀、革命先辈两位演绎者。配音分层设计：遗孀声线质朴内敛，情绪中交织丧亲的悲痛与对丈夫的骄傲；先辈顺着人生境遇变化，分别演绎青年的果敢坚定、中年战斗时的悲壮，形成完整情绪弧光。\n\n本视频由团队自主制作AIGC影像，把配音、环境音效和画面做精准剪辑适配。以家书、账本串联全片，构建跨越时空的叙事，叙事节奏层层递进，实现思想内涵与视听表现力的统一。",
+    "dubForm": "duo"
    },
-   "members": [],
+   "members": [
+    {
+     "name": "潘蕊玲",
+     "sid": "202500620255",
+     "college": "商学院",
+     "leader": true,
+     "role": "总导演、编剧"
+    },
+    {
+     "name": "张翰钦",
+     "sid": "202500620405",
+     "college": "商学院",
+     "leader": false,
+     "role": "剪辑"
+    },
+    {
+     "name": "张航",
+     "sid": "202500620406",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音·高捷成"
+    },
+    {
+     "name": "严培玉",
+     "sid": "202600620119",
+     "college": "商学院",
+     "leader": false,
+     "role": "剪辑"
+    },
+    {
+     "name": "牛雨涵",
+     "sid": "202600630009",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音·高蔡宝"
+    }
+   ],
    "video": {
     "status": "ready",
     "playbackUrl": "https://caohua13.github.io/peiyin-g-media-3/assets/video/finals/F14.mp4",
@@ -2240,7 +2276,25 @@
     "fileName": "F14.mp4",
     "repaired": true,
     "repairNote": "提交记录写入时冲突丢失，依据已完成的转码成片补录"
-   }
+   },
+   "leader": {
+    "name": "潘蕊玲",
+    "phone": "15208558166",
+    "qq": "2962433923"
+   },
+   "mediaStatement": {
+    "videoSource": "ai",
+    "videoSourceName": "AI 生成画面（图生视频 / 文生视频等）",
+    "aiTools": "即梦，Codex，deepseek harness结合使用",
+    "audioRecording": "self",
+    "music": "public",
+    "musicSource": "配乐：剪映音乐库 音效：剪映音乐库，即梦生成音效",
+    "commitment": true,
+    "note": "视频画面主要来源为 AI 生成画面（队伍已如实声明），非影视片段、非网络素材"
+   },
+   "repaired": false,
+   "repairNote": "提交记录曾因写入冲突丢失，已由管理员依据队长提供的提交截图与原文补全",
+   "infoRestoredAt": "2026-12-07T09:32:14.646Z"
   },
   "F09": {
    "finalCode": "F09",
