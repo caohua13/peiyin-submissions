@@ -1920,7 +1920,13 @@
     "chunkTotal": 12,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "f7687e3d0cccfcecfd2fd53d449536248798c514",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media-4/assets/video/finals/F16.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F16/F16-original.mp4",
+    "playbackMB": 68.2,
+    "width": 1920,
+    "height": 1080,
+    "builtAt": "2026-12-07T02:10:59.016Z"
    },
    "technicalCheck": {
     "duration": 238,
