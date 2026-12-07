@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T00:43:17.961Z",
+ "updatedAt": "2026-12-07T01:31:36.275Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -1834,6 +1834,122 @@
       "s": "ok",
       "k": "分辨率",
       "v": "1922×1080",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "F16": {
+   "finalCode": "F16",
+   "prelimId": "G24",
+   "team": "星火叙声队",
+   "track": "G",
+   "trackName": "革命主题赛道",
+   "prelimScore": 83.79,
+   "submittedAt": "2026-12-07T01:31:36.275Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "13987542530",
+    "qq": "3123479818"
+   },
+   "members": [
+    {
+     "name": "陈一葶",
+     "sid": "202300630116",
+     "college": "商学院",
+     "leader": true,
+     "role": "组织策划，配音员1"
+    },
+    {
+     "name": "于新娟",
+     "sid": "202400620277",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音员2"
+    },
+    {
+     "name": "于泽泽",
+     "sid": "202500620393",
+     "college": "商学院",
+     "leader": false,
+     "role": "配音员3"
+    },
+    {
+     "name": "尚英杰",
+     "sid": "202500620267",
+     "college": "低空科学与工程学院",
+     "leader": false,
+     "role": "剪辑"
+    }
+   ],
+   "work": {
+    "name": "百年回响",
+    "dubForm": "group",
+    "intro": "本配音作品以《觉醒年代》中普通民众、青年学生、底层劳动者等群体的发声片段为核心，通过声音演绎再现百年前底层大众的呐喊与诉求，还原那个时代最真实的民间声音，让“救亡图存”的宏大叙事落地为普通人的悲欢与抗争，传递“历史由人民书写”的核心内涵。",
+    "createIdea": "1. 视角下沉：跳出领袖人物的主线叙事，聚焦街头演讲、学生游行、市井对话等群众发声场景，突出“每一个普通人都是觉醒的参与者”。\n2. 声音设计：区分不同群体的声线特质——青年学生的激昂、底层民众的悲愤、市井百姓的迷茫，搭配嘈杂的时代背景音，增强真实感。\n3. 情感传递：重点打磨台词的烟火气与力量感，将“个人命运与国家命运绑定”的厚重感融入每一句配音，实现“以民声见时代，以觉醒见初心”的创作目标。",
+    "durationSec": 238
+   },
+   "mediaStatement": {
+    "videoSource": "mix",
+    "videoSourceOther": "筛选了网络素材拼接，修改，合并",
+    "videoSourceName": "",
+    "audioRecording": "self",
+    "music": "free",
+    "musicSource": "使用音乐作为背景",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-07T01:31:36.275Z"
+   },
+   "video": {
+    "fileName": "百年回响.MP4",
+    "sizeMB": 352.3,
+    "chunks": [
+     "inbox/F16/part-001.mp4",
+     "inbox/F16/part-002.mp4",
+     "inbox/F16/part-003.mp4",
+     "inbox/F16/part-004.mp4",
+     "inbox/F16/part-005.mp4",
+     "inbox/F16/part-006.mp4",
+     "inbox/F16/part-007.mp4",
+     "inbox/F16/part-008.mp4",
+     "inbox/F16/part-009.mp4",
+     "inbox/F16/part-010.mp4",
+     "inbox/F16/part-011.mp4",
+     "inbox/F16/part-012.mp4"
+    ],
+    "chunkTotal": 12,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "f7687e3d0cccfcecfd2fd53d449536248798c514",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 238,
+    "width": 1920,
+    "height": 1080,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "352.3 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "3:58",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1920×1080",
       "note": ""
      }
     ]
