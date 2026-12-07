@@ -1798,7 +1798,13 @@
     "chunkTotal": 8,
     "inboxRepo": "peiyin-inbox",
     "inboxCommit": "2e52883d897507367bbc8bab886dc3789db93e79",
-    "status": "pending_assembly"
+    "status": "ready",
+    "playbackUrl": "https://caohua13.github.io/peiyin-g-media/assets/video/finals/F05.mp4",
+    "originalUrl": "https://github.com/caohua13/peiyin-inbox/releases/download/raw-F05/F05-original.mp4",
+    "playbackMB": 68.3,
+    "width": 1922,
+    "height": 1080,
+    "builtAt": "2026-12-07T00:51:15.227Z"
    },
    "technicalCheck": {
     "duration": 272,
