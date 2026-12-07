@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>提交内容找回 · 声映红途</title>
+<style>
+  :root { --red:#c8102e; --ink:#1b1f24; --gray:#6b7280; --line:#e5e7eb; --bg:#f7f8fa; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  .sub { color: var(--gray); font-size: 14px; margin-bottom: 22px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; margin-bottom:16px; }
+  .row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .btn { border:0; border-radius:9px; padding:10px 18px; font-size:15px; cursor:pointer;
+         background:var(--red); color:#fff; font-weight:600; }
+  .btn.ghost { background:#fff; color:var(--ink); border:1px solid var(--line); }
+  .btn:active { transform:translateY(1px); }
+  dl { margin:0; }
+  dt { font-size:13px; color:var(--gray); margin-top:12px; }
+  dd { margin:3px 0 0; white-space:pre-wrap; word-break:break-word;
+       background:#fbfbfc; border:1px solid var(--line); border-radius:8px; padding:9px 11px; font-size:15px; }
+  dd.empty { color:#b0b5bd; font-style:italic; }
+  textarea { width:100%; min-height:220px; font:13px/1.6 ui-monospace,Consolas,monospace;
+             border:1px solid var(--line); border-radius:10px; padding:12px; background:#fbfbfc; }
+  .tip { font-size:13.5px; color:#8a4b00; background:#fff7e6; border:1px solid #ffe1a8;
+         border-radius:10px; padding:12px 14px; }
+  .ok { color:#0a7d34; font-weight:600; }
+  .bad { color:#c8102e; font-weight:600; }
+  ol { padding-left: 22px; }
+  li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>提交内容找回</h1>
+  <div class="sub">这一页只读取你浏览器里保存的表单内容，不上传、不修改任何东西。</div>
+
+  <div class="tip">
+    <b>请用当初提交时的同一台电脑、同一个浏览器打开本页。</b>
+    如果你换过设备、用了无痕窗口，或者清理过浏览器数据，这里就读不到了。
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <button class="btn" id="copy">复制全部内容</button>
+      <button class="btn ghost" id="download">下载为文件</button>
+      <span id="state" style="font-size:14px;color:#6b7280"></span>
+    </div>
+  </div>
+
+  <div class="card" id="fields-card" style="display:none">
+    <div style="font-weight:600;margin-bottom:6px">读到的内容</div>
+    <dl id="fields"></dl>
+  </div>
+
+  <div class="card">
+    <div style="font-weight:600;margin-bottom:6px">原始数据（可以直接复制发给负责人）</div>
+    <textarea id="out" readonly placeholder="没有读到内容"></textarea>
+  </div>
+
+  <div class="card" style="display:none" id="help-card">
+    <div style="font-weight:600;margin-bottom:8px">没读到内容怎么办</div>
+    <ol>
+      <li>确认用的是当初提交的那台电脑、那个浏览器。</li>
+      <li>如果当时用了无痕 / 隐私窗口，关掉后数据不会保留，只能手动重填。</li>
+      <li>可以换一个浏览器再打开本页试试（Chrome、Edge、Firefox 各试一次）。</li>
+      <li>还是没有的话，请联系负责人，按下面的格式把内容重新发一遍：</li>
+    </ol>
+    <div style="font-size:14px;color:#6b7280;margin-top:8px">
+      作品名称 / 配音形式 / 作品简介 / 创作思路 / 视频来源 / 人声录制方式 / 配乐情况 / 成员名单（姓名、学号、学院、分工）
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var PREFIX = 'finals.draft.v1.';
+  var LABELS = {
+    workName: '作品名称',
+    dubForm: '配音形式',
+    intro: '作品简介',
+    createIdea: '创作思路',
+    videoSource: '视频来源',
+    videoSourceOther: '视频来源（其他说明）',
+    videoSourceName: '视频来源（具体出处）',
+    audioRecording: '音频录制方式',
+    music: '配乐 / 音效',
+    musicSource: '配乐来源',
+    commitment: '原创声明',
+    leaderPhone: '队长手机',
+    leaderQQ: '队长 QQ'
+  };
+  var DUB = { solo: '单人独配', duo: '双人对配', group: '三人以上群配' };
+  var VSRC = {
+    self: '全部为队员本人拍摄 / 制作',
+    movie: '影视剧片段',
+    news: '新闻 / 纪录片素材',
+    mix: '多种来源混合'
+  };
+  var AUD = { self: '全部由队员本人录制', partly: '部分本人录制', other: '其他' };
+  var MUS = { none: '未使用', public: '网络公开素材', original: '原创', other: '其他' };
+
+  var out = document.getElementById('out');
+  var stateEl = document.getElementById('state');
+
+  function collectDrafts() {
+    var found = [];
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (!k || k.indexOf(PREFIX) !== 0) continue;
+        var raw = localStorage.getItem(k);
+        var data = null;
+        try { data = JSON.parse(raw); } catch (e) { data = null; }
+        found.push({ key: k, code: k.slice(PREFIX.length), data: data, raw: raw });
+      }
+    } catch (e) { }
+    return found;
+  }
+
+  function fmt(key, v, data) {
+    if (v === '' || v === null || v === undefined) return '';
+    if (key === 'dubForm') return DUB[v] || v;
+    if (key === 'videoSource') return VSRC[v] || v;
+    if (key === 'audioRecording') return AUD[v] || v;
+    if (key === 'music') return MUS[v] || v;
+    if (key === 'commitment') return v ? '已勾选' : '未勾选';
+    return String(v);
+  }
+
+  var drafts = collectDrafts();
+
+  if (!drafts.length) {
+    stateEl.innerHTML = '<span class="bad">没有读到保存的表单内容</span>';
+    document.getElementById('help-card').style.display = 'block';
+    document.getElementById('copy').disabled = true;
+    document.getElementById('download').disabled = true;
+    out.placeholder = '这个浏览器里没有找到提交草稿。';
+    return;
+  }
+
+  /* 优先展示有实际内容的草稿 */
+  drafts.sort(function (a, b) {
+    var la = a.data ? JSON.stringify(a.data).length : 0;
+    var lb = b.data ? JSON.stringify(b.data).length : 0;
+    return lb - la;
+  });
+  var main = drafts[0];
+
+  var meaningful = main.data && (String(main.data.workName || '').trim() || String(main.data.intro || '').trim() ||
+    String(main.data.createIdea || '').trim() || (main.data.members || []).filter(function (m) { return m && m.name; }).length);
+
+  if (!meaningful) {
+    stateEl.innerHTML = '<span class="bad">读到了草稿，但内容是空的</span>（' + main.code + '）';
+    document.getElementById('help-card').style.display = 'block';
+  } else {
+    stateEl.innerHTML = '<span class="ok">已读到 ' + main.code + ' 的填写内容</span>';
+  }
+
+  /* 字段视图 */
+  var dl = document.getElementById('fields');
+  var d = main.data || {};
+  Object.keys(LABELS).forEach(function (k) {
+    var val = fmt(k, d[k], d);
+    var dt = document.createElement('dt');
+    dt.textContent = LABELS[k];
+    var dd = document.createElement('dd');
+    if (val) dd.textContent = val;
+    else { dd.textContent = '（未填）'; dd.className = 'empty'; }
+    dl.appendChild(dt);
+    dl.appendChild(dd);
+  });
+  if (Array.isArray(d.members) && d.members.length) {
+    var dt2 = document.createElement('dt');
+    dt2.textContent = '成员名单';
+    dl.appendChild(dt2);
+    d.members.forEach(function (m, i) {
+      var dd2 = document.createElement('dd');
+      dd2.textContent = (i + 1) + '. ' + (m.name || '—') + ' · ' + (m.sid || '—') + ' · ' +
+        (m.college || '—') + ' · ' + (m.role || '—') + (m.leader ? ' · 队长' : '');
+      dl.appendChild(dd2);
+    });
+  }
+  document.getElementById('fields-card').style.display = 'block';
+
+  /* 纯文本，方便直接发微信 */
+  var lines = [];
+  lines.push('队伍编号：' + main.code);
+  lines.push('队伍名称：' + (main.data && main.data.teamName || ''));
+  Object.keys(LABELS).forEach(function (k) {
+    var val = fmt(k, d[k], d);
+    if (val) lines.push(LABELS[k] + '：' + val);
+  });
+  if (Array.isArray(d.members) && d.members.length) {
+    lines.push('成员名单：');
+    d.members.forEach(function (m, i) {
+      lines.push('  ' + (i + 1) + '. ' + (m.name || '—') + ' / ' + (m.sid || '—') + ' / ' +
+        (m.college || '—') + ' / ' + (m.role || '—') + (m.leader ? ' / 队长' : ''));
+    });
+  }
+  var text = lines.join('\n');
+  out.value = text;
+
+  document.getElementById('copy').addEventListener('click', function () {
+    out.select();
+    out.setSelectionRange(0, out.value.length);
+    var done = false;
+    try { done = document.execCommand('copy'); } catch (e) { }
+    if (!done && navigator.clipboard) {
+      navigator.clipboard.writeText(out.value).then(function () { flash('已复制'); }, function () { flash('请手动全选复制'); });
+    } else flash(done ? '已复制' : '请手动全选复制');
+  });
+
+  document.getElementById('download').addEventListener('click', function () {
+    var blob = new Blob([JSON.stringify(drafts.map(function (x) {
+      return { code: x.code, data: x.data };
+    }), null, 2)], { type: 'application/json' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = (main.code || 'draft') + '-提交内容.json';
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+  });
+
+  function flash(msg) {
+    var old = stateEl.innerHTML;
+    stateEl.textContent = msg;
+    setTimeout(function () { stateEl.innerHTML = old; }, 1600);
+  }
+})();
+</script>
+</body>
+</html>
