@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T03:16:52.741Z",
+ "updatedAt": "2026-12-07T03:23:12.782Z",
  "items": {
   "T01": {
    "finalCode": "T01",
@@ -2095,6 +2095,111 @@
       "s": "ok",
       "k": "分辨率",
       "v": "2580×1080",
+      "note": ""
+     }
+    ]
+   }
+  },
+  "F02": {
+   "finalCode": "F02",
+   "prelimId": "Xx03",
+   "team": "FORTUNE队",
+   "track": "X",
+   "trackName": "新时代主题赛道",
+   "prelimScore": 89.57,
+   "submittedAt": "2026-12-07T03:23:12.782Z",
+   "submitCount": 1,
+   "leader": {
+    "phone": "15587393167",
+    "qq": "1598102830"
+   },
+   "members": [
+    {
+     "name": "徐艺菲",
+     "sid": "202400620502",
+     "college": "商学院",
+     "leader": true,
+     "role": "剪辑/配音张桂梅"
+    },
+    {
+     "name": "孙雯",
+     "sid": "202400620518",
+     "college": "商学院",
+     "leader": false,
+     "role": "剪辑/配音谷雨"
+    },
+    {
+     "name": "张毓洋",
+     "sid": "202400620407",
+     "college": "商学院",
+     "leader": false,
+     "role": "编剧/配音同事"
+    }
+   ],
+   "work": {
+    "name": "山花烂漫时·雨生万谷",
+    "dubForm": "group",
+    "intro": "作品选自新时代主旋律优秀电视剧《山花烂漫时》，选取七一勋章获得者张桂梅劝说谷雨重返校园的片段，穿插二人后续闪回，最终至结尾谈心场景。片段再现张桂梅创办华坪女高，扎根山区、倾尽心力托举山区女孩走出大山的故事，彰显她以教育扶志、点亮女孩求学之路的崇高事业，致敬时代楷模，传递坚守奉献、知识筑梦的精神力量。",
+    "createIdea": "《山花烂漫时》是广受关注的新时代主旋律献礼剧，我们选取这段情节，契合大赛新时代主题，同时队伍以女生为主，适配角色。片段围绕初赛作品张桂梅劝谷雨回去读书的主线展开，增加了多段剪辑闪回片段来补充后续人物历程，以张桂梅校长的结语结尾。我们希望在初赛张桂梅与谷雨个人交流的基础上，向评委展示此后张桂梅为办学付出的巨大心血和谷雨等学生化茧成蝶的成长历程，同时展现师生之间胜似母女的亲情。因此配音设计上注重区分角色情绪：张桂梅的声音恳切沉稳，体现七一勋章获得者扎根山区、创办女高的坚定初心；谷雨的声线带着迷茫与挣扎。我们希望用配音演绎，展现党的十八大以来偏远地区乡村教育事业的发展进步，以声传情，感悟榜样力量。",
+    "durationSec": 479
+   },
+   "mediaStatement": {
+    "videoSource": "film",
+    "videoSourceOther": "",
+    "videoSourceName": "《山花烂漫时》",
+    "audioRecording": "self",
+    "music": "film",
+    "musicSource": "《山花烂漫时》影视背景音、《如愿》歌曲纯音乐",
+    "aiVoiceDeclared": false,
+    "commitment": true,
+    "declaredAt": "2026-12-07T03:23:12.782Z"
+   },
+   "video": {
+    "fileName": "《山花烂漫时·雨生万谷》.mp4",
+    "sizeMB": 229.3,
+    "chunks": [
+     "inbox/F02/part-001.mp4",
+     "inbox/F02/part-002.mp4",
+     "inbox/F02/part-003.mp4",
+     "inbox/F02/part-004.mp4",
+     "inbox/F02/part-005.mp4",
+     "inbox/F02/part-006.mp4",
+     "inbox/F02/part-007.mp4",
+     "inbox/F02/part-008.mp4"
+    ],
+    "chunkTotal": 8,
+    "inboxRepo": "peiyin-inbox",
+    "inboxCommit": "6d0bd571f1917ffa1f4c2ae9f0022d0a0a921733",
+    "status": "pending_assembly"
+   },
+   "technicalCheck": {
+    "duration": 479,
+    "width": 1920,
+    "height": 872,
+    "passed": true,
+    "checks": [
+     {
+      "s": "ok",
+      "k": "格式",
+      "v": "MP4",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "文件大小",
+      "v": "229.3 MB",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "时长",
+      "v": "7:59",
+      "note": ""
+     },
+     {
+      "s": "ok",
+      "k": "分辨率",
+      "v": "1920×872",
       "note": ""
      }
     ]
