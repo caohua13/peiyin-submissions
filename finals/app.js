@@ -312,6 +312,33 @@
 
 
 
+  /* ---------- 提交内容兜底存档 ---------- */
+  const PENDING_DIR = 'finals/pending/';
+
+  async function stashPending(record) {
+    const path = PENDING_DIR + team.finalCode + '.json';
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      let sha = null;
+      try {
+        const cur = await api('GET', '/contents/' + path + '?ref=main');
+        sha = cur.sha;
+      } catch (e) { if (e && e.status !== 404) { /* 读不到就新建 */ } }
+      const body = {
+        message: 'pending: ' + team.finalCode + ' ' + team.team,
+        content: b64encode(JSON.stringify(record, null, 1)),
+        branch: 'main'
+      };
+      if (sha) body.sha = sha;
+      try {
+        await api('PUT', '/contents/' + path, body);
+        return true;
+      } catch (e) {
+        await new Promise(res => setTimeout(res, 600 * attempt));
+      }
+    }
+    return false;
+  }
+
   /* ---------- 成员表 ---------- */
   function renderMembers() {
     if (!members.length && !noRosterSeed) {
@@ -655,17 +682,55 @@
         }
       };
 
-      allSubs.items[team.finalCode] = record;
-      allSubs.updatedAt = now;
+      /* 先存一份表单到服务器：这条路径失败不影响提交，但成功之后就算大记录写丢了也能补回来 */
+      const stashed = await stashPending(record);
+      if (!stashed) console.warn('表单兜底存档失败，提交继续');
 
-      let sha = submissionSha;
-      if (!sha) {
-        try { const cur = await api('GET', '/contents/' + DATA_PATH + '?ref=main'); sha = cur.sha; } catch (e) { }
+      /* 写提交记录：必须每次现读最新文件再合并，冲突重试。
+         之前用本地缓存的整份文档写回，sha 过期就报 409、而且会把别人刚写进去的记录覆盖掉
+         —— F14 声映红信队就是这样丢的：分片上传成功、转码成功，只有这条记录没落地。 */
+      let putOk = false, putErr = null;
+      for (let attempt = 1; attempt <= 6 && !putOk; attempt++) {
+        let sha = null;
+        let doc = { updatedAt: null, items: {} };
+        try {
+          const cur = await api('GET', '/contents/' + DATA_PATH + '?ref=main');
+          sha = cur.sha;
+          doc = JSON.parse(b64decode(cur.content));
+          doc.items = doc.items || {};
+        } catch (e) {
+          if (e && e.status !== 404) await new Promise(res => setTimeout(res, 800 * attempt));
+        }
+        doc.items[team.finalCode] = record;
+        doc.updatedAt = now;
+
+        const body = {
+          message: 'submit: ' + team.finalCode + ' ' + team.team,
+          content: b64encode(JSON.stringify(doc, null, 1)),
+          branch: 'main'
+        };
+        if (sha) body.sha = sha;
+        try {
+          const r = await api('PUT', '/contents/' + DATA_PATH, body);
+          submissionSha = r.content.sha;
+          allSubs = doc;
+          putOk = true;
+        } catch (e) {
+          putErr = e;
+          /* 409 = 别人刚提交过，重读后重试即可；其他错误也重试几次 */
+          await new Promise(res => setTimeout(res, 1000 * attempt));
+        }
       }
-      const body = { message: 'submit: ' + team.finalCode + ' ' + team.team, content: b64encode(JSON.stringify(allSubs, null, 1)), branch: 'main' };
-      if (sha) body.sha = sha;
-      const r = await api('PUT', '/contents/' + DATA_PATH, body);
-      submissionSha = r.content.sha;
+      if (!putOk) throw new Error('提交记录写入失败（已重试 6 次）：' + (putErr && putErr.message ? putErr.message : '未知错误') + '。视频和填写内容都已上传保存，请联系负责人补录，不要重复提交。你的填写内容也留在了本机浏览器，打开 finals/recover.html 可以导出。');
+
+      /* 大记录写成功了，清理兜底文件（失败不影响结果） */
+      try {
+        const cur = await api('GET', '/contents/' + PENDING_DIR + team.finalCode + '.json?ref=main');
+        await api('DELETE', '/contents/' + PENDING_DIR + team.finalCode + '.json', {
+          message: 'pending: ' + team.finalCode + ' 已并入正式记录',
+          sha: cur.sha, branch: 'main'
+        });
+      } catch (e) { /* 留着也无害，build 时会忽略 */ }
 
       setProgress(100, '提交成功');
       clearDraft();
